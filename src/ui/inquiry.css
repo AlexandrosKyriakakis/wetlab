@@ -1,0 +1,19 @@
+#hud .qmark,#hud .qentry{display:flex;align-items:center;gap:9px;color:var(--mint);font-size:13px;font-weight:550}
+#hud .qentry{margin:8px 0 14px;padding:12px 13px;width:100%;border:1px solid #61debf53;border-radius:11px;background:#67f4d00a;justify-content:flex-start}
+#hud .qentry svg:last-child{margin-left:auto}
+#hud .qbranches{display:grid;gap:16px;margin:21px 0 11px}
+#hud .qbranches>div,#hud .qchosen{display:flex;gap:12px;align-items:flex-start;color:var(--mint)}
+#hud .qbranches strong,#hud .qchosen b{display:block;color:white;font-size:13px;margin:0 0 4px;font-weight:550}
+#hud .qbranches span,#hud .qchosen span{font-size:13px;line-height:1.55;color:#c0d0dc}
+#hud .qchosen{background:#67f4d00a;white-space:normal;text-align:left;border:1px solid #67f4d036;border-radius:12px;padding:12px;gap:10px;width:100%;margin:12px 0}
+#hud .qchosen svg,#hud .qbranches svg{flex-shrink:0;margin-top:3px}
+#hud .qchosen svg:last-child{margin-left:auto;align-self:center}
+#hud .qchosen:hover,#hud .qentry:hover{background:#67f4d019}
+#hud .qplot{margin:15px 0;padding:14px;border:1px solid var(--line);border-radius:11px;background:#0002;color:#deedfa;font-size:12px}
+#hud .qplot svg{display:block;margin:10px 0;width:100%}
+#hud .qplot small{font-size:10px;display:block;color:var(--dim);margin-bottom:8px}
+#hud .qplot i{display:inline-block;width:8px;height:8px;border-radius:2px;background:#72d1c4;margin-right:3px}
+#hud .qplot i+i{background:#ffb578;margin-left:10px}
+#hud .qview tr.flag{color:#ffb578}
+#hud .qview table{margin-top:8px}
+#hud .qview td,#hud .qview th{padding:9px 3px}

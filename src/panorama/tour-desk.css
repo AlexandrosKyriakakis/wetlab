@@ -1,0 +1,69 @@
+/* The lower panel carries reading and navigation. If it disconnects, the
+   center HUD regains control and the same tour continues there. */
+body.monetaTeaching :is(#hud,#walkIndicator){visibility:hidden!important}
+#operatorDesk .ot-present :is(.od-instrument,.od-wait){display:none}
+#operatorDesk .od-teaching{
+  display:flex;flex-direction:column;justify-content:space-between;gap:var(--d-gap);min-height:100%;
+  padding:clamp(22px,4.2vh,72px) var(--d-edge) clamp(22px,3.8vh,64px)
+}
+#operatorDesk .ot-meta,#operatorDesk .ot-actions,#operatorDesk .ot-playback{
+  display:flex;align-items:center;gap:1em;flex-wrap:wrap
+}
+#operatorDesk .ot-meta,#operatorDesk .ot-quiz small,#operatorDesk .ot-actions>span{
+  color:var(--d-accent);font:500 var(--d-label)/1.4 var(--d-mono);text-transform:uppercase;letter-spacing:.063em
+}
+#operatorDesk .ot-meta span:first-child{color:#dfecef}
+#operatorDesk .ot-meta i{width:24px;border-top:1px solid #9dbbc4}
+#operatorDesk .ot-meta em{margin-left:auto;color:#b9c9d1;font-style:normal;text-align:right}
+#operatorDesk .od-teaching h1{font-size:clamp(29px,min(2.98vw,4.55vh),58px);letter-spacing:-.042em;line-height:1.13;font-weight:510;margin:.33em 0 0}
+#operatorDesk .ot-body{display:grid;grid-template-columns:1.77fr minmax(0,1fr);align-items:center;gap:var(--d-gap)}
+#operatorDesk .ot-body p{color:#cbdde4;font-size:clamp(15px,min(1.17vw,2.1vh),24px);line-height:1.52;margin:0}
+#operatorDesk .ot-playback{margin-top:1.3em;gap:.45em}
+#operatorDesk .ot-playback button{font-size:calc(var(--d-button)*.94);padding-inline:.82em}
+#operatorDesk .od-teaching button.ot-go{color:#042424;background:var(--d-accent);font-weight:560}
+#operatorDesk .od-teaching button.ot-go:hover{background:#a5ffe9}
+#operatorDesk .od-teaching .ot-next{flex-direction:row-reverse}
+#operatorDesk .ot-quiz{margin-top:1.5em;padding-top:1.38em;border-top:1px solid var(--d-line)}
+#operatorDesk .ot-quiz small{color:#97b4c3}
+#operatorDesk .ot-quiz h2{margin:.65em 0 .91em;line-height:1.3;letter-spacing:-.024em;font-size:clamp(19px,1.42vw,29px);font-weight:520}
+#operatorDesk .ot-choices{display:flex;flex-direction:column;gap:.45em}
+#operatorDesk .ot-choices button{white-space:normal;justify-content:flex-start;border:1px solid var(--d-line);background:#aff8de07;text-align:left;gap:.72em}
+#operatorDesk .ot-choices button.ot-yes{color:var(--d-accent);background:#70efd010;border-color:#70efd066}
+#operatorDesk .ot-choices button.ot-no{color:#ffdaa4;background:#ffca700e;border-color:#ffca7055}
+#operatorDesk .ot-quiz p{margin-top:.92em;color:#bed3db;font-size:calc(.94*var(--d-body))}
+#operatorDesk .od-teaching figure{background:#091c26;padding:1.2em;margin:0;border:1px solid var(--d-line);border-radius:1.1em}
+#operatorDesk .ot-map{width:100%;height:clamp(247px,39vh,640px);display:grid;place-items:center}
+#operatorDesk .od-teaching figcaption{font-size:var(--d-label);display:flex;align-items:center;gap:1.8em;justify-content:center;letter-spacing:0;text-transform:none;font-family:'Inter Variable',sans-serif;color:#c5d8e2;margin-top:1em}
+#operatorDesk .od-teaching figcaption :is(b,span){display:flex;align-items:center;gap:.4em;font-weight:490}
+#operatorDesk .od-teaching figcaption b{color:var(--d-accent)}
+#operatorDesk .ot-foot{display:flex;flex-direction:column;gap:clamp(12px,2.5vh,32px)}
+#operatorDesk .ot-progress{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:.45em}
+#operatorDesk .ot-progress button{flex-direction:column;align-items:flex-start;gap:.7em;color:#9eb3bd;padding:.33em 0;border-radius:4px}
+#operatorDesk .ot-progress button[aria-current=step]{color:var(--d-accent)}
+#operatorDesk .ot-progress button b{font:500 var(--d-label) var(--d-mono)}
+#operatorDesk .ot-progress i{width:100%;height:5px;border-radius:6px;background:#d1eff524}
+#operatorDesk .ot-progress .ot-done i{background:#359f8b}
+#operatorDesk .ot-progress button[aria-current=step] i{background:var(--d-accent)}
+#operatorDesk .ot-actions{gap:.65em}
+#operatorDesk .ot-source{padding-inline:0;color:var(--d-accent)}
+#operatorDesk .ot-actions>span{margin-right:auto;margin-left:1em;color:var(--d-muted);text-transform:none;letter-spacing:0}
+@media(max-height:786px),(max-width:1170px){
+  #operatorDesk .ot-meta em{font-size:.87em}
+  #operatorDesk .od-teaching{gap:20px;padding:20px 27px}
+  #operatorDesk .ot-body{gap:19px}
+  #operatorDesk .ot-quiz{margin-top:1.2em;padding-top:1em}
+  #operatorDesk .ot-progress i{height:3px}
+  #operatorDesk .ot-playback button{padding-inline:9px}
+  #operatorDesk .od-teaching figure{padding:.75em}
+  #operatorDesk .od-name{display:none}
+}
+@media(max-width:995px){
+  #operatorDesk .ot-body{grid-template-columns:1fr}
+  #operatorDesk .od-teaching figure{max-width:365px;width:100%;justify-self:center}
+  #operatorDesk .ot-actions>span{display:none}
+  #operatorDesk .od-top nav button{gap:5px;padding-inline:7px}
+}
+@media(max-width:760px){
+  #operatorDesk .ot-meta em{margin:0}
+  #operatorDesk .od-teaching{padding:21px 17px}
+}

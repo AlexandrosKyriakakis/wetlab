@@ -1,0 +1,100 @@
+#hud .makerLink{display:flex;width:100%;align-items:center;text-align:left;justify-content:flex-start;gap:12px;padding:13px 15px;border:1px solid #68e4c347;background:#18454873;border-radius:13px;color:var(--mint);margin:0 0 15px}
+#hud .makerLink span{display:grid;gap:3px;white-space:normal;line-height:1.28}
+#hud .makerLink span b{font-size:14px;font-weight:550;color:white}
+#hud .makerLink small{font-size:12px;font-weight:430;color:#b5cbc9}
+#hud .makerLink svg:last-child{margin-left:auto}
+#hud .makerLink svg{flex-shrink:0}
+#hud .makerLink:hover{background:#21595581;border-color:#86ecd689}
+#hud #catalog .catalogRow>div{flex:1}
+#hud #catalog .catalogRow>div small{display:block;color:#abc1ca;font-size:12px;margin-top:3px;font-weight:400;line-height:1.36}
+#productDialog{margin:auto;padding:0;border-radius:21px;width:min(1140px,96vw);height:min(870px,92dvh);max-height:none;max-width:none;box-sizing:border-box;border:1px solid #cfe7f333;background:#10232f;color:#f5fbff;overflow:hidden;font:14px/1.5 "Inter Variable",sans-serif}
+#productDialog::backdrop{background:#000f18a8;backdrop-filter:blur(6px)}
+#productDialog *{box-sizing:border-box}
+#productDialog :focus-visible{outline:2px solid #67f4d0;outline-offset:-2px}
+#productDialog [hidden]{display:none}
+#productDialog header,#productDialog header>div,#productDialog button,#productDialog label,#productDialog figcaption,#productDialog figcaption>div,#productDialog .regSize,#productDialog .regHead,#productDialog .regActions{display:flex;align-items:center;gap:9px}
+#productDialog header{height:67px;padding:0 22px 0 25px;border-bottom:1px solid var(--line);color:var(--mint)}
+#productDialog header>div{margin-left:auto}
+#productDialog button{border:0;border-radius:9px;background:transparent;padding:9px 13px;color:inherit;cursor:pointer;font:inherit;font-weight:510}
+#productDialog button:hover{background:#c9ffff12}
+#productDialog button svg{flex-shrink:0}
+#productDialog button.iBtn{padding:9px}
+#productDialog h2,#productDialog h3,#productDialog h4,#productDialog p,#productDialog figure{margin:0}
+#productDialog h2{color:white;font-size:20px;letter-spacing:-.7px;font-weight:590}
+#productDialog header button{font-size:13px;color:#d4e4ed}
+#productDialog .registerShell{display:grid;grid-template-columns:30% minmax(0,1fr);height:calc(100% - 67px)}
+#productDialog section{background:#0b1c28;border-right:1px solid var(--line);padding:19px 15px 0;display:flex;flex-direction:column;min-height:0;gap:10px}
+#productDialog label,#productDialog select{background:#162e3e;border:1px solid var(--line);color:#bfced9;border-radius:9px;padding:0 12px;width:100%;min-height:40px;font:inherit;font-size:13px}
+#productDialog input{padding:8px 0;font:inherit;flex:1;min-width:0;background:transparent;border:0}
+#productDialog input:focus-visible{outline:0}
+#productDialog label:focus-within{border-color:var(--mint)}
+#productDialog article,#productDialog .productRows{overflow-y:auto;scrollbar-width:thin;overscroll-behavior:contain}
+#productDialog .productRows{flex:1;min-height:0}
+#productDialog section>small,#productDialog .regHead small{font:500 11px var(--mono);letter-spacing:.065em;text-transform:uppercase}
+#productDialog section>small{color:#9db8c6;margin:4px 6px 0}
+#productDialog [data-item]{width:100%;justify-content:space-between;text-align:left;padding-block:12px;margin-bottom:3px;line-height:1.38}
+#productDialog [data-item] span{display:grid;gap:3px}
+#productDialog [data-item] strong{font-weight:550}
+#productDialog [data-item] small{font-size:12px;font-weight:430;color:#b0c6d1}
+#productDialog [data-item] svg{opacity:.55}
+#productDialog [data-item][aria-current=true]{background:#23504f;color:#a6fce4}
+#productDialog [data-item][aria-current=true] small{color:#d1ede9}
+#productDialog article{padding:25px 32px 32px;min-width:0}
+#productDialog .regHead{justify-content:space-between;margin-bottom:16px}
+#productDialog .regHead small{color:var(--mint)}
+#productDialog h3{margin:4px 0 1px;font-size:clamp(22px,2.4vw,31px);letter-spacing:-.045em;line-height:1.13;font-weight:555}
+#productDialog .regHead span{color:#bdd1dc}
+#productDialog .regHead .regBadge{font-size:12px;padding:6px 12px;border:1px solid #bdddee31;border-radius:30px;color:#c6dbe4;white-space:nowrap;gap:6px}
+#productDialog figure{border:1px solid var(--line);border-radius:14px;overflow:hidden}
+#productDialog .regCover,#productDialog .noCover{border-radius:0;background:#fff;margin:0;padding:0;height:clamp(160px,30dvh,290px);width:100%;display:grid;place-items:center;position:relative;cursor:zoom-in}
+#productDialog .regCover img{width:100%;height:100%;min-height:0;object-fit:contain;position:absolute;inset:0}
+#productDialog .regCover i{display:flex;position:absolute;bottom:12px;right:12px;background:#0e2230c4;border-radius:8px;padding:9px}
+#productDialog .noCover{background:linear-gradient(135deg,#203f50,#0a1f2c);color:var(--mint);cursor:default;align-content:center;gap:14px}
+#productDialog .noCover p{color:#eaf7fa;font-size:1.2em}
+#productDialog figcaption{justify-content:space-between;padding:4px 10px 4px 6px;color:#b6cdd9;font-size:12px}
+#productDialog figcaption button{text-align:left;font-weight:420;font-size:12px;padding:7px;line-height:1.35}
+#productDialog figcaption strong{font-weight:550;color:#f8feff;white-space:nowrap}
+#productDialog figcaption>div{flex-shrink:0;gap:3px;font:500 11px var(--mono);white-space:nowrap}
+#productDialog .regSize{margin:17px 0 15px;color:#98f1da;font-weight:500;line-height:1.4}
+#productDialog .regSize svg{flex-shrink:0}
+#productDialog .regNotes{display:grid;grid-template-columns:1fr 1fr;gap:25px;color:#c2d4de;font-size:14px;line-height:1.5}
+#productDialog h4{font-size:14px;font-weight:565;color:white;margin-bottom:4px}
+#productDialog .regActions{margin:20px 0 14px;flex-wrap:wrap}
+#productDialog .regActions button{border:1px solid var(--line);font-size:13px}
+#productDialog button.regVisit{background:var(--mint);color:#09232a}
+#productDialog button.regVisit:hover{background:#9dfde6}
+#productDialog .regRelated{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px;border-top:1px solid var(--line);padding-top:13px}
+#productDialog .regRelated button,#productDialog .regRelated h4{font-size:12px;padding:3px 7px;text-align:left;margin:0}
+#productDialog .regRelated h4{padding-left:0}
+#productDialog .regRelated button{color:#91dbd6}
+#productDialog .regFoot{font-size:12px;line-height:1.5;color:#a0b9c9;margin-top:13px}
+#productDialog [data-code=list]{display:none}
+#productDialog .regNo{padding:35px 20px;font-size:16px}
+@media(min-height:1240px) and (min-width:1500px){#productDialog{zoom:1.16;height:min(890px,77dvh)}}
+@media(max-width:930px){
+ #productDialog .registerShell{grid-template-columns:33% 67%}
+ #productDialog article{padding:18px}
+ #productDialog .regHead{flex-wrap:wrap}
+ #productDialog section{padding-inline:9px}
+ #productDialog .regNotes{font-size:13px}
+ #productDialog .regHead .regBadge{padding:4px 8px}
+ #productDialog .regActions button{font-size:12px;padding-inline:9px}
+}
+@media(max-width:739px){
+ #productDialog{border-radius:13px;height:95dvh}
+ #productDialog header{height:54px;padding-inline:12px}
+ #productDialog h2{font-size:17px}
+ #productDialog header>div{gap:0}
+ #productDialog header button{padding-inline:7px}
+ #productDialog header button span{display:none}
+ #productDialog .registerShell{height:calc(100% - 54px);display:flex}
+ #productDialog section,#productDialog article{width:100%}
+ #productDialog article{padding-top:12px}
+ #productDialog:not(.showDetail) article,#productDialog.showDetail section{display:none}
+ #productDialog [data-code=list]{display:flex;padding:5px 0 12px;color:#99cfcc;font-size:12px}
+ #productDialog .regNotes{grid-template-columns:1fr;gap:10px}
+ #productDialog figcaption strong{display:none}
+ #productDialog .regCover{height:clamp(120px,24dvh,250px)}
+ #productDialog .regActions{gap:5px}
+ #productDialog .regSize{font-size:13px}
+}

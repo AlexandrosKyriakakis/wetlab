@@ -1,0 +1,192 @@
+/* A photograph, circular aperture and continuous scale are always laid out
+   at the same size, independent of the dashboard and the device pixel ratio. */
+#ocular {
+  --ed:clamp(18px,3vw,74px);--a:#73f5cf;--sub:#aac2cd;
+  position:fixed;inset:0;max-width:none;max-height:none;width:100%;height:100%;
+  height:100dvh;border:0;margin:0;padding:0;overflow:hidden;color:#eff8fa;
+  font:450 14px/1.48 'Inter Variable',system-ui,sans-serif;letter-spacing:-.012em;
+  background:radial-gradient(ellipse at 49% 2%,#14232d,#080f15 64%,#050a0f);
+  user-select:none;-webkit-user-select:none;overscroll-behavior:contain;
+}
+#ocular::backdrop{background:#050a0f}
+#ocular *,#ocular ::before,#ocular ::after{box-sizing:border-box}
+#ocular [hidden]{display:none!important}
+#ocular :is(h2,h3,h4,p){margin:0}
+#ocular button{
+  appearance:none;border:0;background:none;color:#dcebef;min-width:40px;min-height:40px;
+  padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border-radius:11px;cursor:pointer;touch-action:manipulation;white-space:nowrap;
+  font:530 13px/1.23 'Inter Variable',system-ui,sans-serif;letter-spacing:-.013em
+}
+#ocular button:hover:enabled{color:white;background:#e1faff13}
+#ocular button:disabled{opacity:.42;cursor:default}
+#ocular button[aria-pressed=true]:enabled{color:var(--a);background:#2c635d5c}
+#ocular a{color:#bbdadc;text-decoration-thickness:1px;text-decoration-color:#6e929e;text-underline-offset:3px}
+#ocular :is(button,input,a,[tabindex]):focus-visible{outline:2px solid var(--a);outline-offset:-1px}
+#ocular small{display:block;color:var(--a);letter-spacing:.11em;font:500 11px/1.5 var(--mono)}
+#ocular .oc-body{
+  position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;
+  padding:max(env(safe-area-inset-top),clamp(12px,3vh,50px)) var(--ed) max(env(safe-area-inset-bottom),clamp(12px,2.4vh,40px))
+}
+#ocular header,#ocular footer,#ocular .oc-stage{display:grid;align-items:center}
+#ocular :is(header,footer){grid-template-columns:1fr auto 1fr;gap:8px;position:relative;z-index:2;pointer-events:none}
+#ocular :is(header,footer)>*{pointer-events:auto}
+#ocular .oc-id small{display:flex;align-items:center;gap:10px}
+#ocular .oc-id i{height:1px;width:18px;background:var(--a);opacity:.5}
+#ocular h2{font-size:clamp(21px,1.88vw,34px);line-height:1.15;font-weight:515;letter-spacing:-.042em;margin-top:3px}
+#ocular :is(.oc-switch,.oc-right,.oc-tools,.oc-tour){display:flex;align-items:center;gap:4px}
+#ocular :is(.oc-switch,.oc-tools){padding:4px;border-radius:16px;background:linear-gradient(#1b2a34,#11202b);border:1px solid #d5faff25;box-shadow:0 4px 18px #01060e3b}
+#ocular .oc-switch button{min-width:119px;min-height:42px}
+#ocular .oc-switch button[aria-pressed=true]{background:var(--a);color:#082522}
+#ocular button em{font:500 12px var(--mono);border:1px solid #d6f1f654;border-radius:5px;width:21px;height:21px;display:grid;place-items:center}
+#ocular .oc-switch [aria-pressed=true] em{border-color:#123a3a5e}
+#ocular .oc-right{justify-self:end}
+#ocular [data-oc=close]{border:1px solid #ffffff3b;background:#ffffff0b}
+#ocular .oc-stage{min-height:0;grid-template-columns:clamp(211px,17vw,310px) minmax(0,1fr) clamp(211px,17vw,310px);position:relative}
+#ocular .oc-core{position:relative;height:100%;width:100%;min-height:0;display:grid;place-items:center;container-type:size}
+#ocular .oc-shell{
+  --diam:min(91cqw,91cqh);--lip:clamp(10px,2.1cqmin,36px);
+  width:var(--diam);height:var(--diam);position:relative;isolation:isolate;border-radius:100%;
+  background:conic-gradient(#394858,#1c2127 23%,#313b40,#0e181e 44%,#465257 67%,#1c252c,#404e55);
+  box-shadow:inset 0 2px 3px #babdc766,inset 0 -8px 8px #000b,
+    0 0 0 2px #03090f,0 0 0 4px #35404b,0 0 0 6px #151e28,0 26px 52px #000b
+}
+#ocular .oc-shell::before,#ocular .oc-shell::after{
+  content:'';position:absolute;border-radius:100%;pointer-events:none
+}
+#ocular .oc-shell::before{
+  inset:2px;
+  background:linear-gradient(140deg,#d9ebec22,#050a12b5 70%,#50586022),
+    repeating-conic-gradient(#293039 0deg .31deg,#080e14 .43deg .59deg,#515f6c .71deg .8deg);
+  box-shadow:inset 0 -2px 4px #000c
+}
+#ocular .oc-shell::after{
+  inset:calc(var(--lip)*.55);background:#0b0f13;
+  box-shadow:0 0 0 1px #05090e,0 0 0 2px #102028,inset 0 0 3px 2px #020508,0 3px 3px #000b
+}
+#ocular .oc-lens{
+  position:absolute;inset:var(--lip);border-radius:100%;overflow:hidden;isolation:isolate;
+  z-index:1;cursor:grab;touch-action:none;box-shadow:0 0 0 1px #050b0a,0 0 0 2px #bbbbbf33;
+  background:#03070a;outline:none!important;clip-path:circle(50%)
+}
+#ocular .oc-lens:active{cursor:grabbing}
+#ocular[data-rule=true] .oc-lens{cursor:crosshair}
+#ocular .oc-lens>*{position:absolute;pointer-events:none}
+#ocular :is(.oc-photo,.oc-marks,.oc-shade){inset:0;width:100%;height:100%}
+#ocular .oc-shade{border-radius:50%;box-shadow:inset 0 0 2px 2px #090a0d, inset 0 0 12px 4px #05090fb5;
+  background:radial-gradient(closest-side,transparent 71%,#0002 90%,#07111b82 99%,#000d)}
+#ocular .oc-ret{left:50%;top:50%;width:50px;height:50px;transform:translate(-50%,-50%);filter:drop-shadow(0 1px 1px #07111a)}
+#ocular .oc-ret::before,#ocular .oc-ret::after{content:'';position:absolute;left:0;top:24px;width:100%;height:1.5px;background:linear-gradient(to right,#a7ffe5 32%,transparent 32% 68%,#a7ffe5 68%)}
+#ocular .oc-ret::after{transform:rotate(90deg)}
+#ocular .oc-ret i{position:absolute;inset:17px;border-radius:100%;border:1.5px solid #a7ffe5;box-shadow:0 0 0 1px #022}
+#ocular .oc-tape{bottom:8.2%;left:50%;transform:translateX(-50%);border:solid white;border-width:0 2px 2px;height:9px;filter:drop-shadow(0 1px 1px black)}
+#ocular .oc-tape::before{content:'';position:absolute;left:50%;bottom:0;background:white;width:1px;height:5px}
+#ocular .oc-tape span{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);font:500 clamp(11px,1.7cqmin,16px)/1.2 var(--mono);white-space:nowrap;background:#06131ddd;border-radius:4px;padding:3px 6px}
+#ocular .oc-marks{stroke:#bcffe1;stroke-width:2;fill:#0a2528;filter:drop-shadow(0 1px 1px #000)}
+#ocular .oc-label{transform:translate(-50%,-50%);background:var(--a);color:#0a262a;border-radius:7px;box-shadow:0 3px 15px #0006;font:500 13px/1.3 var(--mono);padding:6px 10px;white-space:nowrap}
+#ocular .oc-wait{inset:0;display:grid;place-items:center;text-align:center;padding:20%;background:#03090f;color:var(--sub)}
+#ocular .oc-stage aside{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;max-width:290px}
+#ocular .oc-stage .oc-sample{justify-self:end;width:100%;max-width:246px}
+#ocular h3{margin:11px 0 9px;font-size:clamp(21px,1.65vw,31px);font-weight:525;letter-spacing:-.038em;line-height:1.12}
+#ocular :is(aside,.oc-info) p{color:#c4d5dd;font-size:clamp(13px,.95vw,16px);line-height:1.53}
+#ocular .oc-grains p{min-height:4.6em}
+#ocular .oc-tour{flex-wrap:wrap;margin:15px 0 26px;gap:7px}
+#ocular .oc-tour button{background:#d4ffff0f;border:1px solid #a4dbe329;border-radius:10px;padding:0 11px}
+#ocular .oc-tour button[data-oc=play],#ocular [data-oc=back]{background:var(--a);color:#082c26;border-color:transparent}
+#ocular .oc-tour button[data-oc=play]:hover,#ocular button[data-oc=back]:hover{background:#a1ffdb;color:#09221a}
+#ocular .oc-map{position:relative;width:min(100%,240px,27vh);overflow:hidden;border-radius:10px;border:1px solid #ffffff28}
+#ocular .oc-map canvas{display:block;width:100%;opacity:.67;cursor:crosshair}
+#ocular .oc-map i{position:absolute;aspect-ratio:1;border:1.5px solid var(--a);border-radius:100%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #001919b3,0 0 0 100vh #030e1585;pointer-events:none}
+#ocular :is(.oc-rule,.oc-meta){margin-top:13px;width:min(100%,240px,27vh);display:flex;align-items:center;justify-content:space-between;font-size:12px;color:var(--sub)}
+#ocular .oc-sample .oc-rule{width:100%;margin-top:24px}
+#ocular .oc-sample input{width:100%;margin:12px 0 0;accent-color:var(--a);cursor:pointer}
+#ocular strong{font:500 12px/1.4 var(--mono);color:#effcff}
+#ocular .oc-chip{
+  margin-top:9px;min-height:68px;display:flex;width:100%;text-align:left;justify-content:flex-start;
+  background:#daeaff0b;border:1px solid #b1dbf021;gap:13px;border-radius:13px;padding:8px 11px
+}
+#ocular .oc-chip:first-of-type{margin-top:22px}
+#ocular .oc-chip[aria-pressed=true]{border-color:#73f5cf77}
+#ocular .oc-chip canvas{width:54px;height:54px;border-radius:6px}
+#ocular .oc-chip :is(b,strong){display:block;font-size:13px;white-space:pre}
+#ocular .oc-chip b{font-weight:550;margin-bottom:4px}
+#ocular .oc-middle{display:grid;justify-items:center;gap:10px}
+#ocular .oc-tools i{border-left:1px solid #ffffff30;height:20px;margin:0 5px}
+#ocular .oc-small{min-width:44px;text-align:center;font:500 12px var(--mono)}
+#ocular .oc-coach{color:#bdd1d9;text-align:center;font-size:13px}
+#ocular :is(.oc-credit,.oc-fine){align-self:end;color:#8da5b3;font-size:12px}
+#ocular .oc-fine{justify-self:end}
+#ocular :is(.oc-show,[data-oc=tour],[data-oc=locate]){display:none}
+#ocular .oc-info{position:absolute;inset:0;z-index:4;margin:auto;width:min(550px,calc(100% - 24px));height:fit-content;max-height:calc(100% - 30px);overflow:auto;border-radius:18px;background:#10232f;border:1px solid #d5faff33;box-shadow:0 0 0 140vmax #030c13d9,0 10px 38px #020508;padding:clamp(20px,3.8vw,42px);outline:none}
+#ocular .oc-info p{margin:10px 0;font-size:14px;user-select:text;-webkit-user-select:text}
+#ocular .oc-info h4{margin-top:20px;font-size:16px;font-weight:550}
+#ocular .oc-links{display:flex;gap:20px;align-items:center}
+#ocular [data-oc=back]{margin-top:10px}
+#ocular.oc-quiet :is(header,footer,.oc-sample,.oc-grains,.oc-ret,.oc-tape){visibility:hidden}
+#ocular.oc-quiet .oc-stage{position:absolute;inset:0;display:grid;grid-template-columns:100%;grid-template-rows:100%}
+#ocular.oc-quiet .oc-core{grid-area:1/1}
+#ocular.oc-quiet :is(.oc-sample,.oc-grains){display:none}
+#ocular.oc-quiet .oc-shell{--diam:96cqmin}
+#ocular.oc-quiet .oc-show{display:flex;position:fixed;bottom:14px;right:var(--ed);z-index:9;opacity:.42}
+#ocular.oc-quiet .oc-show:hover{opacity:1}
+@media(min-width:1000px) and (max-width:1439px){
+  #ocular .oc-tour button{padding:0 8px;gap:6px;font-size:12px}
+}
+@media(max-height:695px) and (min-width:1000px){
+  #ocular .oc-map{width:min(158px,100%)}
+  #ocular .oc-tour{margin:8px 0}
+  #ocular .oc-chip{min-height:55px;margin-top:8px}
+  #ocular .oc-chip canvas{width:40px;height:40px}
+  #ocular .oc-chip:first-of-type,#ocular .oc-sample .oc-rule{margin-top:10px}
+}
+@media(max-width:999px),(max-height:536px){
+  #ocular .oc-stage{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr)}
+  #ocular .oc-stage :is(.oc-grains,.oc-sample){display:none}
+  #ocular :is([data-oc=tour],[data-oc=locate]){display:inline-flex}
+  #ocular .oc-fine,#ocular [data-oc=info] span,#ocular [data-oc=home] span{display:none}
+  #ocular .oc-credit span{display:block}
+  #ocular .oc-shell{--diam:94cqmin}
+  #ocular .oc-switch button{min-width:0}
+  #ocular .oc-id h2{font-size:19px}
+}
+@media(max-width:813px) and (min-height:540px){
+  #ocular header{grid-template-columns:1fr auto;row-gap:14px}
+  #ocular .oc-switch{grid-area:2/1/3/3;justify-self:center}
+  #ocular .oc-right{grid-area:1/2}
+  #ocular footer{display:flex;flex-direction:column-reverse;gap:14px}
+  #ocular .oc-credit{align-self:center}
+  #ocular .oc-credit span{display:inline}
+  #ocular .oc-id small{font-size:9px}
+}
+@media(max-width:520px),(max-height:539px){
+  #ocular{--ed:12px}
+  #ocular .oc-stage .oc-shell{--lip:9px}
+  #ocular .oc-id small{font-size:8px}
+  #ocular .oc-id h2{font-size:clamp(15px,4vw,18px)}
+  #ocular button{padding:0 8px;min-width:34px;min-height:36px}
+  #ocular .oc-switch button{min-height:36px}
+  #ocular .oc-tools{gap:0}
+  #ocular .oc-tools i{margin:0 2px}
+  #ocular .oc-tools button span{display:none}
+  #ocular .oc-coach,#ocular .oc-credit{font-size:11px}
+}
+@media(max-width:370px){
+  #ocular .oc-tools svg{width:17px}
+  #ocular .oc-tools button{padding:0 6px;min-width:31px}
+  #ocular .oc-right{gap:1px}
+  #ocular .oc-small{min-width:39px}
+}
+@media(max-height:539px){
+  #ocular .oc-body{padding-block:7px}
+  #ocular .oc-coach{display:none}
+  #ocular .oc-switch button em{display:none}
+  #ocular .oc-credit{font-size:10px}
+  #ocular .oc-switch button{font-size:12px}
+  #ocular header .oc-right{gap:0}
+}
+@media(max-height:539px) and (max-width:679px){
+  #ocular .oc-id{display:none}
+  #ocular header,#ocular footer{display:flex;justify-content:space-between}
+  #ocular .oc-middle{margin:auto}
+  #ocular .oc-credit{display:none}
+}

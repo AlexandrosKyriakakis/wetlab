@@ -1,0 +1,229 @@
+{
+  "visit-room": {
+    "seconds": 14.6314,
+    "sha256": "0fe0f3e4842f26a6f25884c0c9a3e8fc4a3cc1b10efbf19e5bd9272ae48f5aba"
+  },
+  "visit-terminal": {
+    "seconds": 15.7429,
+    "sha256": "85ebd89aa1dbb1ec418c6b8e86693dfdf0ec14fbf2cae0b4188fc6c6e542351a"
+  },
+  "visit-tubes": {
+    "seconds": 15.5993,
+    "sha256": "5d71580add03f264a334b11223178009add16fa792dd5c52c122dd05a6828a19"
+  },
+  "visit-fridge": {
+    "seconds": 15.7812,
+    "sha256": "d98c5314d0adc4813f23ccd3341dc821d94d56c446cc54116cbe11a4f04abaab"
+  },
+  "visit-balance": {
+    "seconds": 17.3751,
+    "sha256": "28872121ea9e1e7bf2922e3e9db93f6319221fef7fd416fef2f3b29709b1bab3"
+  },
+  "visit-arm": {
+    "seconds": 13.4437,
+    "sha256": "4a18ec94825bea09bacbcb890c933e47b922fa3363dde353766e2807cf6affd6"
+  },
+  "visit-reader": {
+    "seconds": 16.7632,
+    "sha256": "104442940b52315d3b632d9186c36ebdb8ac1dd9b7182e0c0b7e4cd386cd65b6"
+  },
+  "visit-water": {
+    "seconds": 14.3453,
+    "sha256": "265ed3a92aed54ec19beff7c5bcaeedc6c0013b70d6b24df5789884a011d79d5"
+  },
+  "visit-desk": {
+    "seconds": 15.8836,
+    "sha256": "8603b6df74cc36259f8ad3fba5605326f396229ecbaa7f6a854b11cf4070b7d0"
+  },
+  "optics-0": {
+    "seconds": 3.9106,
+    "sha256": "7fcfeac9c9d592041816a953953b894cb9c994e20669723aee9cdcd1cf485f07"
+  },
+  "optics-1": {
+    "seconds": 6.9696,
+    "sha256": "02b111fd584e14e3f479292931635453f806364992ddc4035616f2e8440b8e28"
+  },
+  "optics-2": {
+    "seconds": 7.2627,
+    "sha256": "fe53b1007d5558baa62b9e83292a23d1aca25435736218a5075ded0f72b3be35"
+  },
+  "optics-3": {
+    "seconds": 9.4793,
+    "sha256": "f3875efd95cf46c0d99c6800e83be35846353e973805d377afd617ea8fd6305e"
+  },
+  "optics-4": {
+    "seconds": 8.4719,
+    "sha256": "fab5dd399c89eb1df02c169669e826d5f9b801923ef10d342399106f5b5520cd"
+  },
+  "optics-5": {
+    "seconds": 3.5349,
+    "sha256": "39e2946dde4f3be44a56e665c483f2c362dce300f2ae52693e6e4ac1fbdee7c4"
+  },
+  "water-0": {
+    "seconds": 2.438,
+    "sha256": "a643edb9e5c03559752a4ad2336e5cd1584210c4fb7899e579a9c8d5cd12b6d5"
+  },
+  "water-1": {
+    "seconds": 4.3634,
+    "sha256": "6267e309cede4407b42e7551b0cb435d576b718e6155aa44625dc0b406d12c6e"
+  },
+  "water-2": {
+    "seconds": 3.604,
+    "sha256": "beb5925a7bb80fef45e412e41398128bdd433285eb908cb1666dbfff3e4d6257"
+  },
+  "water-3": {
+    "seconds": 9.847,
+    "sha256": "a18592da72aa358b3737efbf77de21484a1f3b9cc83ec62beab44ab9a7f4cb6c"
+  },
+  "water-4": {
+    "seconds": 4.878,
+    "sha256": "9c898615052d36a4b463d004dab2ce2d926f9f12634ab2907000fd5017680630"
+  },
+  "water-5": {
+    "seconds": 2.9829,
+    "sha256": "54914e27073cb44c9438d7e0807de09716f35ee00bed89247cbf5687f127e3a4"
+  },
+  "density-0": {
+    "seconds": 2.4965,
+    "sha256": "c23e38430660fe8e9f9101a7cfbdd46116ac930cefebd4eff268b64570156e6a"
+  },
+  "density-1": {
+    "seconds": 4.7412,
+    "sha256": "84d17cc55889fb12d7d6956709640d0e39ce889775537789dd5f682bd2d5006c"
+  },
+  "density-2": {
+    "seconds": 5.3693,
+    "sha256": "e9b8d4ae45b1324c573e0867e3739562290b6d2c9a77335a31b14e563e2df762"
+  },
+  "density-3": {
+    "seconds": 5.5267,
+    "sha256": "d567c8ee082bd8a1663f1da1fa64a53912cd49f149ae4e2cd74450e6be7f3b8d"
+  },
+  "density-4": {
+    "seconds": 5.3997,
+    "sha256": "9c6303776b593f8cf647c22a5ca966cd640330876ddb8724e3b265bc1b58017d"
+  },
+  "density-5": {
+    "seconds": 3.6999,
+    "sha256": "765bacdc5f90d27fdbcd4b54137fddb74805a639c211d6a7839dcee7e726323b"
+  },
+  "archive-0": {
+    "seconds": 5.4679,
+    "sha256": "4823e00cf4f6ad58daa02f3765a677f2aa8aa1a08f066b7c3f42cbadc9cd73c3"
+  },
+  "archive-1": {
+    "seconds": 11.9726,
+    "sha256": "9a8b728b503bed8a9e3648957a0e13eab820a26ce98ccb7a946608f7584a7730"
+  },
+  "archive-2": {
+    "seconds": 14.4673,
+    "sha256": "321d123c69e2a67ac0f18efd3a1a3f62714ae72f906cb513b5b03bb33c5c774b"
+  },
+  "archive-3": {
+    "seconds": 13.5548,
+    "sha256": "5ac416e532221b6d5a2c8d46f48659e3ddb9a900dc6f085718d218a9d2830835"
+  },
+  "archive-4": {
+    "seconds": 13.8499,
+    "sha256": "d0f69d88a0af4ebd38cacb151f03a3d4874230f306fdfc734c72495a252243be"
+  },
+  "archive-5": {
+    "seconds": 13.6267,
+    "sha256": "4a9de5e1fa2c6452c7f6b3d3945082d010071fb719bc5b2c22dc9c809b16dacf"
+  },
+  "intro-optics": {
+    "seconds": 7.8158,
+    "sha256": "9baff7cc064cf10ccbe8d3bbfd4866c25fe6ab2caee7e446767a07c183758604",
+    "cues": [
+      [
+        0,
+        2.6172,
+        "Let’s follow a single request from start to finish."
+      ],
+      [
+        2.7972,
+        4.4841,
+        "The robot you see is a model."
+      ],
+      [
+        4.6641,
+        7.6138,
+        "The measurements come from a real table of glass readings."
+      ]
+    ]
+  },
+  "intro-water": {
+    "seconds": 7.2367,
+    "sha256": "0965ffe6c1629168937e71e20d5a5f4a6f5f95d779fe1a3838ebec6b1740d495",
+    "cues": [
+      [
+        0,
+        2.4465,
+        "We just looked up what happened to a piece of glass."
+      ],
+      [
+        2.6265,
+        7.0347,
+        "Now we’ll use published measurements to calculate how much light gets through water."
+      ]
+    ]
+  },
+  "intro-density": {
+    "seconds": 5.8002,
+    "sha256": "6820640da6ee29814c2f480e300a187c75c29e507e29bf4fbf8e80dc0994aa83",
+    "cues": [
+      [
+        0,
+        2.2673,
+        "We can ask a second question about water."
+      ],
+      [
+        2.4473,
+        5.5981,
+        "Would the same volume have the same mass on a warmer day?"
+      ]
+    ]
+  },
+  "intro-archive": {
+    "seconds": 9.6765,
+    "sha256": "aa762fe1064eff9597e039ee78bfdf6279216191ab6f531e9c5f24d12c023b96",
+    "cues": [
+      [
+        0,
+        2.6648,
+        "Let’s leave the instruments and open the archive."
+      ],
+      [
+        2.8448,
+        6.8215,
+        "These five folders hold published findings about ivacaftor."
+      ],
+      [
+        7.0015,
+        9.4745,
+        "Each one answers a different kind of question."
+      ]
+    ]
+  },
+  "intro-study": {
+    "seconds": 9.9725,
+    "sha256": "dafe621282956741f3f3c82e57f5d38e52c3df9fb76df5d7ce3e60253fd9cca8",
+    "cues": [
+      [
+        0,
+        3.6616,
+        "Our final example is a different medicine and a different question."
+      ],
+      [
+        3.8416,
+        7.369,
+        "We’ll read three reports about one colorectal cancer trial."
+      ],
+      [
+        7.549,
+        9.7705,
+        "Your earlier notes stay in the visit notebook."
+      ]
+    ]
+  }
+}

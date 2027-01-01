@@ -1,0 +1,11 @@
+{
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16220172/synonyms/JSON",
+  "excerpt": "First four synonyms in the PubChem compound record",
+  "CID": 16220172,
+  "Synonym": [
+    "Ivacaftor",
+    "873054-44-5",
+    "VX-770",
+    "Kalydeco"
+  ]
+}

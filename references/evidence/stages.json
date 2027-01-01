@@ -1,0 +1,62 @@
+[
+  {
+    "stage": 0,
+    "title": "Identify the molecule",
+    "question": "What does this request refer to?",
+    "finding": "Ivacaftor is the active ingredient in Kalydeco, a medicine for certain forms of cystic fibrosis. Older papers call the molecule VX-770.",
+    "why": "Connecting the names keeps a search for the molecule from missing older studies or counting the same compound twice.",
+    "limit": "A name match says nothing about who made a particular batch or what it contains. This case has no physical sample.",
+    "sources": [
+      "evidence-08",
+      "evidence-01",
+      "evidence-02"
+    ]
+  },
+  {
+    "stage": 1,
+    "title": "Target and ADME",
+    "question": "What does the molecule act on, and where does it go?",
+    "finding": "Researchers saw ivacaftor bound to CFTR, a channel that lets chloride ions cross the cell surface. Ivacaftor helps responsive channels open more often.",
+    "why": "ADME means absorption, distribution, metabolism and excretion. Food affects absorption, much of the drug binds to blood proteins, enzymes change it and most of the resulting material leaves in stool.",
+    "limit": "Binding alone cannot establish benefit. The ADME summary comes from later human data in a regulatory record. It does not reconstruct early testing.",
+    "sources": [
+      "evidence-03",
+      "evidence-02"
+    ]
+  },
+  {
+    "stage": 2,
+    "title": "A sheet of cells",
+    "question": "Does the channel’s behavior change in cells?",
+    "finding": "A 2009 study found that human airway cells with two CFTR variants, G551D and F508del, released more chloride with ivacaftor. The amount remained below the comparison group without cystic fibrosis.",
+    "why": "In a separate study, researchers read electrical current across a flat sheet of nasal cells. The signal reflects charged particles moving through the cell layer.",
+    "limit": "The two papers involved different samples. A response in a cell layer cannot tell us how a whole lung will behave.",
+    "sources": [
+      "evidence-04",
+      "evidence-05"
+    ]
+  },
+  {
+    "stage": 3,
+    "title": "A 3D tissue model",
+    "question": "Does a three-dimensional model tell the same story?",
+    "finding": "In the nasal study, changes in the size of tiny 3D cell structures called organoids generally tracked electrical responses in matched cell sheets. In one comparison, swelling better reflected the person’s reported response.",
+    "why": "A sheet reveals electrical current. An organoid encloses a space, so shifts in fluid can change its size. These views can disagree.",
+    "limit": "One example cannot predict an individual outcome. A separate study of a different CFTR variant found no response to ivacaftor in intestinal organoids.",
+    "sources": [
+      "evidence-05",
+      "evidence-07"
+    ]
+  },
+  {
+    "stage": 4,
+    "title": "External study review",
+    "question": "What did the animal study find, and who reviewed it?",
+    "finding": "A 2021 rat study reported that ivacaftor reduced some signs of airway inflammation. Inflammation persisted in some conditions. The authors report approval from the University of Alabama at Birmingham’s animal care and use committee.",
+    "why": "An animal study can reveal effects across several body systems. Here, improving channel function left another problem only partly resolved.",
+    "limit": "Approval covered that historical study only. The record cannot predict an individual’s response. Reading it does not authorize or send a request for new work.",
+    "sources": [
+      "evidence-06"
+    ]
+  }
+]

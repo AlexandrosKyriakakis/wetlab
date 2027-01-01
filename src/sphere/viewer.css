@@ -1,0 +1,120 @@
+.sky-open #hud,.sky-open #operatorDesk{display:none!important}
+.sky-open #view{opacity:1!important;filter:none!important}
+#skyRoom,#skyRoom *{box-sizing:border-box}
+#skyRoom[hidden],#skyRoom [hidden]{display:none!important}
+#skyRoom{position:fixed;inset:0;z-index:158;user-select:none;outline:none;color:#f7fdff;--pad:clamp(22px,3.8vw,82px);--edge:clamp(19px,3.2vh,51px);--surface:#081b25e8;--edge-line:#d8fff72e;--bar-col:#112833e6;--label:#cbdce5;--sp-shadow:0 12px 40px #02131e2b}
+#skyRoom .sp-pad{position:absolute;inset:0;touch-action:none;cursor:grab}
+#skyRoom .sp-pad.grabbing{cursor:grabbing}
+#skyRoom button,#skyRoom a{font:inherit;text-decoration:none;color:inherit;background:transparent;display:flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;appearance:none;border:0;outline-offset:1px;padding:0;min-width:36px;min-height:36px;line-height:1.28;transition:background .15s,color .15s}
+#skyRoom button:focus-visible,#skyRoom a:focus-visible{outline:2px solid var(--mint)}
+#skyRoom button:hover,#skyRoom a:hover{color:var(--mint)}
+#skyRoom .sp-actions,#skyRoom .sp-bar,#skyRoom .sp-resume,#skyRoom .sp-product{display:flex;align-items:center}
+#skyRoom .sp-toolbar{position:absolute;inset:var(--edge) var(--pad) auto;display:flex;align-items:center;gap:24px;pointer-events:none}
+#skyRoom .sp-toolbar:before,#skyRoom .sp-footer:before{content:'';position:absolute;z-index:-1;pointer-events:none;left:calc(-1 * var(--pad));right:calc(-1 * var(--pad))}
+#skyRoom .sp-toolbar:before{top:calc(-1 * var(--edge));height:calc(120px + var(--edge));background:linear-gradient(180deg,#0718249f,#07182440 60%,transparent)}
+#skyRoom .sp-footer:before{bottom:calc(-1 * var(--edge));height:calc(190px + 1.5 * var(--edge));background:linear-gradient(0deg,#051621ed,#071723ad 46%,transparent)}
+#skyRoom .sp-product{gap:9px;font-size:21px;font-weight:600;letter-spacing:-.04em}
+#skyRoom .sp-product svg{color:var(--mint)}
+#skyRoom .sp-product strong{font-weight:550}
+#skyRoom .sp-product b{letter-spacing:.015em;font:500 13px/1 var(--mono);color:var(--mint);border:1px solid #68f6d074;background:#06382cc4;padding:6px 8px;border-radius:20px;margin-left:4px}
+#skyRoom .sp-credit{display:flex;flex-direction:column;justify-content:center;border-left:1px solid #ffffff62;padding-left:22px;font-size:13px;font-weight:550;letter-spacing:-.01em;line-height:1.5;text-shadow:0 1px 5px #031623}
+#skyRoom .sp-credit small{font-size:12px;font-weight:430;color:#eef6fa}
+#skyRoom .sp-actions{pointer-events:all;margin-left:auto;border-radius:26px;background:var(--surface);padding:4px;box-shadow:var(--sp-shadow);gap:2px;border:1px solid var(--edge-line)}
+#skyRoom .sp-actions .sp-resume,#skyRoom .sp-actions a,#skyRoom .sp-links button,#skyRoom .sp-links a{font-size:13px;font-weight:560;background:var(--mint);color:#082829;border-radius:21px;padding:0 15px}
+#skyRoom .sp-actions .sp-resume:hover,#skyRoom .sp-actions a:hover,#skyRoom .sp-links :is(button,a):hover{background:#a6ffe8}
+#skyRoom .sp-actions button,#skyRoom .sp-bar button,#skyRoom .sp-nav>button{border-radius:24px}
+#skyRoom .sp-actions button:not(.sp-resume):hover,#skyRoom .sp-bar button:hover,#skyRoom .sp-nav>button:hover{background:#fff1}
+#skyRoom .sp-footer{position:absolute;inset:auto var(--pad) var(--edge);display:flex;justify-content:space-between;align-items:end;gap:22px;pointer-events:none}
+#skyRoom .sp-footer :is(button,.sp-stops){pointer-events:auto}
+#skyRoom .sp-caption{font:500 12px/1.26 var(--mono);letter-spacing:.072em;text-transform:uppercase;color:var(--mint)}
+#skyRoom .sp-left{display:flex;flex-direction:column;gap:6px;text-shadow:0 1px 8px #081e2ba6}
+#skyRoom .sp-left .sp-caption{color:#d5e7ee}
+#skyRoom .sp-left .sp-current{color:var(--mint)}
+#skyRoom .sp-title{display:flex;align-items:center;font-size:clamp(27px,2.1vw,48px);font-weight:520;letter-spacing:-.042em;line-height:1.16;gap:7px}
+#skyRoom .sp-title button{margin-top:4px}
+#skyRoom .sp-nav{display:flex;align-items:center;gap:8px;margin-left:-9px;margin-top:3px}
+#skyRoom .sp-stops{display:flex;align-items:center;height:36px}
+#skyRoom .sp-stops button{min-width:0;width:clamp(23px,2vw,42px);height:34px;padding:0 2px}
+#skyRoom .sp-stops button i{display:block;width:100%;height:4px;background:#d9ece97b;border-radius:6px;transition:height .25s,background .25s}
+#skyRoom .sp-stops button:hover i{height:6px;background:#e6fff7}
+#skyRoom .sp-stops button[aria-current=true] i{background:var(--mint)}
+#skyRoom .sp-controls{display:flex;gap:10px;align-items:center;pointer-events:auto}
+#skyRoom .sp-bar{padding:4px;border-radius:25px;border:1px solid #e0fffd40;background:#091c24a3;gap:3px}
+#skyRoom button[aria-pressed=true]{color:var(--mint);background:#78eed025;border-radius:20px}
+#skyRoom .sp-controls [data-sp=reset]{font:500 12px/1 var(--mono);width:46px;color:var(--mint)}
+#skyRoom .sp-idle{position:absolute;bottom:calc(var(--edge) + 10px);left:50%;transform:translateX(-50%);pointer-events:none;white-space:nowrap;font-size:13px;color:#e3f0f3;animation:sp-fallback 1.4s 6s forwards}
+@keyframes sp-fallback{to{opacity:0}}
+#skyRoom.sp-used .sp-idle,#skyRoom.sp-clear :is(.sp-idle,.sp-footer,.sp-toolbar,.sp-info){display:none}
+#skyRoom .sp-loading{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex;align-items:center;gap:12px;padding:14px 18px;font-size:14px;color:#f6fafb;border-radius:17px;background:var(--surface);border:1px solid var(--edge-line);box-shadow:var(--sp-shadow);white-space:nowrap}
+#skyRoom .sp-loading span::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;margin:0 11px 1px 0;background:var(--mint);animation:sp-breathe 1s ease-in-out infinite alternate}
+@keyframes sp-breathe{to{opacity:.42}}
+#skyRoom .sp-loading button{color:var(--mint)}
+#skyRoom .sp-pins{position:absolute;inset:0;pointer-events:none;z-index:0}
+#skyRoom .sp-pins button{pointer-events:all;position:absolute;top:-18px;left:-18px;color:#fff;cursor:pointer;gap:0;z-index:2;border-radius:50%}
+#skyRoom .sp-pins button i{width:24px;height:24px;border:1px solid #e1fbffbb;border-radius:50%;background:#10232ddf;box-shadow:0 2px 6px #0003;display:grid;place-items:center}
+#skyRoom .sp-pins button i::before{content:'';background:var(--mint);width:8px;height:8px;border-radius:50%}
+#skyRoom .sp-pins button span{position:absolute;white-space:nowrap;box-shadow:var(--sp-shadow);padding:8px 11px;top:3px;left:38px;border-radius:11px;background:var(--surface);font-size:12px;font-weight:510}
+#skyRoom .sp-pins .sp-flip span{left:auto;right:38px}
+#skyRoom .sp-pins button:is(:hover,:focus-visible){z-index:4;color:var(--mint)}
+#skyRoom .sp-pins button:is(:hover,:focus-visible) i{transform:scale(1.13)}
+#skyRoom .sp-pins .sp-tight:not(:hover,:focus-visible) span{display:none}
+#skyRoom .sp-info{position:absolute;z-index:7;bottom:calc(var(--edge) + 72px);right:var(--pad);background:var(--surface);backdrop-filter:blur(16px);border:1px solid var(--edge-line);padding:25px;border-radius:22px;box-shadow:var(--sp-shadow);width:min(434px,100% - var(--pad) * 2);max-height:calc(100% - 190px);overflow:auto;scrollbar-width:thin}
+#skyRoom .sp-info>button{position:absolute;right:11px;top:12px}
+#skyRoom .sp-info h2{font-size:25px;font-weight:530;letter-spacing:-.04em;line-height:1.2;margin:13px 10px 12px 0}
+#skyRoom .sp-info h3{margin:17px 0 5px;font-weight:560;font-size:15px}
+#skyRoom .sp-info p{color:#d5e4eb;font-size:14px;line-height:1.56;margin:0 0 12px;user-select:text}
+#skyRoom .sp-info .sp-fine{font-size:12px;color:#bbced6}
+#skyRoom .sp-links{display:flex;gap:7px;flex-wrap:wrap;margin-top:17px}
+#skyRoom .sp-picker{display:grid;grid-template-columns:42% 1fr;align-items:center;gap:15px;margin-top:15px}
+#skyRoom .sp-plan{position:relative;display:grid}
+#skyRoom .sp-plan button{position:absolute;transform:translate(-50%,-50%);width:23px;height:23px;min-width:0;min-height:0;border-radius:99px;background:#112430;color:#eefeff;border:1px solid #9abfc9;font:500 12px/1 var(--mono)}
+#skyRoom .sp-plan button[aria-current=true],#skyRoom .sp-plan button:hover{background:var(--mint);border-color:#90ffe4;color:#082323;z-index:1}
+#skyRoom .sp-picker>div+div button{font-size:13px;width:100%;border-radius:9px;padding:6px 8px;gap:12px;justify-content:start;text-align:left}
+#skyRoom .sp-picker>div+div button span{font:500 11px/1 var(--mono);color:var(--label)}
+#skyRoom .sp-picker>div+div button[aria-current=true]{color:var(--mint);background:#79edcc20}
+#skyRoom .sp-keyrow{margin-top:16px;border-top:1px solid var(--edge-line);padding-top:14px;font:500 11px/1.4 var(--mono);color:#b9cdd7}
+@media(max-width:1210px){#skyRoom .sp-idle{display:none}}
+@media(max-width:705px){
+ #skyRoom{--pad:18px;--edge:max(14px,env(safe-area-inset-bottom))}
+ #skyRoom .sp-toolbar{gap:4px;top:max(14px,env(safe-area-inset-top))}
+ #skyRoom .sp-product{gap:4px;font-size:17px}
+ #skyRoom .sp-product svg{width:26px}
+ #skyRoom .sp-product b{padding:4px 6px;font-size:11px}
+ #skyRoom .sp-credit{display:none}
+ #skyRoom .sp-actions{gap:0}
+ #skyRoom .sp-actions .sp-resume,#skyRoom .sp-actions a{font-size:12px;padding:0 10px}
+ #skyRoom .sp-footer{gap:7px;flex-direction:column;align-items:start}
+ #skyRoom .sp-footer:before{height:226px}
+ #skyRoom .sp-left{gap:0}
+ #skyRoom .sp-title{font-size:25px;line-height:1.2}
+ #skyRoom .sp-caption{font-size:10px}
+ #skyRoom .sp-nav{margin-top:0}
+ #skyRoom .sp-stops button{width:clamp(26px,8vw,35px)}
+ #skyRoom .sp-info{z-index:5;bottom:calc(var(--edge) + 59px);max-height:calc(100% - var(--edge) - 140px);padding:20px}
+ #skyRoom .sp-picker{grid-template-columns:34% 1fr;gap:8px}
+ #skyRoom .sp-plan button{height:19px;width:19px;font-size:11px}
+ #skyRoom .sp-info p{font-size:13px}
+ #skyRoom .sp-pins button:not(:hover,:focus-visible) span{display:none}
+}
+@media(max-width:490px){#skyRoom .sp-picker{display:block}#skyRoom .sp-plan{display:none}}
+@media(max-width:430px){#skyRoom [data-sp=full]{display:none}#skyRoom .sp-actions .sp-resume span{display:none}}
+@media(max-width:363px){#skyRoom .sp-product strong{display:none}#skyRoom .sp-bar{padding:2px;gap:0}#skyRoom .sp-controls{gap:6px}}
+@media(max-height:520px){#skyRoom{--pad:13px;--edge:9px}#skyRoom .sp-credit{display:none}#skyRoom .sp-info{max-height:calc(100% - 100px);bottom:50%;transform:translateY(50%);z-index:8}#skyRoom .sp-title{font-size:21px}#skyRoom .sp-footer{flex-direction:row;align-items:end;gap:4px}#skyRoom .sp-controls{gap:3px;flex-wrap:wrap;justify-content:flex-end}#skyRoom .sp-caption{font-size:10px}#skyRoom .sp-left{gap:1px}#skyRoom .sp-stops button{width:20px}#skyRoom .sp-nav{gap:1px}}
+@media(max-width:555px) and (max-height:520px){#skyRoom .sp-controls .sp-bar+.sp-bar{display:none}#skyRoom .sp-product strong{display:none}}
+@media(prefers-reduced-motion:reduce){#skyRoom *,#skyRoom *::before{animation:none!important;transition:none!important}}
+/* A shaded strip across only the center panel creates a false seam. */
+.panoramic #skyRoom .sp-toolbar:before,.panoramic #skyRoom .sp-footer:before{display:none}
+.panoramic #skyRoom :is(.sp-left,.sp-product,.sp-credit,.sp-idle,.sp-controls){
+  border-radius:20px;box-shadow:var(--sp-shadow);background:var(--surface);border:1px solid var(--edge-line)
+}
+.panoramic #skyRoom .sp-product{padding:7px 15px 7px 12px;border-radius:26px}
+.panoramic #skyRoom .sp-credit{padding:6px 16px}
+.panoramic #skyRoom .sp-toolbar{gap:9px}
+.panoramic #skyRoom .sp-left{padding:16px 21px 10px}
+.panoramic #skyRoom .sp-controls{border-radius:26px;gap:2px}
+.panoramic #skyRoom .sp-controls .sp-bar{background:transparent;border:0}
+.panoramic #skyRoom .sp-idle{padding:8px 18px}
+#skyRoom[data-ready=false] .sp-pins,#skyRoom[data-ready=false] .sp-idle{visibility:hidden}
+#skyRoom .sp-pad{transition:background-color .15s ease-out}
+#skyRoom[data-ready=false] .sp-pad{background-color:#081b2699}
+@media(prefers-reduced-motion:reduce){#skyRoom .sp-pad{transition:none}}

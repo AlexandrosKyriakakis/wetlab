@@ -1,0 +1,76 @@
+/* The orthographic camera reserves the same area this panel occupies. */
+#hud.isPlan #planInfo {
+  --p:21px;
+  position:absolute;display:flex;flex-direction:column;gap:18px;
+  inset:auto auto auto var(--edge);
+  width:clamp(251px,20vw,292px);
+  top:50%;transform:translateY(-50%);
+  padding:var(--p);z-index:3;box-shadow:0 12px 40px #00131d25,inset 0 0 0 1px #cfedff30;
+}
+#hud.isPlan #planInfo button {margin:0}
+#hud.isPlan #planInfo h2 {margin:9px 0 5px;line-height:1.08;letter-spacing:-.04em}
+#hud.isPlan #planInfo p {line-height:1.46;color:var(--muted)}
+#planInfo .planFacts {display:flex;flex-direction:column;gap:7px;margin:0;padding:16px 0;border-block:1px solid var(--line);font-size:12px}
+#planInfo .planFacts div,#planInfo .planLinks {display:flex;align-items:center;justify-content:space-between;gap:7px}
+#planInfo .planFacts dt {color:var(--muted)}
+#planInfo .planFacts dd {margin:0;color:#e8f6fa;font-feature-settings:"tnum"}
+#planInfo .planFacts span {opacity:.72;font-size:11px}
+#hud #planNote a {display:inline-flex;align-items:center;vertical-align:bottom;color:var(--mint);text-underline-offset:2px}
+#hud #planInfo .planLinks button {flex:1}
+#hud.isPlan #planInfo #planNote {font-size:11.5px;margin-top:-9px;color:#a6bbc5}
+#hud #planInfo .planLinks .secondary {min-height:36px;font-size:12px}
+#hud.isPlan #planGraphic,#hud.isPlan #planGraphic>* {position:absolute;inset:0;pointer-events:none}
+#planGraphic .planScale {color:#b4d2da;font:500 11px var(--mono)}
+#planGraphic .planLeaders {fill:none;stroke-linecap:round;stroke-linejoin:round}
+#hud.isPlan #points button.pin[data-pin] {
+  width:var(--spot);height:var(--spot);box-shadow:0 0 0 1.4px #ecffffd9 inset,0 1px 5px #1025338c;
+  background:#0b2836e6;z-index:2
+}
+#hud.isPlan #points button.pin[data-pin] i {width:calc(var(--spot) * .36);height:calc(var(--spot) * .36);box-shadow:0 0 0 3px #7cefe52b}
+#hud.isPlan #points button.pin[data-pin] span {
+  position:absolute;display:block;white-space:nowrap;max-width:none;
+  top:var(--tag-y)!important;left:var(--tag-x)!important;right:auto!important;transform:none!important;
+  padding:8px 11px;font-size:12px;font-weight:510;
+  color:#e4f2f6;border:1px solid #cae7f336;background:#0a1a24f5;box-shadow:0 2px 6px #0324331a;
+}
+#hud.isPlan #points button.pin[data-pin]:is(:focus-visible,:hover) span {color:var(--mint);border-color:#67f4d0b8;background:#14303c}
+#hud.isPlan #points button.pin[data-pin]:is(:focus-visible,:hover) {background:#0d6561}
+#hud.isPlan #points[data-small=yes] button.pin[data-pin] span {font-size:10.5px;padding:5px 7px;border-radius:7px}
+#hud.isPlan.planRail #guideBar {left:var(--edge);top:auto;bottom:var(--edge);right:auto}
+#hud.isPlan:not(.planRail) #guideBar {display:none}
+#hud.isPlan #planInfo[data-size=compact] {--p:14px;gap:12px;width:clamp(171px,26vw,228px);font-size:12px}
+#hud.isPlan #planInfo[data-size=compact] h2 {font-size:18px;margin:4px 0}
+#hud.isPlan #planInfo[data-size=compact] .planHead p {font-size:11px}
+#hud.isPlan #planInfo[data-size=compact] .planFacts {display:none}
+#hud.isPlan #planInfo[data-size=compact] #planNote {font-size:10.5px}
+#hud.isPlan #planInfo[data-size=compact] .planLinks .secondary {min-height:32px;padding:0 9px}
+#hud.isPlan #planInfo[data-size=compact] .planLinks {gap:5px}
+#hud.isPlan #planInfo[data-layout=rail] {top:calc(50% + 17px)}
+#hud.isPlan #planInfo[data-layout=rail][data-size=compact] {top:calc(50% + 28px)}
+#hud.isPlan #planInfo[data-layout=bottom] {
+  display:grid;grid-template-columns:1fr auto;grid-template-areas:'head links' 'note note';
+  gap:4px 8px;align-items:center;top:auto;left:50%;bottom:var(--edge);width:min(540px,100% - var(--edge) * 2);transform:translateX(-50%);padding:11px 15px 13px
+}
+#hud.isPlan #planInfo[data-layout=bottom] .planHead {grid-area:head}
+#hud.isPlan #planInfo[data-layout=bottom] .planHead h2 {font-size:17px;margin:0}
+#hud.isPlan #planInfo[data-layout=bottom] .planLinks {grid-area:links;justify-content:flex-end;gap:15px}
+#hud.isPlan #planInfo[data-layout=bottom] :is(.planHead p,.tag,.planFacts) {display:none}
+#hud.isPlan #planInfo[data-layout=bottom] #planNote {grid-area:note;margin:0;font-size:11px}
+#hud.isPlan #planInfo[data-short=yes] .planHead p {display:none}
+@media (max-height:610px) {
+  #hud.isPlan #guideBar {display:none}
+}
+@media (max-height:330px) {
+  #hud.isPlan #planInfo[data-layout=rail] {gap:6px;--p:10px}
+  #hud.isPlan #planInfo[data-layout=rail] #planNote {margin:1px 0}
+}
+@media (max-width:380px) {
+  #hud.isPlan #planInfo[data-layout=bottom] {padding:9px 11px}
+  #hud.isPlan #planInfo[data-layout=bottom] .planHead h2 {font-size:15px}
+  #hud.isPlan #planInfo[data-layout=bottom] .planLinks {gap:10px}
+}
+#hud.isPlan #planInfo[data-layout=bottom][data-short=yes] {gap:1px 8px;padding:6px 12px}
+#hud.isPlan #planInfo[data-layout=bottom][data-short=yes] #planNote {font-size:10px}
+#hud #planInfo .planLinks [data-do=cutaway]{padding-inline:10px}
+#hud.isPlan #planInfo[data-layout=bottom] .planLinks [data-do=cutaway] span,
+#hud.isPlan #planInfo[data-size=compact] .planLinks [data-do=cutaway] span{display:none}

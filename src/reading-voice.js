@@ -1,0 +1,8 @@
+export const readingVoice=[
+  'One question just arrived. What changed when researchers followed the same people for longer? We’ll read three reports from one cancer study.',
+  'Start with the people. Everyone in this trial had a particular kind of colorectal cancer that had spread. The two numbers on the screen show how many people were randomly assigned to each group. Together they account for all three hundred and seven participants. Keep those groups in mind.',
+  'What stops the clock? In this first report, the clock runs until the cancer gets worse, or the person dies. The dots mark the group medians. They’re eight point three months apart. The lines show uncertainty around the medians. We can’t take that difference and promise an individual eight more months of life.',
+  'The question changes here. For overall survival, the clock runs until death from any cause. Look at the comparison in the middle. The study’s rule required the number on the left to be smaller than the one on the right. It wasn’t. That left the question open. It didn’t show that the groups were the same.',
+  'Years later, the researchers could estimate how many people in each group were alive at five years. The estimates were just over ten percentage points apart. Some people changed treatments. They’re still counted with their original group. This is a later look at the same trial, and the earlier test stays on record.',
+  'A person can be alive five years later and still have cancer. These reports tell us about survival in a specific group. They cannot show that cancer will never return. At the end, all five chapters are saved. You can revisit any of them, check its sources, and write your own account.'
+]

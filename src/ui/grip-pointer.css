@@ -1,0 +1,19 @@
+.grip-travel{
+ position:fixed;inset:0;pointer-events:none;z-index:16;
+ color:#fafdff;--marker:#6dfadd;user-select:none
+}
+.grip-travel.blocked{--marker:#ffcc84}
+.grip-travel svg{position:absolute;inset:0;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.grip-travel .rim{stroke:#071924c7;stroke-width:5}
+.grip-travel .guide{stroke:#dbe8e99e;stroke-dasharray:1.2 6}
+.grip-travel .progress{stroke:var(--marker);stroke-width:2.4}
+.grip-travel circle{stroke:#062331;fill:#effcff}
+.grip-travel circle.point{fill:var(--marker);stroke-width:3}
+.grip-travel .readout{
+ position:absolute;display:grid;row-gap:5px;padding:13px 15px;
+ background:#081c28f5;border:1px solid #d6f5ff42;border-radius:12px;
+ box-shadow:0 10px 24px #02161c40;font-size:13px;
+ max-width:min(218px,calc(100vw - 20px))
+}
+.grip-travel .readout span{font:500 13px 'IBM Plex Mono',monospace;color:var(--marker);font-variant-numeric:tabular-nums}
+.grip-travel .readout small{font-size:11px;color:#bccdd5}

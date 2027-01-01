@@ -1,0 +1,129 @@
+#study #studyReference .fitTrigger{
+  position:relative;grid-area:1/1;align-self:end;justify-self:start;z-index:2;pointer-events:auto;
+  margin:11px;background:#0b202bec;color:#e0ffff;box-shadow:0 2px 6px #091c322a;
+  border:1px solid #ffffff20;font-size:12px;backdrop-filter:blur(16px)
+}
+#study #studyReference .fitTrigger svg{color:var(--mint)}
+#study #studyReference .fitTrigger:hover{background:#07151e}
+#study.isAligned>:not(#matchPhoto){display:none!important}
+#matchPhoto{
+  position:absolute;inset:0;display:grid;--column:clamp(298px,23vw,398px);
+  --bar:72px;--dark:#0d202b;--matte:#132c39;--space:clamp(18px,2.1vw,30px);
+  grid-template-areas:"bar side" "art side";grid-template-rows:var(--bar) minmax(0,1fr);
+  grid-template-columns:minmax(0,1fr) var(--column);outline:0;user-select:none
+}
+#study #matchPhoto button{font-size:13px;font-weight:550;min-height:36px;padding:8px 12px}
+#study #matchPhoto button:disabled{opacity:.42;cursor:default}
+#study #matchPhoto button svg{flex-shrink:0}
+#matchPhoto .matchArt{
+  grid-area:art;position:relative;overflow:hidden;touch-action:none;cursor:ew-resize;
+  background:var(--matte);isolation:isolate
+}
+#matchPhoto .matchArt.hasImage{background:none}
+#matchPhoto[data-mode="blend"] .matchArt{cursor:default}
+#matchPhoto .matchPaper{
+  position:absolute;box-shadow:0 0 0 12000px var(--matte);pointer-events:none
+}
+#matchPhoto .matchOriginal{position:absolute;inset:0;background:white;will-change:clip-path,opacity}
+#matchPhoto .matchOriginal img{width:100%;height:100%;display:block;max-height:none;max-width:none;object-fit:fill}
+#matchPhoto .matchLine{width:38px;transform:translateX(-50%);position:absolute;touch-action:none;display:grid;place-items:center;cursor:ew-resize}
+#matchPhoto .matchLine::before{
+  content:"";width:2px;position:absolute;top:0;bottom:0;background:#83ffdf;
+  box-shadow:0 0 0 .75px #082a395e,0 0 7px #12243485
+}
+#matchPhoto .matchLine i{
+  color:var(--mint);border:1px solid var(--mint);border-radius:24px;
+  position:relative;width:40px;height:40px;background:#0c2431;display:flex;
+  align-items:center;justify-content:center;box-shadow:0 3px 14px #06152136
+}
+#matchPhoto .matchArt.zoomed{cursor:grab}
+#matchPhoto .matchArt.zoomed:active{cursor:grabbing}
+#matchPhoto .matchMessage{display:grid;place-items:center;position:absolute;inset:0;color:#d9ebee;font-size:14px}
+#matchPhoto .hasImage .matchMessage{display:none}
+#matchPhoto .matchBar{
+  grid-area:bar;background:var(--matte);display:flex;align-items:center;justify-content:space-between;
+  padding:0 clamp(12px,1.8vw,32px);border-bottom:1px solid #c6edff13;gap:8px
+}
+#matchPhoto .matchBar>div{display:flex;align-items:center;background:var(--dark);padding:3px;border-radius:12px}
+#matchPhoto .matchBar .matchTags{background:none;padding:0;gap:15px}
+#matchPhoto .matchTags span{
+  line-height:1.55;display:flex;align-items:center;font-size:12px;gap:7px;color:#c5d9de
+}
+#matchPhoto .matchTags span::before{content:"";width:9px;height:9px;background:var(--mint);border-radius:50%}
+#matchPhoto .matchTags span:last-child::before{background:#add5ff}
+#study #matchPhoto .matchBar button{font-size:12px;padding:7px 10px;font-variant-numeric:tabular-nums}
+#matchPhoto .matchBar [data-fit=home]{min-width:80px}
+#matchPhoto .matchCard{
+  grid-area:side;display:flex;flex-direction:column;min-width:0;background:var(--dark);color:#eaf7fa;
+  padding:0 var(--space) var(--space);overflow:auto;scrollbar-width:thin;overscroll-behavior:contain
+}
+#matchPhoto .matchCard header{
+  position:sticky;z-index:2;top:0;display:flex;align-items:center;
+  justify-content:space-between;background:var(--dark);min-height:var(--bar);border-bottom:1px solid #c6edff1c
+}
+#matchPhoto .matchCard header span{display:flex;align-items:center;gap:10px;font-weight:500;font-size:14px}
+#matchPhoto .matchCard header span svg{color:var(--mint)}
+#study #matchPhoto .matchCard [data-fit=exit]{background:#e2ffff0e;border:1px solid #eedcfe18;padding:8px}
+#study #matchPhoto .matchCard [data-fit=exit]:hover{background:#e2ffff1c}
+#matchPhoto .matchDescription{padding:clamp(20px,4vh,58px) 0 0}
+#matchPhoto .matchDescription small{display:block;color:var(--mint);font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:600;line-height:1.5}
+#matchPhoto .matchDescription [role=heading]{font-size:clamp(23px,1.7vw,34px);letter-spacing:-.04em;font-weight:500;margin:10px 0 0;line-height:1.22;text-wrap:pretty}
+#matchPhoto p{font-size:13px;letter-spacing:0;line-height:1.52;color:#a6bbc5}
+#matchPhoto .matchNote{font-size:clamp(14px,.91vw,17px);line-height:1.55;color:#cee0e6;margin:15px 0 0}
+#matchPhoto .matchAdjust{padding:clamp(20px,3.8vh,44px) 0 clamp(12px,1.7vh,25px)}
+#matchPhoto .matchModes{display:grid;grid-template-columns:1fr 1fr;border:1px solid #ddfaff1a;padding:3px;border-radius:13px;background:#06151d}
+#study #matchPhoto .matchModes [aria-pressed=true]{color:#10202a;background:var(--mint)}
+#matchPhoto input{accent-color:var(--mint);width:100%;margin:18px 0 0;min-height:28px;display:block;cursor:pointer}
+#matchPhoto .matchQuick{display:flex;align-items:center;justify-content:space-between;margin-inline:-9px;color:#a4b9c3}
+#study #matchPhoto .matchQuick button{padding:3px 10px;min-height:31px;font-size:12px}
+#matchPhoto .matchQuick [aria-pressed=true]{color:var(--mint)}
+#matchPhoto .matchFooter{border-top:1px solid #c6edff1c;padding-top:18px}
+#matchPhoto .matchPages{display:flex;align-items:center;justify-content:space-between;margin:0 0 19px}
+#study #matchPhoto .matchPages button{border:1px solid #c6edff2b}
+#matchPhoto .matchPages span{font-size:12px;font-variant-numeric:tabular-nums}
+#matchPhoto .matchFooter p{margin:0 0 10px;text-wrap:pretty}
+#matchPhoto a{display:inline-flex;align-items:center;gap:9px;color:var(--mint);text-decoration:none;font-size:13px;margin-top:8px;padding:6px 0}
+#matchPhoto a:hover{text-decoration:underline}
+@media (max-height:690px){#matchPhoto{--bar:54px}
+  #matchPhoto .matchCard{--space:18px}
+  #matchPhoto .matchDescription{padding-top:14px}
+  #matchPhoto .matchDescription [role=heading]{font-size:21px;margin-top:5px}
+  #matchPhoto .matchNote{font-size:13px;margin-top:9px}
+  #matchPhoto .matchAdjust{padding:15px 0 10px}
+  #matchPhoto input{margin:8px 0 0}
+  #matchPhoto .matchFooter{padding-top:12px}
+  #matchPhoto .matchPages{margin:0 0 12px}
+}
+@media(max-width:850px) and (orientation:landscape){
+  #matchPhoto{--column:min(41vw,280px)}
+  #matchPhoto .matchCard{--space:15px}
+  #matchPhoto .matchTags{gap:7px!important}
+  #matchPhoto .matchTags span::before{display:none}
+  #matchPhoto .matchBar [data-fit=home] svg{display:none}
+  #matchPhoto .matchBar [data-fit=home]{min-width:45px}
+}
+@media(max-width:789px) and (min-height:580px), (max-height:579px) and (orientation:portrait){
+  #study #studyReference .fitTrigger{grid-area:1/2;font-size:11px;gap:6px;padding:8px;margin:6px;max-width:calc(100% - 12px)}
+  #study #studyReference .fitTrigger svg{width:14px;height:14px}
+}
+@media(max-width:789px) and (orientation:portrait), (max-width:585px){
+  #matchPhoto{--bar:52px;--space:16px;grid-template-areas:"bar" "art" "side";grid-template-rows:var(--bar) minmax(0,1fr) min(39%,314px);grid-template-columns:1fr}
+  #matchPhoto .matchBar{padding:0 58px 0 13px}
+  #matchPhoto .matchBar [data-fit=home] svg{display:none}
+  #matchPhoto .matchBar [data-fit=home]{min-width:50px}
+  #study #matchPhoto .matchBar button{padding:5px 8px;min-height:32px}
+  #matchPhoto .matchBar .matchTags{gap:10px}
+  #matchPhoto .matchTags span{gap:4px}
+  #matchPhoto .matchTags span::before{width:6px;height:6px}
+  #matchPhoto .matchCard header{position:absolute;top:0;right:9px;border:0;background:transparent}
+  #matchPhoto .matchCard header span,#matchPhoto .matchDescription small{display:none}
+  #matchPhoto .matchDescription{order:2;padding:12px 0}
+  #matchPhoto .matchDescription [role=heading]{font-size:19px;margin:0}
+  #matchPhoto .matchNote{font-size:13px;margin:6px 0 0}
+  #matchPhoto .matchAdjust{order:1;padding:12px 0 0}
+  #matchPhoto input{margin:5px 0 0}
+  #matchPhoto .matchFooter{order:3;padding:10px 0 20px}
+  #matchPhoto .matchPages{margin:0 0 11px}
+  #matchPhoto .matchQuick button{min-height:27px!important}
+}
+@media(max-width:350px){#matchPhoto .matchTags span::before{display:none}}

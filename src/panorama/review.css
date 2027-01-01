@@ -1,0 +1,14 @@
+#study .studyTools button.prToggle,#assembly .axTools button.prToggle,#drawing .diHeader button.prToggle{display:flex;align-items:center;justify-content:center;gap:8px;line-height:1.2;font-size:12px;padding:8px 11px;white-space:nowrap;margin-right:5px;width:auto;min-width:auto;height:34px}
+#assembly .axTools button.prToggle[aria-pressed=true],#study .studyTools button.prToggle[aria-pressed=true]{color:var(--mint);background-color:#67f4d00e}
+#drawing .diHeader .prActions{display:flex}
+#study.prLeft .studySide,#study.prLeft .studyTools .compareToggle{display:none!important}
+#study.prLeft .studyBar{right:auto;left:50%;transform:translateX(-50%)}
+#study.prLeft .studyTools{display:flex;align-items:center}
+#study.prLeft .prExchange{display:inline-flex;align-items:center;gap:7px;color:var(--mint)}
+@media(max-width:1250px){
+ #study .studyTools button.prToggle span,#drawing header button.prToggle span,#assembly .axTools button.prToggle span{display:none}
+}
+@media(max-width:860px){
+ #study.prLeft .prExchange span{display:none}
+ #study .studyTools button.prToggle,#assembly .axTools button.prToggle,#drawing .diHeader button.prToggle{padding:7px;margin:0}
+}

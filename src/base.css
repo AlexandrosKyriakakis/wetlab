@@ -1,0 +1,4 @@
+@import '@fontsource-variable/inter';
+@import '@fontsource/ibm-plex-mono/latin-500.css';
+:root{color-scheme:dark;--ink:#0a1922;--mint:#67f4d0;--paper:#f8fafb;--muted:#aec1cb;--line:#c5e1ef25;--mono:'IBM Plex Mono',monospace;font:14px/1.5 "Inter Variable",Arial,sans-serif;background:var(--ink);color:var(--paper)}
+body{margin:0;overscroll-behavior:none;overflow:hidden}#view{position:fixed;inset:0;width:100%;height:100%;touch-action:none}#splash{position:fixed;inset:0;background:#0a1922;display:grid;place-items:center;z-index:199}#splash strong{font-size:35px;font-weight:600;letter-spacing:-.05em}#splash span{font:12px var(--mono);letter-spacing:.16em;margin-left:12px;color:var(--mint)}#splash p{color:var(--muted);max-width:76vw}progress{width:242px;height:4px;accent-color:var(--mint)}

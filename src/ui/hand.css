@@ -1,0 +1,96 @@
+body.holding :is(#hud,#walkIndicator,#tips,#walkRoute,#pointerLook){visibility:hidden!important}
+#inHand #seatStatus{top:3.1vh}
+#inHand,#inHand *{box-sizing:border-box}
+#inHand{--hc-gap:clamp(16px,2.4vw,48px);position:fixed;inset:0;border:0;padding:0;margin:0;color:#faffff;max-width:none;max-height:none;width:100%;height:100%;background:none;overflow:hidden;font:500 14px/1.35 'Inter Variable',sans-serif;user-select:none;outline:none}
+#inHand::backdrop{background:none}
+#inHand .hc-surface{position:absolute;inset:0;cursor:grab;outline:none;touch-action:none}
+#inHand .hc-surface:active{cursor:grabbing}
+#inHand[data-mode=move] .hc-surface{cursor:move}
+#inHand :is(header,footer,.hc-meter){position:absolute;z-index:2;pointer-events:none;transition:opacity .15s}
+#inHand:is(.hc-quiet,.returning) :is(header,footer,.hc-meter){opacity:0;visibility:hidden}
+#inHand .hc-band{left:var(--hc-gap);right:var(--hc-gap);top:calc(var(--hc-gap) + env(safe-area-inset-top));display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+#inHand :is(.hc-name,.hc-strip,.hc-right,.hc-pair,.hc-meter){color:#f4fcff;background:linear-gradient(115deg,#112f3cf7,#0a1f2eef);box-shadow:0 10px 24px #01132128;backdrop-filter:blur(16px);border:1px solid #ffffff25;border-radius:17px}
+#inHand .hc-name{max-width:min(360px,45vw);padding:16px 21px}
+#inHand .hc-name h2{line-height:1.13;color:white;font-size:clamp(19px,1.56vw,29px);font-weight:550;letter-spacing:-.037em;margin:8px 0 6px}
+#inHand .hc-name p{color:#d8e6e9;line-height:1.45;margin:0;letter-spacing:0;font:450 13px 'Inter Variable',sans-serif}
+#inHand .hc-name small{font:500 11px var(--mono);letter-spacing:.065em;color:var(--mint)}
+#inHand .hc-right,#inHand .hc-strip,#inHand .hc-pair{display:flex;gap:3px;padding:5px;max-width:100%;pointer-events:auto}
+#inHand button{flex:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:36px;border:0;background:transparent;color:#e4f0f3;font:540 13px 'Inter Variable',sans-serif;line-height:1.15;letter-spacing:-.012em;padding:11px 13px;border-radius:11px;cursor:pointer;white-space:nowrap;touch-action:manipulation}
+#inHand button:hover,#inHand button:focus-visible{background:#ffffff1a;color:white}
+#inHand [aria-pressed=true]:is(button),#inHand button[data-hold=close]{background:#71efd1;color:#032a2d}
+#inHand .hc-meter{right:var(--hc-gap);top:calc(var(--hc-gap) + 59px + env(safe-area-inset-top));padding:16px 19px;font-size:12px;min-width:179px}
+#inHand .hc-meter :is(span,strong){display:block;font-weight:470}
+#inHand .hc-meter span{color:#c0d0d5}
+#inHand .hc-meter strong{font:500 14px var(--mono);margin:2px 0 11px}
+#inHand .hc-meter .hc-note{padding-top:10px;border-top:1px solid #ffffff30;color:var(--mint);font-size:11.5px}
+#inHand footer{bottom:calc(var(--hc-gap) + env(safe-area-inset-bottom));left:var(--hc-gap);right:var(--hc-gap);display:flex;align-items:center;flex-direction:column;gap:12px}
+#inHand .hc-strip{overflow:auto;scrollbar-width:none;overscroll-behavior:contain}
+#inHand .hc-help{display:flex;align-items:center;justify-content:space-between;gap:16px}
+#inHand .hc-hint{border-radius:16px;background:#08212bf4;color:#edfaff;font-size:12.5px;padding:11px 16px;box-shadow:0 5px 15px #0823301a}
+#inHand[data-mode=move] .hc-hint{display:none}
+@media(min-width:1900px){
+  #inHand button{font-size:15px;padding:14px 18px}
+  #inHand .hc-meter{top:calc(var(--hc-gap) + 78px)}
+  #inHand .hc-meter strong,#inHand .hc-name p{font-size:16px}
+  #inHand .hc-name small,#inHand .hc-meter span,#inHand .hc-hint{font-size:14px}
+}
+@media(max-width:850px),(max-height:660px){
+  #inHand{--hc-gap:12px}
+  #inHand .hc-hint{display:none}
+  #inHand .hc-name{max-width:calc(100% - 170px);padding:11px 14px}
+  #inHand .hc-name h2{font-size:16px;margin:5px 0 3px}
+  #inHand .hc-name p{font-size:11px}
+  #inHand .hc-name small{font-size:9px}
+  #inHand button{font-size:12px;padding:9px 10px}
+  #inHand :is(.hc-right,.hc-pair) button{padding:9px 7px;gap:4px;min-width:30px}
+  #inHand footer{gap:7px}
+  #inHand .hc-help{gap:8px}
+  #inHand .hc-meter{min-width:0;padding:8px 10px;font-size:10px;top:calc(64px + env(safe-area-inset-top))}
+  #inHand .hc-meter strong{font-size:11px;margin:0}
+  #inHand .hc-meter .hc-size>div:first-child,#inHand .hc-meter .hc-note{display:none}
+}
+@media(max-width:430px){
+  #inHand .hc-name{max-width:calc(100% - 143px)}
+  #inHand .hc-right button[data-hold=close] svg{display:none}
+  #inHand .hc-pair button:is([data-hold=rotate],[data-hold=move]) svg{display:none}
+}
+@media(max-height:480px){
+  #inHand{--hc-gap:7px}
+  #inHand .hc-name{max-width:52vw}
+  #inHand .hc-name p{display:none}
+  #inHand .hc-meter{display:none}
+  #inHand .hc-help{display:none}
+}
+
+/* The room and chat keep the same keyboard and voice state. */
+#inHand{z-index:16}
+body.holding #hud{z-index:22}
+body.holding #hud #panel[data-type=chat]:not([hidden]){visibility:visible;pointer-events:auto}
+body.holding #hud #toast:not([hidden]){visibility:visible}
+#inHand .hc-right [data-hold=talk]{padding-block:5px;color:#75f2d5}
+#inHand .hc-right [data-hold=talk] svg{width:21px;height:21px}
+#inHand.hc-near-right .hc-meter,body.holding:has(#panel[data-type=chat]:not([hidden])) #inHand .hc-meter{right:auto;left:var(--hc-gap);top:calc(var(--hc-gap) + 132px);pointer-events:none}
+#inHand.hc-near-left .hc-name{opacity:.13}
+#inHand.hc-near-right .hc-right{opacity:.25}
+#inHand.hc-near-right .hc-right:is(:hover,:focus-within){opacity:1}
+#inHand .hc-name,#inHand .hc-right{transition:opacity .2s}
+body.holding:has(#panel[data-type=chat]:not([hidden])) #inHand footer{right:calc(min(390px,39vw) + 3 * var(--hc-gap))}
+@media(max-width:1110px){
+  body.holding:has(#panel[data-type=chat]:not([hidden])) #inHand .hc-hint{display:none}
+}
+@media(min-width:701px){
+  body.holding #hud #panel[data-type=chat]:not([hidden]){top:calc(var(--edge) + 78px)}
+}
+@media(max-width:850px){
+  #inHand .hc-right :is([data-hold=place],[data-hold=talk]) span{display:none}
+  #inHand .hc-name{max-width:calc(100% - 190px)}
+  #inHand .hc-right [data-hold=talk]{padding:6px}
+}
+@media(max-width:700px){
+  #inHand.hc-near-right .hc-meter,body.holding:has(#panel[data-type=chat]:not([hidden])) #inHand .hc-meter{display:none}
+  body.holding:has(#panel[data-type=chat]:not([hidden])) #inHand footer{display:none}
+}
+@media(max-width:430px){
+  #inHand .hc-right button[data-hold=hide]{display:none}
+  #inHand .hc-name{max-width:calc(100% - 143px)}
+}

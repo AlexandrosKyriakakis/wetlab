@@ -1,0 +1,72 @@
+/* One optional view of the current simulation. All run controls and the Iris
+   conversation keep their existing nodes when switching views. */
+#operatorDesk:not([data-watch]) :is(.ow-tools,.ow-stage,.ow-notes),
+#operatorDesk[data-watch] :is(.od-question,.od-category,.od-intro h1,.od-live,.od-depth,.od-api){display:none}
+#operatorDesk [data-do=watch]{color:var(--d-accent)}
+#operatorDesk [data-do=watch][aria-pressed=true]{background:#67f4d00e;border:1px solid #67f4d048}
+#operatorDesk[data-watch] .od-instrument{
+  --gap:clamp(10px,1.66vh,24px);
+  height:100%;min-height:520px;display:grid;align-content:stretch;
+  grid-template-columns:1fr auto;grid-template-rows:auto minmax(0,1fr) auto auto;
+  padding:calc(1.25 * var(--gap)) clamp(15px,2.1vw,60px) calc(1.35 * var(--gap));
+  gap:var(--gap)
+}
+#operatorDesk[data-watch] .od-intro{display:flex;align-items:center;gap:1.55em}
+#operatorDesk[data-watch] .od-state{font-size:1.05em}
+#operatorDesk[data-watch] .od-clock{font-size:clamp(20px,min(2vw,3vh),36px);line-height:1.1}
+#operatorDesk[data-watch] .od-clock small{font-size:.67em}
+#operatorDesk[data-watch] .od-transport{grid-row:4;grid-column:1/-1}
+#operatorDesk[data-watch] .od-steps{padding-bottom:calc(var(--gap)*.6)}
+#operatorDesk[data-watch] .od-steps button{padding-block:.4em;row-gap:.64em}
+#operatorDesk .ow-tools,
+#operatorDesk .ow-switch,
+#operatorDesk .ow-switch label{display:flex;align-items:center}
+#operatorDesk .ow-tools{gap:.65em;font-size:var(--d-button)}
+#operatorDesk .ow-tools small{color:#b4cad5;font-size:.95em;margin-right:.65em}
+#operatorDesk .ow-auto{padding:.62em .78em;color:#c3d6e0}
+#operatorDesk .ow-auto[aria-pressed=true]{color:var(--d-accent);background:#67f4d013}
+#operatorDesk .ow-switch{background:#b4f2ff06;border:1px solid var(--d-line);border-radius:.68em}
+#operatorDesk .ow-switch button{padding:.64em .65em;color:#bdd2dc}
+#operatorDesk .ow-switch label{
+  position:relative;gap:.6em;justify-content:space-between;font-weight:510;
+  padding:.47em .42em;width:12.45em;white-space:nowrap;letter-spacing:-.02em
+}
+#operatorDesk .ow-lens{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font:inherit}
+#operatorDesk .ow-switch label:focus-within{outline:2px solid var(--d-accent);border-radius:.3em}
+#operatorDesk .ow-auto[aria-pressed=false]+.ow-switch{border-color:#67f4d059;color:var(--d-accent)}
+#operatorDesk .ow-stage{
+  grid-column:1/-1;min-width:0;min-height:0;container-type:size;
+  display:grid;place-items:center
+}
+#operatorDesk .ow-stage canvas{
+  display:block;aspect-ratio:16/9;width:min(100cqw,177.777778cqh);height:min(100cqh,56.25cqw);
+  border-radius:clamp(9px,1vw,23px);box-shadow:0 0 0 1px #bfd7ef2b,0 8px 28px #0000001c;
+  background:#102430
+}
+#operatorDesk .ow-notes{grid-column:1/-1;min-height:3.18em;align-content:center}
+#operatorDesk .ow-notes header{display:flex;gap:.88em;align-items:center}
+#operatorDesk .ow-notes :is(span,b){font:500 var(--d-label)/1.24 var(--d-mono);color:var(--d-accent)}
+#operatorDesk .ow-notes span{text-transform:uppercase;letter-spacing:.045em}
+#operatorDesk .ow-notes h2{
+  padding-left:.82em;border-left:1px solid #bfd7ef38;
+  font-size:1.13em;line-height:1.18;font-weight:550;letter-spacing:-.024em
+}
+#operatorDesk .ow-notes b{margin-left:auto}
+#operatorDesk .ow-notes p{font-size:.98em;line-height:1.4;margin-top:.36em}
+@media(max-width:1300px){
+  #operatorDesk .od-top .od-name,#operatorDesk[data-watch] .od-id{display:none}
+  #operatorDesk[data-watch] .od-intro{gap:.96em}
+  #operatorDesk .ow-tools{gap:.4em}
+  #operatorDesk .ow-tools small{margin-right:.25em}
+}
+@media(max-width:1030px){
+  #operatorDesk .ow-tools small{display:none}
+  #operatorDesk .od-top nav button{gap:4px;padding-inline:.46em}
+  #operatorDesk .ow-notes header{flex-wrap:wrap;gap:.4em}
+}
+@media(max-width:900px){
+  #operatorDesk[data-watch] .od-instrument{display:flex;min-height:0;height:auto}
+  #operatorDesk[data-watch] .od-intro,#operatorDesk .ow-tools{justify-content:space-between}
+  #operatorDesk[data-watch] .od-transport{order:5}
+  #operatorDesk .ow-stage{aspect-ratio:16/9;min-height:0;flex-shrink:0}
+}

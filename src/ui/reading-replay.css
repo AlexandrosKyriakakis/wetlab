@@ -1,0 +1,42 @@
+.rrShowsFilm{container-type:inline-size;container-name:reel}
+#readingRoom .rrShowsFilm>:not(.rrReel){display:none}
+.rrReel{
+  display:grid;grid-template-rows:auto minmax(0,1fr) auto;
+  position:absolute;inset:0;z-index:2;isolation:isolate;
+  min-width:0;min-height:0;background:#030f15;color:var(--rrText)
+}
+.rrReelBar,.rrReelText{
+  background:#102630;display:flex;align-items:center;gap:.66em;padding:.5em .9em
+}
+.rrReelBar{border-bottom:1px solid var(--rrRule);justify-content:space-between}
+.rrReelText{border-top:1px solid var(--rrRule);line-height:1.45;font-size:.96em;min-height:4.1em;box-sizing:border-box;color:var(--rrWhite)}
+.rrReelText span{max-width:74ch;margin:auto;text-wrap:balance;text-align:center;padding-right:2em}
+.rrReelBar label{display:flex;gap:.5em;align-items:center;flex:1;min-width:0;color:var(--rrMint)}
+.rrReelBar label>svg{height:1em;width:1em;flex:none}
+#readingRoom .rrReel :is(button,select){
+  font:inherit;color:inherit;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  padding:.49em;border:1px solid transparent;border-radius:.59em;min-width:0;background:transparent;font-size:.9em;gap:.5em
+}
+#readingRoom .rrReel button{flex-shrink:0}
+#readingRoom .rrReel select{max-width:100%;text-overflow:ellipsis;background-color:var(--rrLayer)}
+#readingRoom .rrReel button>svg{width:1.32em;height:1.32em}
+#readingRoom .rrReel :is(button,select):hover{background:#ffffff12}
+#readingRoom .rrReel button[aria-pressed=true]{color:var(--rrMint);border-color:#83e1cf31;background:#63d8c019}
+.rrReelPicture{display:grid;place-items:center;min-height:0;min-width:0;background:black;position:relative}
+.rrReelPicture video{width:100%;height:100%;position:absolute;inset:0;object-fit:contain}
+.rrReelError{padding:2em;line-height:1.55}
+.rrReelError a,.rrMediaLinks a{color:var(--rrMint);text-underline-offset:.28em}
+.rrMediaLinks{margin-top:.75em}
+#readingRoom .rrNotesLeft.rrShowsFilm{position:relative;overflow:hidden;padding:0}
+@container reel (width < 36em){
+  .rrReelBar{gap:.15em;padding:.36em}
+  .rrReelBar label{gap:.09em}
+  .rrReelStop span{display:none}
+  .rrReelText{font-size:.87em;padding:.38em .59em}
+  .rrReelText span{padding-right:.2em}
+}
+@media(max-width:740px){
+  #readingRoom .rrPage.rrWatch:has(.rrShowsFilm){grid-template-rows:calc(56.25vw + 8.8em) auto}
+  #readingRoom .rrNotesLeft.rrShowsFilm{min-height:calc(56.25vw + 8.8em);border-top:1px solid var(--rrRule)}
+  .rrReelStop span{display:none}
+}

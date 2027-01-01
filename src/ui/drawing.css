@@ -1,0 +1,143 @@
+#drawing,#drawing *{box-sizing:border-box}
+#drawing{--ds-paper:#f6faf9;--ds-ink:#113444;--ds-green:#006c61;--ds-line:#b8ced1;--ds-grid:#89aeb720;
+ --head:68px;--foot:59px;font:14px/1.48 'Inter Variable',Arial,sans-serif;
+ display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:var(--head) minmax(0,1fr) var(--foot);
+ margin:0;padding:0;position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;overflow:hidden;
+ background:#10212c;border:none;color:white;overscroll-behavior:contain}
+#drawing:not([open]),#drawing [hidden]{display:none!important}
+#drawing::backdrop{background:#10212c}
+#drawing button,#drawing a{font:500 13px/1.25 'Inter Variable',sans-serif;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;
+ color:inherit;background:none;text-decoration:none;border:0;border-radius:8px;min-height:34px;padding:8px 10px}
+#drawing button svg,#drawing a svg{flex:0 0 auto}
+#drawing button:hover{background:#f2ffff12}
+#drawing button[aria-pressed=true]{color:var(--mint);background:#50d3bb21}
+#drawing :is(button,input,summary,a,figure):focus-visible{outline:2px solid #23a99b;outline-offset:-2px}
+#drawing .diHeader,#drawing footer,#drawing nav,#drawing .diControls,#drawing .diBrand,#drawing .diResults form{display:flex;align-items:center;gap:5px}
+#drawing .diHeader,#drawing footer{padding:0 18px}
+#drawing .diBrand{gap:10px;font-size:17px;font-weight:595;letter-spacing:-.03em;padding-right:24px;border-right:1px solid var(--line);margin-right:15px}
+#drawing .diBrand svg{color:var(--mint)}
+#drawing .diSpacer{flex:1}
+#drawing .diSelect{min-width:0;background:#ffffff0b;justify-content:flex-start;padding:11px 15px;gap:12px}
+#drawing .diSelect b{font-size:15px;font-weight:550;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#drawing .diSelect small{font:12px var(--mono);color:var(--mint);white-space:nowrap}
+#drawing .diSelect svg{margin-left:auto;color:var(--muted)}
+#drawing [data-di=prev],#drawing [data-di=next],#drawing [data-di=close]{padding:8px}
+#drawing [data-di=close]{margin-left:7px;color:var(--paper);background:#ffffff0d}
+#drawing .diMain{min-height:0;min-width:0;position:relative;display:flex;overflow:hidden}
+#drawing main{background:var(--ds-line);color:var(--ds-ink);position:relative;display:grid;grid-template-columns:var(--first,1fr) minmax(0,1fr);
+ grid-template-rows:var(--high,1fr) minmax(0,1fr);grid-template-areas:'top iso' 'front right';gap:1px;flex:1;min-width:0;isolation:isolate}
+#drawing [data-di-view=front]{grid-area:front}
+#drawing [data-di-view=top]{grid-area:top}
+#drawing [data-di-view=right]{grid-area:right}
+#drawing [data-di-view=iso]{grid-area:iso}
+#drawing.diSingle main{display:block}
+#drawing.diSingle main figure{position:absolute;inset:0}
+#drawing figure{position:relative;overflow:hidden;touch-action:none;user-select:none;outline:0;margin:0;
+ background-color:var(--ds-paper);background-image:linear-gradient(to right,var(--ds-grid) 1px,transparent 1px),linear-gradient(to bottom,var(--ds-grid) 1px,transparent 1px);
+ background-position:center center;background-size:32px 32px}
+#drawing figure[data-di-view=iso]{background-color:#edf5f5}
+#drawing figure:not([data-zoom="1.00"]){cursor:grab}
+#drawing figure:not([data-zoom="1.00"]):active{cursor:grabbing}
+#drawing.diMeasuring figure{cursor:crosshair}
+#drawing .diPlane,#drawing .diInk{position:absolute;left:0;top:0;pointer-events:none}
+#drawing .diPlane canvas{display:block;width:100%;height:100%}
+#drawing .diInk{width:100%;height:100%}
+#drawing figcaption,#drawing .diCorner{position:absolute;top:6px;display:flex;align-items:center;gap:6px;height:30px}
+#drawing figcaption{left:10px;pointer-events:none;background:#f6faf9e6;border-radius:6px;padding:2px 6px}
+#drawing figcaption span{font:11px var(--mono);color:#52747c;text-transform:uppercase}
+#drawing figcaption b{font-size:12px;font-weight:630;letter-spacing:.01em}
+#drawing .diScale:not(:empty){border-left:1px solid var(--ds-line);padding-left:7px;margin-left:4px}
+#drawing .diCorner{right:7px;gap:1px}
+#drawing .diCorner button{color:#496771;min-height:29px;height:29px;padding:5px 7px;background:#f6faf9ea}
+#drawing .diCorner button:hover,#drawing .diCorner button[aria-pressed=true]{background:#d5e8e8;color:var(--ds-green)}
+#drawing .diInk text{font:11.5px var(--mono);fill:var(--ds-green);text-anchor:middle}
+#drawing .diSpan path{stroke:#198378;fill:none;stroke-width:1}
+#drawing .diTag{fill:var(--ds-paper)}
+#drawing .diRuler rect,#drawing .diRuler circle{fill:#194b98;stroke:white;stroke-width:1.55}
+#drawing .diRuler text{font-size:12.5px;fill:white}
+#drawing .diRuler text.diDot{stroke:#fff;stroke-width:3;paint-order:stroke;fill:#1f4991}
+#drawing .diRuler line{stroke:#194b98;stroke-width:2}
+#drawing .diRuler line.diRulerBase{stroke:white;stroke-width:4}
+#drawing .diRuler.preview .diRulerLine{stroke-dasharray:4 4}
+#drawing .diStatus{flex:1;text-align:center;color:#b9c9cf;font-size:12px}
+#drawing.diMeasuring .diStatus{color:var(--mint)}
+#drawing footer nav,#drawing footer .diControls{gap:2px}
+#drawing footer button{font-size:12px}
+#drawing footer [data-di=ruler]{margin-left:5px;background:#ffffff0b}
+#drawing footer [data-di=ruler][aria-pressed=true]{background:var(--mint);color:#133835}
+#drawing .diLoading,#drawing .diNotice{position:absolute;z-index:5;pointer-events:none;background:#102633e8;color:white;border:1px solid #fff3;border-radius:12px;
+ padding:12px 17px;font-size:13px;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 6px 24px #042c3a21}
+#drawing .diNotice{top:auto;bottom:calc(var(--foot) + 10px);transform:translateX(-50%);width:max-content;max-width:90vw}
+#drawing aside{flex:0 0 clamp(320px,23vw,398px);min-height:0;display:flex;flex-direction:column;background:#fff;color:var(--ds-ink);border-left:1px solid var(--ds-line);font-size:13px}
+#drawing.diFold aside{position:absolute;inset:0 0 0 auto;z-index:3;box-shadow:-12px 0 46px #0e2c4123;width:min(357px,94vw)}
+#drawing .diBody{flex:1;padding:24px;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-color:#bdcfd5 transparent;scrollbar-width:thin}
+#drawing .diLabel,#drawing .diMatches h4{font:11px var(--mono);text-transform:uppercase;color:var(--ds-green);letter-spacing:.075em}
+#drawing .diLabel.diSplit{margin-top:22px;border-top:1px solid #cfdddf;padding-top:20px;margin-bottom:12px}
+#drawing .diBody dl{display:flex;justify-content:space-between;margin:16px 0}
+#drawing .diBody dl dt{font-size:12px;color:#456573}
+#drawing .diBody dl dd{margin:2px 0;font:clamp(15px,1.26vw,19px) var(--mono)}
+#drawing .diBody p,#drawing .diBody .diFootnote{line-height:1.61;color:#3e5962;margin:8px 0}
+#drawing .diBody article{margin-top:17px}
+#drawing .diBody article header{display:flex;align-items:baseline;gap:6px;justify-content:space-between}
+#drawing .diBody article strong{font-size:13px;font-weight:625}
+#drawing .diBody article p{margin:6px 0;font-size:12.5px;line-height:1.5}
+#drawing .diBody .diSpecs{display:flex;flex-wrap:wrap;gap:4px 13px;font:13px var(--mono);color:var(--ds-green);margin-top:5px}
+#drawing .diBody a{color:#185686;padding:0;justify-content:flex-start;min-height:0}
+#drawing .diBody .diCite{flex:none;font:11px var(--mono);gap:2px}
+#drawing .diBody .diToParent{font-size:12.5px;color:#126557;background:#e6f4f1;padding:8px 10px;margin-top:3px}
+#drawing .diBody a:hover,#drawing .diBody summary:hover{text-decoration:underline}
+#drawing .diBody .diGuide{margin-top:19px;border-radius:9px;background:#f2f7f7;padding:11px 13px}
+#drawing .diBody .diGuide summary{font-weight:550;font-size:12.7px;cursor:pointer}
+#drawing .diBody .diLinks a{display:flex;line-height:1.4;padding-bottom:11px;font-size:12.5px;justify-content:space-between}
+#drawing .diBody .diFootnote{font-size:11.5px;color:#55737d}
+#drawing .diResults{position:absolute;z-index:10;top:calc(var(--head) - 4px);left:clamp(10px,14vw,224px);width:min(410px,95vw);max-height:calc(100% - var(--head) - 24px);overflow:hidden;
+ border:1px solid #344d59;border-radius:14px;background:#132834;box-shadow:0 20px 70px #0005;display:flex;flex-direction:column}
+#drawing .diResults form{flex:none;margin:11px;border:1px solid #37505b;border-radius:7px;padding:4px 4px 4px 11px;background:#0b1c28;color:#d4ede9}
+#drawing .diResults input{background:none;color:white;border:none;outline:0;flex:1;min-width:0;font:14px 'Inter Variable',sans-serif;padding:8px}
+#drawing .diResults input:focus-visible{outline:none}
+#drawing .diResults form:focus-within{border-color:var(--mint)}
+#drawing .diMatches{overflow-y:auto;overscroll-behavior:contain;min-height:0;padding:0 9px 10px}
+#drawing .diMatches h4{margin:12px 10px 6px;color:#97bcc2}
+#drawing .diMatches button{display:flex;width:100%;justify-content:flex-start;gap:13px;text-align:left;font-weight:400}
+#drawing .diMatches button[data-type=whole]{font-weight:650}
+#drawing .diMatches button[aria-current=true]{background:#2b574f;color:var(--mint)}
+#drawing .diMatches small{font:11px var(--mono);color:#9bb6be}
+#drawing .diEmpty{margin:11px;font-size:13px;color:var(--muted)}
+@media(max-width:1030px){
+  #drawing .diStatus{font-size:11px;padding:0 9px}
+  #drawing .diBrand span,#drawing .diHeader button:not(.diSelect) span{display:none}
+  #drawing .diBrand{padding-right:13px;margin-right:6px}
+  #drawing .diHeader,#drawing footer{padding:0 11px}
+  #drawing footer button{padding:8px}
+}
+@media(max-width:840px){
+  #drawing .diBrand{display:none}
+  #drawing .diControls button span{display:none}
+  #drawing .diScale{display:none}
+  #drawing .diResults{left:10px}
+}
+#drawing.diCompact{--head:54px;--foot:68px}
+#drawing.diCompact .diHeader{padding:0 5px;gap:0}
+#drawing.diCompact .diHeader button{padding:7px}
+#drawing.diCompact .diSelect{gap:4px}
+#drawing.diCompact .diHeader .diSelect b{font-size:13px}
+#drawing.diCompact footer{flex-wrap:wrap;justify-content:center;gap:0 9px;padding:4px}
+#drawing.diCompact .diStatus{flex:1 0 100%;order:3;line-height:1.25}
+#drawing.diCompact footer button{padding:6px}
+#drawing.diCompact .diBody{padding:16px}
+#drawing.diCompact .diCorner button{height:34px;min-width:34px}
+@media(max-width:620px){
+  #drawing.diCompact .diSpacer,#drawing.diCompact .diSelect small{display:none}
+  #drawing.diCompact .diSelect{flex:1}
+  #drawing.diCompact footer nav,#drawing.diCompact footer .diControls{gap:0}
+  #drawing.diCompact footer{justify-content:space-evenly;gap:0}
+  #drawing.diCompact [data-di=close]{margin-left:0}
+}
+@media(max-width:405px){
+  #drawing.diCompact footer button{padding:5px;font-size:11.5px}
+  #drawing.diCompact .diHeader button{padding:6px}
+  #drawing.diCompact .diStatus{font-size:10px}
+}
+@media(max-width:355px){
+  #drawing.diCompact footer [data-di=in],#drawing.diCompact footer [data-di=out]{display:none}
+}

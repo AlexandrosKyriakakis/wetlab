@@ -1,0 +1,173 @@
+{
+  "primer-name": {
+    "seconds": 11.2085,
+    "sha256": "114f461d8cecfed8abe4468eeb9d5c3bbac064e9852d6f115648d0570e3222b7",
+    "cues": [
+      [
+        0,
+        2.7375,
+        "The medicine in this study is pembrolizumab."
+      ],
+      [
+        2.9175,
+        5.0541,
+        "You may also see the brand name Keytruda."
+      ],
+      [
+        5.2341,
+        7.2903,
+        "These are two names for the same medicine."
+      ],
+      [
+        7.4703,
+        11.0065,
+        "It is a type of immunotherapy that acts on the immune system."
+      ]
+    ]
+  },
+  "primer-cell": {
+    "seconds": 13.4364,
+    "sha256": "783df304ddfa2411d2f48a264c891f1a9f58bd3cd70923f293d30fbc4493dee6",
+    "cues": [
+      [
+        0,
+        2.2242,
+        "Look at the folded surface of this T cell."
+      ],
+      [
+        2.4042,
+        6.0001,
+        "A T cell is a white blood cell that helps defend the body."
+      ],
+      [
+        6.1801,
+        9.1239,
+        "This electron micrograph came from a healthy donor."
+      ],
+      [
+        9.3039,
+        11.119,
+        "It shows the surface of one cell."
+      ],
+      [
+        11.299,
+        13.2344,
+        "It cannot show whether a treatment worked."
+      ]
+    ]
+  },
+  "primer-signal": {
+    "seconds": 14.1016,
+    "sha256": "d64af7446342691ef789a680d576b8303a5a4cd1a9978bd7321688ea350c1a4c",
+    "cues": [
+      [
+        0,
+        2.6292,
+        "Immune checkpoints help protect healthy tissue."
+      ],
+      [
+        2.8092,
+        5.6473,
+        "Here, PD-1 is a protein on a T cell."
+      ],
+      [
+        5.8273,
+        10.5324,
+        "Its partner, PD-L1, can appear on another cell, including a cancer cell."
+      ],
+      [
+        10.7124,
+        13.8995,
+        "When they meet, the signal can slow the T cell response."
+      ]
+    ]
+  },
+  "primer-target": {
+    "seconds": 12.9633,
+    "sha256": "2322b133e43c892df9ee3f2f7d2c3cad146da04c2d62e09514adbb34dbe237de",
+    "cues": [
+      [
+        0,
+        3.3907,
+        "Pembrolizumab binds to PD-1 on the T cell."
+      ],
+      [
+        3.5707,
+        5.5463,
+        "That can interrupt the signal we just saw."
+      ],
+      [
+        5.7263,
+        9.965,
+        "This helps explain how an immune response against cancer can continue."
+      ],
+      [
+        10.145,
+        12.7613,
+        "Immune effects can also harm healthy tissue."
+      ]
+    ]
+  },
+  "primer-history": {
+    "seconds": 17.3804,
+    "sha256": "9f19b3a7d9c63791a4ca64d3e34d942ab89ea0e945d2836137fc5bfcf741ccf5",
+    "cues": [
+      [
+        0,
+        3.7475,
+        "In 1992, Tasuku Honjo discovered PD-1."
+      ],
+      [
+        3.9275,
+        7.0004,
+        "Later work clarified its role in the immune response."
+      ],
+      [
+        7.1804,
+        11.0492,
+        "Historical animal findings helped motivate research in people."
+      ],
+      [
+        11.2292,
+        13.5235,
+        "That history concerns a general idea."
+      ],
+      [
+        13.7035,
+        17.1784,
+        "The colorectal cancer trial asked a more specific question."
+      ]
+    ]
+  },
+  "primer-group": {
+    "seconds": 16.3081,
+    "sha256": "cc48cf381a7dcd2c7566d9aecf16eb635a1bd0ab5c9812483c5054563e9220b6",
+    "cues": [
+      [
+        0,
+        4.9902,
+        "The researchers studied 307 people with metastatic colorectal cancer."
+      ],
+      [
+        5.1702,
+        8.2481,
+        "Their cancers had at least one of the two features shown here."
+      ],
+      [
+        8.4281,
+        10.5528,
+        "These features describe the study group."
+      ],
+      [
+        10.7328,
+        13.2783,
+        "PD-1 is the target of the medicine."
+      ],
+      [
+        13.4583,
+        16.106,
+        "That distinction matters when you read the results."
+      ]
+    ]
+  }
+}

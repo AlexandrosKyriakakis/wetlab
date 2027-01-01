@@ -1,0 +1,28 @@
+body.walkingTo #hud{visibility:hidden!important;pointer-events:none}
+#walkIndicator{position:fixed;left:50%;bottom:clamp(18px,4.6vh,60px);transform:translateX(-50%);border-radius:24px;padding:12px 14px;display:flex;align-items:center;gap:15px;font-family:'Inter Variable',sans-serif;max-width:calc(100% - 28px);width:max-content;background:#0d222eed;backdrop-filter:blur(16px);color:var(--paper);border:1px solid #e1fbff29;box-shadow:0 6px 21px #02132240;pointer-events:none}
+#walkIndicator[hidden]{display:none}
+#walkIndicator .walkSign{background:#78ffe216;display:grid;place-items:center;width:42px;height:42px;border-radius:15px;color:var(--mint);flex:none}
+#walkIndicator .walkPlace{min-width:0;width:200px}
+#walkIndicator small{text-transform:uppercase;display:block;font:500 10.5px/1.3 var(--mono);letter-spacing:.065em;color:var(--mint)}
+#walkIndicator strong{display:block;font-size:16px;margin:2px 0 6px;line-height:1.2;font-weight:560;letter-spacing:-.02em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#walkIndicator .walkPlace div{overflow:hidden;background:#d3fcf829;border-radius:5px;height:2px}
+#walkIndicator i{transform-origin:left;display:block;height:100%;background:var(--mint)}
+#walkIndicator .walkMeters{min-width:70px;font:500 12.5px var(--mono);text-align:center;white-space:nowrap}
+#walkIndicator button{padding:10px 12px;white-space:nowrap;display:flex;align-items:center;gap:4px;background:#d2f6ff15;color:var(--paper);font:500 13px 'Inter Variable';border:0;border-radius:13px;pointer-events:auto;cursor:pointer}
+#walkIndicator button:hover{background:#d2f6ff28}
+#walkIndicator button:focus-visible{outline:2px solid var(--mint)}
+#hud .walkSwitch{display:flex;gap:5px;padding:4px;background:#00121d60;border-radius:12px;margin:13px 0 8px}
+#hud .walkSwitch button{display:inline-flex;justify-content:center;flex:1;align-items:center;height:35px;font-size:13px;border-radius:9px;color:#c5d4db}
+#hud .walkSwitch button[aria-pressed=true]{background:#75ffe11c;color:var(--mint)}
+#hud .tourPedestrian{margin:4px 0 9px;width:100%;min-height:44px;background:#7dffdb10;border:1px solid #abfff125;padding:10px 12px;border-radius:13px;display:flex;align-items:center;justify-content:flex-start;gap:10px;text-align:left;color:var(--mint)}
+#hud .tourPedestrian:hover{background:#7dffdb1c}
+#hud .tourPedestrian span{font-size:13px;font-weight:550;line-height:1.4}
+#hud .tourPedestrian small{display:block;color:#c8dce2;font:400 12.5px/1.43 'Inter Variable';letter-spacing:0;text-transform:none}
+@media(max-width:550px){
+ #walkIndicator{gap:9px;padding:12px}
+ #walkIndicator .walkSign,#walkIndicator button span{display:none}
+ #walkIndicator .walkMeters{min-width:61px;font-size:11.5px}
+ #walkIndicator button{padding:12px}
+ #walkIndicator small{font-size:9.5px}
+ #walkIndicator strong{font-size:14px}
+}

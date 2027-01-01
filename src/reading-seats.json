@@ -1,0 +1,77 @@
+[
+  {
+    "id": "tablet",
+    "name": "Request mirror",
+    "label": "Tablet",
+    "eye": [
+      -0.369,
+      1.56,
+      1.733
+    ],
+    "target": [
+      -0.404,
+      1.5,
+      2.06847
+    ],
+    "size": [
+      0.227,
+      0.1576
+    ],
+    "roughness": 0.16,
+    "pixels": [
+      2360,
+      1640
+    ],
+    "reference": "office-04"
+  },
+  {
+    "id": "imac",
+    "name": "Laboratory report",
+    "label": "Review desk",
+    "eye": [
+      -2.106,
+      1.193,
+      3.849
+    ],
+    "target": [
+      -2.7329900831,
+      1.0532252682,
+      3.8045
+    ],
+    "size": [
+      0.52,
+      0.2925
+    ],
+    "roughness": 0.235,
+    "pixels": [
+      4480,
+      2520
+    ],
+    "reference": "office-01"
+  },
+  {
+    "id": "archive",
+    "name": "Retrospective · Concept drawings",
+    "label": "Archive screen",
+    "eye": [
+      1.978,
+      1.365,
+      -1.182
+    ],
+    "target": [
+      2.5997,
+      1.196,
+      -1.25
+    ],
+    "size": [
+      0.52704,
+      0.29646
+    ],
+    "roughness": 0.315,
+    "pixels": [
+      1920,
+      1080
+    ],
+    "reference": "instruments-07"
+  }
+]

@@ -1,0 +1,109 @@
+/* The gamepad sheets use the room's type, tint and glass border. All sizing
+   follows the local viewing surface, including the lower laptop screen. */
+:is(#padDeck,#padType){
+  --pcLine:#d3f6ff20;--pcMint:#8ceec9;--pcDim:#b4cbd3;
+  box-sizing:border-box;padding:0;max-width:none;max-height:93dvh;width:min(94vw,53em);
+  border:1px solid #a7d5dc4f;background:radial-gradient(ellipse at 0 0,#1a424a 0%,#102932 40%,#0a1c26 86%);
+  color:#f1fbfa;color-scheme:dark;box-shadow:0 2em 7em #00101685;margin:auto;overflow:hidden;
+  font:450 clamp(14px,min(1.34vw,2.03vh),31px)/1.4 Inter,-apple-system,sans-serif;
+  letter-spacing:-.012em;text-align:left;border-radius:1.5em
+}
+:is(#padDeck,#padType)[open]{display:flex;flex-direction:column}
+:is(#padDeck,#padType)::backdrop{background:#021218a6;backdrop-filter:blur(8px)}
+:is(#padDeck,#padType) *{box-sizing:border-box}
+:is(#padDeck,#padType) button{display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:none;font:inherit;border:1px solid var(--pcLine);border-radius:.76em;line-height:1.3;padding:.55em;background:#defaff09;color:inherit;outline:none;min-width:0;min-height:0;letter-spacing:inherit}
+:is(#padDeck,#padType) button:hover{border-color:#8ceec9a8}
+:is(#padDeck,#padType) .pcTop{display:flex;align-items:center;justify-content:space-between;gap:1em;padding:1.46em 1.8em 1.13em}
+:is(#padDeck,#padType) .pcCap{font:500 .72em/1.2 var(--mono,'SF Mono',monospace);color:var(--pcMint);letter-spacing:.108em;text-transform:uppercase}
+:is(#padDeck,#padType) h2{font:570 1.72em/1.15 Inter,-apple-system,sans-serif;color:inherit;margin:.22em 0 0;letter-spacing:-.035em}
+:is(#padDeck,#padType) .pcClose{display:grid;flex:none;font-size:1.38em;border-radius:50%;place-content:center;width:1.78em;height:1.78em;padding:0}
+#padDeck .pcTabs{display:flex;align-items:center;flex-shrink:0;gap:.32em;overflow:auto;padding:0 1.65em 1.1em;scrollbar-width:none}
+#padDeck .pcTabs button{flex:none;padding:.59em 1em;color:var(--pcDim);background-color:transparent;border-color:transparent;font-weight:550;font-size:.88em;white-space:nowrap;border-radius:2em}
+#padDeck .pcTabs button[aria-selected=true]{color:var(--pcMint);border-color:#87efcb49;background:#81e4bf13}
+#padDeck .pcTabs button:focus-visible{border-color:var(--pcMint)}
+#padDeck .pcItems{border-top:1px solid var(--pcLine);overflow:auto;min-height:0;overscroll-behavior:contain;
+  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:minmax(4.2em,auto);gap:.68em;
+  padding:1.32em 1.8em 1.55em;scrollbar-width:thin;scroll-padding-block:1em;max-height:58dvh}
+#padDeck .pcOption{text-align:left;gap:.88em;padding:.87em 1em;display:grid;grid-template-columns:auto 1fr auto}
+#padDeck .pcOption>span:nth-child(2){min-width:0;overflow-wrap:anywhere}
+#padDeck .pcOption strong,#padDeck .pcOption small{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#padDeck .pcOption strong{font-size:1.01em;font-weight:610;line-height:1.22}
+#padDeck .pcOption small{font-size:.81em;color:var(--pcDim);margin-top:.18em;line-height:1.3}
+#padDeck .pcGlyph{display:grid;place-items:center;color:var(--pcMint);width:2.35em;height:2.35em;border-radius:50%;background:#87efcb10}
+#padDeck .pcGlyph svg{width:1.23em;height:1.23em}
+#padDeck .pcGo{color:var(--pcDim);display:flex}
+#padDeck .pcGo svg{width:1em;height:1em}
+#padDeck .pcOption[data-chosen],#padType .pctKeys button[data-chosen]{color:#072f2b;background:var(--pcMint);border-color:var(--pcMint);box-shadow:0 0 0 2px #12312e,0 0 0 3px #8de6c5a1}
+#padDeck .pcOption[data-chosen] :is(small,.pcGo){color:#174c43}
+#padDeck .pcOption[data-chosen] .pcGlyph{color:inherit;background:#154f4415}
+:is(#padDeck,#padType) .pcFooter{display:flex;flex:none;justify-content:center;align-items:center;gap:.72em 1.5em;flex-wrap:wrap;color:var(--pcDim);padding:1.18em 2.1em;font-size:.82em;border-top:1px solid var(--pcLine)}
+:is(#padDeck,#padType) .pcFooter b{font:600 1em/1 var(--mono,monospace);margin-right:.35em;color:var(--pcMint)}
+:is(#padDeck,#padType) .pcFooter em{font-style:normal}
+#padDeck .pcFooter .pcPage{margin-left:auto;font:500 .94em/1 var(--mono,monospace)}
+#padType .pctDraft{margin:0 1.84em}
+#padType .pctField{appearance:none;box-sizing:border-box;resize:none;width:100%;display:block;background:#03171d9c;color:inherit;
+ font:inherit;padding:.87em 1em;border:1px solid #94d7cd50;outline:0;border-radius:.77em;caret-color:#96fad3;user-select:text;max-height:21dvh}
+#padType.pcLong .pctField{height:16dvh}
+#padType .pctStatus{display:flex;gap:.5em;font-size:.8em;min-height:1.5em;color:#fddea6;margin-top:.3em}
+#padType .pctStatus small{margin-left:auto;font:500 1em var(--mono,monospace);color:var(--pcDim);white-space:nowrap}
+#padType .pctKeys{display:grid;gap:.6em;padding:.7em 1.85em 1.5em;overflow:auto;scroll-padding-block:.8em}
+#padType .pctKeys>div{display:flex;gap:.55em;justify-content:center}
+#padType .pctKeys button{flex:1 1 0;font-size:1.25em;font-weight:560;height:2.5em;max-width:10%;border-radius:.55em;background:#c6edf511}
+#padType .pctKeys>div:last-child button{flex-grow:1.4;max-width:none;font-size:1em;color:var(--pcMint);height:3.14em}
+#padType .pctKeys [data-key=space]{flex-grow:3.6!important}
+#padType .pctKeys [data-key=done]{flex-grow:2!important;background:#6acbab28}
+#padType .pcFooter{gap:.66em 1.17em}
+#padType .pctKeys>div:last-child button[data-chosen]{background:var(--pcMint);color:#072f2b}
+@media(max-width:670px){
+  :is(#padDeck,#padType) .pcTop{padding:1em 1.22em}
+  :is(#padDeck,#padType) h2{font-size:1.38em}
+  #padDeck .pcTabs{padding:0 .85em .84em}
+  #padDeck .pcItems{grid-template-columns:1fr;padding:1em .9em}
+  #padType .pctDraft{margin:0 .92em}
+  #padType .pctKeys{padding:.75em .65em 1.3em}
+  #padType .pctKeys>div{gap:.29em}
+  #padType .pctKeys button{font-size:1em;padding:.1em}
+  #padType .pctKeys>div:last-child button{font-size:.86em}
+  :is(#padDeck,#padType) .pcFooter{font-size:.78em;padding:.88em;gap:.6em .9em}
+}
+@media(max-height:530px){
+  :is(#padDeck,#padType) .pcTop{padding:.72em 1.3em}
+  :is(#padDeck,#padType) .pcCap{display:none}
+  :is(#padDeck,#padType) h2{font-size:1.16em;margin:0}
+  #padType .pctKeys{padding:.4em 1em .72em;gap:.36em}
+  #padType .pctDraft{margin-inline:1em}
+  #padType .pctKeys button{font-size:1em;height:2.04em!important}
+  #padType .pctField{padding:.3em 1em;height:2.4em}
+  :is(#padDeck,#padType) .pcFooter{padding:.73em}
+}
+
+#padCoach,#padCursor{
+  box-sizing:border-box;position:fixed;pointer-events:none!important;z-index:2147483646;margin:0;
+  border:none;inset:auto;padding:0;overflow:visible;background:transparent;
+  color:#e4f6f3;font:500 clamp(12px,min(1.04vw,1.62vh),22px)/1.32 Inter,-apple-system,sans-serif;
+  text-align:center;letter-spacing:0
+}
+#padCoach{left:50%;bottom:max(12px,1.6vh);transform:translateX(-50%);width:max-content;max-width:96vw}
+#padCoach.pcRaised{bottom:auto;top:max(12px,1.6vh)}
+#padCoach .pcBind,#padCoach .pcNow{
+  background:#091d26f5;border:1px solid #b7e7ee40;box-shadow:0 .4em 1.5em #00141f35;
+  color:#d5e6ec;border-radius:1em;padding:.68em 1.03em;backdrop-filter:blur(14px)
+}
+#padCoach .pcBind{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.52em 1.12em}
+#padCoach .pcNow{width:max-content;max-width:84vw;margin:0 auto .4em;color:#fff}
+#padCoach .pcBind span{white-space:nowrap}
+#padCoach .pcBind b{color:#8cf4ce;margin-right:.38em;font:650 .94em/1 var(--mono,monospace)}
+#padCoach .pcBind strong{color:#fff;font:620 1em/1.3 Inter,sans-serif;border-right:1px solid #9fcada44;padding-right:1.14em}
+#padCursor{position:fixed;transform:translate(-50%,-50%);width:1.68em;height:1.68em;border-radius:50%;
+ border:2px solid #fff;box-shadow:0 0 0 1px #042330,0 .1em .8em #07253088,inset 0 0 0 1px #042330}
+#padCursor.pcHeld{background:#43f7bd55;border-color:#76ffd0}
+#padCursor i{display:block;width:4px;height:4px;background:#9bffdf;border-radius:50%;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 1px #052033}
+[data-pad-focus],[data-pad-point]{outline:3px solid #7bffd0!important;outline-offset:-2px!important;
+ box-shadow:0 0 0 1px #02534a,0 0 0 4px #0528318f!important;scroll-margin:.72em}
+#padCoach::backdrop,#padCursor::backdrop{background:none;pointer-events:none}
+@media(max-width:780px){#padCoach .pcBind{gap:.47em .74em}#padCoach .pcBind strong{display:none}}
+
+#padSheet .pgFoot button[data-pad=actions]{padding:.35em .68em;border-radius:2em;white-space:nowrap}
+#padSheet .pgFoot button[data-pad=actions] b{margin-right:.45em}
+#padSheet .pgFoot{flex-wrap:wrap;gap:.6em 1.25em}
+@media(max-width:600px){#hud .padLegend{font-size:.84em}}

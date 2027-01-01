@@ -1,0 +1,122 @@
+#assembly{--pad:clamp(16px,2.7vw,46px);--edge:1px solid #d5f3ff26;position:fixed;inset:0;box-sizing:border-box;overflow:hidden;padding:var(--pad);margin:0;width:100%;height:100%;max-width:none;max-height:none;border:0;background:transparent;color:var(--paper);grid-template-columns:1fr clamp(296px,24vw,368px);grid-template-rows:auto minmax(0,1fr) auto;align-items:center;gap:14px 22px}
+#assembly[open]{display:grid}
+#assembly *{box-sizing:border-box}
+#assembly::backdrop{background:transparent}
+#assembly [hidden]{display:none!important}
+#assembly header{grid-column:1/-1;display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+#assembly h2{font-size:clamp(22px,2.8vw,40px);margin:6px 0 0;font-weight:535;line-height:1.13;letter-spacing:-.043em}
+#assembly small{font:500 11px/1.35 var(--mono);letter-spacing:.085em;color:var(--mint)}
+#assembly button{cursor:pointer;background:transparent;font:500 13px/1.35 'Inter Variable';color:inherit;border:0;border-radius:9px;padding:8px;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;min-width:34px}
+#assembly button svg{flex-shrink:0}
+#assembly button:hover{background:#ffffff14}
+#assembly button[aria-pressed=true]:not([data-layer^=select-]){color:var(--mint);background:#7dffdb16}
+#assembly button:focus-visible,#assembly input:focus-visible{outline:2px solid var(--mint);outline-offset:-1px}
+#assembly button:disabled{opacity:.34;pointer-events:none}
+#assembly :is(.axTools,.axIndex,.axRange,.axActions,.axHover,.axRecover){background:#091923e8;box-shadow:0 7px 29px #04122128,inset 0 0 0 1px #effaff26;border-radius:16px;backdrop-filter:blur(16px)}
+#assembly :is(.axTools,.axActions,.axRange,.axIndexHeading,.axIndexHeading>div,.axLinks,footer){display:flex;align-items:center;gap:4px}
+#assembly :is(.axTools,.axActions){padding:5px}
+#assembly .axStage{position:relative;overflow:hidden;touch-action:none;width:100%;height:100%;cursor:grab;outline:none}
+#assembly .axStage.axPoint{cursor:pointer}
+#assembly .axStage:active{cursor:grabbing}
+#assembly .axStage>*{position:absolute;inset:0 auto auto 0;pointer-events:none}
+#assembly .axHover{padding:7px 11px;border-radius:8px;font-size:12px}
+#assembly .axGuides{width:100%;height:100%;overflow:hidden}
+#assembly .axGuides line{stroke:#d9f9ff9c;stroke-width:1.25;stroke-dasharray:3 4}
+#assembly .axPin{background:#092436cb;display:grid;place-items:center;border:1px solid #d8f6ffbc;color:#e3fcff;box-shadow:0 1px 5px #03161c80;width:24px;height:24px;border-radius:50%;font:550 11px/1 var(--mono)}
+#assembly .axPin.axActive{border-color:var(--paper);background:var(--mint);color:#08241e}
+#assembly .axIndex{display:flex;flex-direction:column;justify-content:flex-start;min-height:0;max-height:100%;align-self:center;gap:10px;padding:16px}
+#assembly .axIndexHeading{justify-content:space-between;padding-left:8px}
+#assembly .axList{min-height:42px;overflow:auto;scrollbar-width:thin}
+#assembly .axRow{display:flex;align-items:stretch;gap:3px;margin:2px 0}
+#assembly .axRow button:first-child{flex:1;justify-content:flex-start;text-align:left;gap:13px;font-size:14px}
+#assembly .axRow i{font:500 12px/1 var(--mono);color:#a7bccb}
+#assembly .axRow button:last-child{color:#b6ccd9}
+#assembly .axRow.isOff button:first-child{opacity:.5}
+#assembly .axRow.isSelected button:first-child{color:var(--mint);background:#7dffdb13;font-weight:575}
+#assembly .axRow.isSelected i{color:var(--mint)}
+#assembly .axNote{padding:15px 7px 0;border-top:var(--edge)}
+#assembly .axNote strong{font-size:15px;font-weight:590}
+#assembly p{margin:0;color:#d4e5ef;font-size:12px;line-height:1.5}
+#assembly .axNote p{font-size:14px;line-height:1.47;margin:7px 0 12px}
+#assembly .axLinks{display:flex;flex-wrap:wrap}
+#assembly .axLinks button{display:inline-flex;font-size:12px;flex:1 0 auto;gap:4px;padding:7px 8px;border:var(--edge)}
+#assembly .axLinks button:last-child{color:var(--mint)}
+#assembly footer{justify-content:center;flex-wrap:wrap;gap:8px 12px;min-width:0}
+#assembly footer p{flex-basis:100%;text-align:center;pointer-events:none}
+#assembly .axRange{padding:6px 7px 6px 16px;gap:12px;max-width:100%;font-size:13px}
+#assembly output{font:500 12px var(--mono);color:var(--mint);width:4ch}
+#assembly input{accent-color:var(--mint);width:min(20vw,270px);min-width:58px;cursor:pointer}
+#assembly [data-layer=toggle]{min-width:106px;background:#a4f9e419;color:var(--mint)}
+#assembly .axCaution{padding:0 8px;color:#c5d7e1}
+#assembly.axClear{display:block;padding:0}
+#assembly.axClear>:not(.axStage,.axRecover){display:none}
+#assembly .axRecover{position:absolute;right:var(--pad);top:var(--pad);padding:10px 13px}
+@media(min-width:781px) and (max-width:1120px){
+ #assembly{--pad:20px;gap:10px}
+ #assembly .axRange{gap:7px}
+ #assembly .axRange label{display:none}
+ #assembly footer{gap:7px}
+}
+@media(max-height:695px) and (min-width:781px){
+ #assembly{--pad:12px;gap:9px}
+ #assembly header small,#assembly footer p{display:none}
+ #assembly h2{margin:4px 0}
+ #assembly .axIndex{padding:9px;gap:5px}
+ #assembly .axIndexHeading,#assembly .axRow button{min-height:29px;padding-block:4px}
+ #assembly .axNote{padding:7px 3px 0}
+ #assembly .axNote p{font-size:12px;margin:4px 0 8px}
+}
+@media(max-width:780px) and (min-height:561px){
+ #assembly{--pad:14px;gap:9px;grid-template-columns:1fr;grid-template-rows:auto 1fr auto auto}
+ #assembly .axStage{min-height:0;grid-row:2}
+ #assembly footer{grid-row:3}
+ #assembly .axIndex{grid-row:4;height:clamp(180px,29vh,259px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);grid-template-rows:auto minmax(0,1fr);gap:4px 10px;padding:11px}
+ #assembly .axIndexHeading{grid-column:1;grid-row:1;padding:0}
+ #assembly .axIndexHeading small{font-size:9px}
+ #assembly .axIndexHeading button{min-width:23px;padding:3px}
+ #assembly .axIndexHeading button span{display:none}
+ #assembly .axList{grid-column:1;grid-row:2}
+ #assembly .axNote{grid-column:2;grid-row:1/3;min-height:0;overflow:auto;border-top:0;border-left:var(--edge);padding:3px 0 3px 11px}
+ #assembly .axNote strong{font-size:13px}
+ #assembly .axNote p,#assembly .axRow button:first-child{font-size:12px}
+ #assembly .axRow button:first-child{gap:6px;padding:5px}
+ #assembly .axRow button:last-child{min-width:23px;padding:3px}
+ #assembly .axRow i{font-size:10px}
+ #assembly .axCaution,#assembly footer p{display:none}
+ #assembly .axRange{flex:1;gap:6px}
+ #assembly input{min-width:34px;width:50px;flex:1}
+}
+@media(max-width:540px){
+ #assembly{--pad:10px}
+ #assembly h2{font-size:20px;line-height:1.1}
+ #assembly header{gap:6px}
+ #assembly header small{font-size:9px;letter-spacing:.03em}
+ #assembly .axRange label,#assembly .axRow i,#assembly .axActions [data-layer=zoomOut],#assembly .axActions [data-layer=zoomIn]{display:none}
+ #assembly .axRange{gap:9px;padding:5px 5px 5px 10px}
+ #assembly .axTools button{min-width:29px;padding:6px}
+ #assembly .axLinks button{min-width:24px;padding:4px;font-size:11px}
+ #assembly .axLinks button svg{display:none}
+ #assembly .axPin{width:20px;height:20px;font-size:10px}
+ #assembly .axList button:first-child{overflow-wrap:anywhere}
+}
+@media(max-height:560px){
+ #assembly{--pad:9px;grid-template-columns:minmax(0,1fr) min(38vw,320px);gap:6px 10px}
+ #assembly .axCaution,#assembly header small,#assembly footer p,#assembly .axIndexHeading small,#assembly .axNote strong,#assembly footer label,#assembly .axActions,#assembly .axRow i{display:none}
+ #assembly h2{font-size:19px}
+ #assembly .axIndex{grid-column:2;grid-row:2/4;gap:4px;padding:8px;overflow:auto}
+ #assembly .axList{min-height:68px}
+ #assembly .axNote{padding:4px 0 0;overflow:auto;min-height:54px}
+ #assembly .axNote p{font-size:12px;margin:3px 0 8px}
+ #assembly .axRow button:first-child,#assembly .axLinks button{font-size:12px}
+ #assembly .axRange{gap:6px;flex:1;padding:4px 6px}
+ #assembly input{flex:1;width:40px;min-width:22px}
+ #assembly .axIndexHeading{justify-content:flex-end;min-height:24px}
+ #assembly .axLinks svg{display:none}
+}
+@media(max-height:560px) and (max-width:540px){
+ #assembly{grid-template-columns:1fr 1fr;grid-template-rows:auto 1fr auto}
+ #assembly .axIndex{grid-column:2;grid-row:2}
+ #assembly footer{grid-column:1/3}
+ #assembly .axRow button:first-child{font-size:11px}
+}
+@media(max-width:781px),(max-height:560px){#assembly [data-layer=switch] span{display:none}}

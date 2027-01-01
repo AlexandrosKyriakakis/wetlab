@@ -1,0 +1,47 @@
+#hud #watchWindow{--space:max(12px,var(--edge));position:absolute;z-index:6;left:calc(var(--space) + 60px);top:calc(var(--space) + 66px);width:min(28vw + 52px,56vh,590px);min-width:274px;max-width:calc(100vw - 22px);border-radius:17px;overflow:hidden;padding:0;box-shadow:0 12px 40px #010f2866,0 1px 5px #0f101558;background:#0a1a23f8}
+#hud.isPlan #watchWindow,body:has(dialog[open],#library) #watchWindow{display:none}
+#hud #watchWindow .ww-title,#hud #watchWindow .ww-bar{display:flex;align-items:center;gap:3px;padding:4px 7px}
+#hud #watchWindow button{flex:none;padding:0;height:30px;min-width:30px;border-radius:8px;gap:6px;color:#dcf4fa}
+#hud #watchWindow button:hover{background:#ffffff1a}
+#hud #watchWindow .ww-handle{cursor:grab;touch-action:none;padding:0 0 0 6px;min-width:0;flex:1;display:flex;align-items:center;gap:8px;height:30px;font:500 11.5px/1 'Inter Variable';color:var(--dim)}
+#hud #watchWindow .ww-handle:active{cursor:grabbing}
+#hud #watchWindow b{font:500 11.5px/1 'IBM Plex Mono',monospace;color:#6df4cf;margin-inline-start:auto;white-space:nowrap;margin-right:6px}
+#hud #watchWindow .ww-picture{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#162933}
+#hud #watchWindow canvas{display:block;width:100%;height:100%;position:absolute;inset:0;cursor:default}
+#hud #watchWindow .ww-name{position:absolute;left:9px;bottom:8px;background:#041621cf;border:1px solid #e8faff36;border-radius:7px;padding:5px 8px;line-height:1;font-size:11.5px;font-weight:580;max-width:62%}
+#hud #watchWindow .ww-bar{padding:7px}
+#hud #watchWindow button.ww-play{padding-inline:11px;background:#70f3d0;color:#092129;height:33px;font-weight:620;font-size:12px}
+#hud #watchWindow .ww-play:hover{background:#aafee7}
+#hud #watchWindow select{flex:1;max-width:430px;min-width:0;appearance:auto;border-radius:8px;color:#f5fbfb;background:#20313c;padding:0 5px;height:33px;border:1px solid #d5faff16;font-size:12px;text-align:center;cursor:pointer}
+#hud #watchWindow.large{width:min(82vw,144vh,1500px);left:50%;top:50%;transform:translate(-50%,-50%);z-index:9}
+#hud #watchWindow.large .ww-handle{cursor:default}
+#hud #watchWindow.large .ww-bar{justify-content:center;gap:8px}
+#hud #watchWindow.large .ww-name{font-size:14px;left:14px;bottom:14px}
+@media (max-width:1100px){
+  #hud #watchWindow{width:min(42vw,51vh)}
+}
+@media (max-width:760px){
+  #hud.hasPanel #watchWindow{display:none}
+  #hud #watchWindow{left:auto;right:9px;top:78px;width:min(78vw,425px);min-width:0}
+  #hud #watchWindow.large{width:min(96vw,136vh);right:auto}
+  #hud #watchWindow .ww-play span,#hud #watchWindow b{display:none}
+  #hud #watchWindow button.ww-play{padding-inline:8px}
+}
+@media (max-width:480px) and (hover:none){
+  #hud #watchWindow{top:116px;left:4vw;width:92vw}
+  #hud #watchWindow.large{left:50%;top:50%}
+}
+@media (max-height:640px),(max-width:920px){#hud #side [data-do=monitor]{display:none}}
+@media (max-height:530px){
+  #hud:not(.hasPanel) #watchWindow:not(.large){top:63px;left:auto;right:8px;width:min(48vw,79vh);min-width:0}
+  #hud #watchWindow.large{width:min(98vw,128vh)}
+  #hud #watchWindow .ww-play span,#hud #watchWindow b{display:none}
+}
+@media(max-width:759px) and (max-height:660px){
+  #hud:has(#watchWindow:not([hidden])) #side{display:none}
+  #hud:not(.hasPanel) #watchWindow:not(.large){top:63px}
+  #hud:has(#watchWindow:not([hidden])) #dock .welcome p,#hud:has(#watchWindow:not([hidden])) #dock .listenAll{display:none}
+}
+@media(max-width:760px) and (min-height:661px){
+  #hud:not(.hasPanel) #watchWindow:not(.large){width:calc(100vw - 83px);max-width:400px;top:69px;left:auto;right:11px}
+}

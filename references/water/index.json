@@ -1,0 +1,141 @@
+[
+  {
+    "id": "water-01",
+    "title": "Pure water absorption coefficients, corrected Table 1.1",
+    "publisher": "NASA Goddard Space Flight Center · James L. Mueller",
+    "url": "https://oceandata.sci.gsfc.nasa.gov/files/resources/docs/technical/volivch1err1.pdf#page=3",
+    "type": "data",
+    "local": "absorption.json",
+    "note": "The 61 wavelength and absorption pairs from 400 to 700 nm at 5 nm spacing agree with Pope and Fry (1997). The second column is absorption per metre. The exhibit calculates the percentage of light remaining from absorption alone.",
+    "locator": "NASA/TM-2003-211621/Rev4-Vol.IV, Erratum 1, 28 August 2003. Table 1.1, printed p. 4, PDF p. 3, λ and a_w columns.",
+    "rights": "Attributed numeric observations only. No machine-readable licence was identified in the erratum. No PDF text, artwork or layout is redistributed.",
+    "sha256": "c53d3f287d5d332b5c60b177344682556b479f58466612d5390ffdc29cade08b",
+    "bytes": 1204
+  },
+  {
+    "id": "water-02",
+    "title": "Absorption spectrum (380–700 nm) of pure water. II. Integrating cavity measurements",
+    "publisher": "Applied Optics · R. M. Pope and E. S. Fry",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18264420/",
+    "pageUrl": "https://doi.org/10.1364/AO.36.008710",
+    "type": "article",
+    "local": "",
+    "note": "Original 1997 report of measurement-derived visible absorption coefficients. The broad minimum near 418 nm lies between sample points on our 5 nm grid.",
+    "locator": "Applied Optics 36(33), 8710–8723, Table 3. Abstract indexed under PMID 18264420.",
+    "rights": "Bibliographic link and original summary only. Article copyright remains with its rights holder."
+  },
+  {
+    "id": "water-03",
+    "title": "Measurement of absorption",
+    "publisher": "Ocean Optics Web Book",
+    "url": "https://www.oceanopticsbook.info/view/absorption/measurement-of-absorption",
+    "type": "article",
+    "local": "",
+    "note": "A homogeneous absorbing medium gives an exponential relation between optical path and remaining light. Scattering redirects light and can change what a detector records.",
+    "locator": "Figure 1, panel B and the derivation for constant absorption.",
+    "rights": "Link and original explanation only."
+  },
+  {
+    "id": "water-04",
+    "title": "Air-free water density · equation 1",
+    "publisher": "NIST · GLP 10, April 2013",
+    "url": "https://www.nist.gov/system/files/documents/2017/05/09/NISTIR_7383_2013-04-24_2015-01-14.pdf#page=14",
+    "type": "data",
+    "local": "",
+    "note": "Equation 1 gives density in kilograms per cubic metre for air-free water between 0 and 40 °C. The exhibit uses this expression to compare two ideal 100 mL volumes. The displayed mass is a calculation. The equation cites Tanaka and colleagues (2001).",
+    "locator": "NISTIR 7383 (2013), GLP 10 p. 4, PDF page 14, Equation 1 and footnote 2.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-05",
+    "title": "Hach DR6000 UV-VIS, three-quarter view",
+    "publisher": "Hach",
+    "url": "https://cdn.hach.com/7FYZVWYB/at/njs64wfsc4n44vjg8n2vv8/LPV4419900012_Spectro-DR6000-LZ_V2.jpg",
+    "pageUrl": "https://www.hach.com/p-dr6000-benchtopspectrophotometer/LPV441.99.00012",
+    "type": "photo",
+    "local": "",
+    "note": "The photograph shows the bowed navy front, silver lid grip, inset face, Hach oval and two marked recesses. Their contours and locations are estimated visually. The separate teaching tablet belongs to the exhibit.",
+    "locator": "Product image, LPV441.99.00012, DR6000 with RFID.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-06",
+    "title": "DR6000 laboratory UV-VIS spectrophotometer, exterior dimensions",
+    "publisher": "Hach",
+    "url": "https://cdn.hach.com/7FYZVWYB/at/g3xrjm6x53wnv8q89p5jb4qg/DOC0525225008-DR6000.pdf#page=2",
+    "type": "catalogue",
+    "local": "",
+    "note": "Width 500 mm, depth 460 mm and height 215 mm. Hach specifies a 7-inch touchscreen. Only the closed exterior is represented.",
+    "locator": "Technical data, page 2, Dimensions and Display rows.",
+    "rights": "Hach data sheet. Link only. The dimensions are factual values."
+  },
+  {
+    "id": "water-07",
+    "title": "DR6000 curved shell, manufacturer illustration",
+    "publisher": "Hach",
+    "url": "https://cdn.hach.com/7FYZVWYB/at/bbv7vf8nrw3tvjkwgmmqkkb/DOC0325220118.pdf#page=3",
+    "type": "drawing",
+    "local": "",
+    "note": "The illustration shows the compound front curves, corner fillets and the joint around the housing. The grid is a visual aid and supplies no measured dimensions.",
+    "locator": "DR6000 UV-VIS spectrophotometer, DOC032.52.20118. Page 3, top-left wireframe.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-08",
+    "title": "DR6000, front-left view",
+    "publisher": "Hach",
+    "url": "https://cdn.hach.com/7FYZVWYB/at/bbv7vf8nrw3tvjkwgmmqkkb/DOC0325220118.pdf#page=1",
+    "type": "photo",
+    "local": "",
+    "note": "An alternate view of the curved two-part casing, raised center of the sliding grip, blue screen border, badge and front port.",
+    "locator": "DR6000 UV-VIS spectrophotometer, DOC032.52.20118. Cover image.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-09",
+    "title": "Hach DR6000, idle display",
+    "publisher": "Resale photograph, eBay item 406147680449",
+    "url": "https://i.ebayimg.com/images/g/PnYAAeSwRIhopbK5/s-l1600.webp",
+    "pageUrl": "https://www.ebay.com/itm/406147680449",
+    "type": "photo",
+    "local": "",
+    "note": "The blue surround and white DR 6000 lettering remain visible when the panel is dark. This photo also shows the raised grip and outer trim. The model omits unit-specific markings.",
+    "locator": "Second photo, elevated front-right view.",
+    "rights": "Link only. The original photograph belongs to its owner."
+  },
+  {
+    "id": "water-10",
+    "title": "Satechi R1 folding stand, front",
+    "publisher": "Satechi",
+    "url": "https://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-405285.jpg?v=1569205443&width=2500",
+    "pageUrl": "https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more",
+    "type": "photo",
+    "local": "",
+    "note": "Two wrapped grips and a black pad support the tablet. The model approximates pad shape and tilt.",
+    "locator": "R1 Aluminum Hinge Holder Foldable Stand in Space Gray. Third image, front angle.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-11",
+    "title": "Satechi R1 folding stand, back",
+    "publisher": "Satechi",
+    "url": "https://satechi.com/cdn/shop/products/r1-aluminum-hinge-holder-foldable-stand-mobile-tablet-satechi-364364.jpg?v=1569205370&width=2500",
+    "pageUrl": "https://satechi.com/products/satechi-r1-aluminum-hinge-holder-pro-stand-for-macbook-2015-2016-nintendo-switch-iphone-7-samsung-s8-and-more",
+    "type": "photo",
+    "local": "",
+    "note": "The hinges are visible at the ends of the silver-grey folding arm. The pose and cutouts are estimated from photographs.",
+    "locator": "R1 Aluminum Hinge Holder Foldable Stand in Space Gray. Fourth image, rear angle.",
+    "rights": "Link only. Rights remain with the publisher or credited creator."
+  },
+  {
+    "id": "water-12",
+    "title": "R1 stand dimensions",
+    "publisher": "Satechi",
+    "url": "https://support.satechi.com/hc/en-us/articles/26762353965595-Dimensions-Weight",
+    "type": "catalogue",
+    "local": "",
+    "note": "Satechi lists 4.5 × 5.5 × 5.5 inches (114.3 × 139.7 × 139.7 mm). The brand does not assign an axis or pose to each dimension, so the model uses these values to estimate scale.",
+    "locator": "Dimensions and Weight, R1 Aluminum Hinge Holder Foldable Stand.",
+    "rights": "Link only. The dimensions are factual values."
+  }
+]

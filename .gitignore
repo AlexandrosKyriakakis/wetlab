@@ -1,0 +1,34 @@
+# Generated builds and dependencies
+node_modules/
+dist/
+__pycache__/
+*.py[cod]
+.venv*/
+*.app/
+.DS_Store
+# Keep local histories, reports, recordings and credentials off GitHub
+.runtime/
+.work/
+output/
+tmp/
+*.sqlite*
+*.db*
+*.log
+*.mov
+*.MOV
+*.wav.tmp
+.env*
+*.pem
+*.key
+.npmrc
+playwright-report/
+test-results/
+# Optional app caches and developer tools
+.vscode/
+.idea/
+.claude/
+.codex/
+.envrc
+*.tsbuildinfo
+*.p12
+*.pfx

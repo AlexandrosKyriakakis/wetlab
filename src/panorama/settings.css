@@ -1,0 +1,89 @@
+#hud #panoChip{position:absolute;top:calc(var(--edge) + 60px);left:var(--edge);gap:9px;color:#cefff5;background:#0e202eed;border-radius:12px;padding:8px 11px;font-size:12px;box-shadow:0 6px 12px #11232b21}
+#hud #panoChip kbd,#panoCal kbd{font:500 11px var(--mono);background:#d7f0ff16;color:#c5d6e0;padding:2px 6px;border-radius:5px}
+#hud.isPlan #panoChip{display:none}
+#panoCal{background:#0b1c28fa;width:min(820px,94vw);max-height:92dvh;border:1px solid #e3f7ff27;box-shadow:0 26px 95px #02101966;color:#eefff9;border-radius:22px;padding:0;overflow:auto;scrollbar-width:thin}
+#panoCal::backdrop{background:#08191f33}
+#panoCal *,#panoCal{box-sizing:border-box}
+#panoCal header,#panoCal footer,#panoCal footer div,#panoCal label,#panoCal button,#panoCal .panoStatus>div{display:flex;align-items:center;justify-content:space-between}
+#panoCal header{padding:21px 26px;border-bottom:1px solid #c0e0ec2b}
+#panoCal h2{margin:4px 0 0;font-size:25px;letter-spacing:-.04em;font-weight:570}
+#panoCal header small{font:500 11px var(--mono);letter-spacing:.08em;color:#74e8c9}
+#panoCal button{font:500 13px 'Inter Variable',sans-serif;gap:8px;color:#b5cdd7;border:0;border-radius:9px;padding:9px 13px;background:transparent;cursor:pointer;justify-content:center}
+#panoCal button:hover{background:#d8fff61a;color:white}
+#panoCal button[aria-pressed=true]{color:#a1f2de;background:#2e575c}
+#panoCal .panoGrid{display:grid;grid-template-columns:1fr 1.18fr;gap:34px;padding:21px 27px 24px}
+#panoCal .panoChart{padding:17px 18px;font-size:13px;font-weight:520;background:radial-gradient(ellipse at 50% 30%,#224149,#101e2b);border:1px solid #c0e0ec25;border-radius:16px}
+#panoCal .panoChart strong{float:right;color:#7fe6cb;font:500 17px var(--mono)}
+#panoCal .panoDiagram{padding:17px 0 5px}
+#panoCal .panoChart small{font-size:11px;color:#bbced9}
+#panoCal .panoStatus{margin:11px 1px}
+#panoCal .panoStatus>div{padding:10px 0;border-bottom:1px solid #badff425;justify-content:flex-start;gap:11px;font-size:13px}
+#panoCal .panoStatus i{background:#e8bc81;height:7px;width:7px;border-radius:100%}
+#panoCal .panoStatus .joined i{background:#5ae7bc;box-shadow:0 0 7px #5dfdd45e}
+#panoCal .panoStatus b{font-weight:500}
+#panoCal .panoStatus span{margin-left:auto;color:#b8ceda;font:12px var(--mono)}
+#panoCal .panoFoot{font-size:12.5px;line-height:1.55;color:#b2cad7;margin-top:18px}
+#panoCal label{font-size:13px;margin:9px 0 5px;color:#e9f4f6}
+#panoCal label:first-child{margin-top:0}
+#panoCal output{color:#74e8c9;font:500 12px var(--mono)}
+#panoCal input{width:100%;margin:1px 0 0;accent-color:#74e8c9;cursor:pointer}
+#panoCal .panoBreak{margin-top:11px;border-top:1px solid #abcdd22b;padding-top:2px}
+#panoCal .panoToggle{display:flex;background:#0003;gap:4px;padding:4px;border-radius:12px}
+#panoCal .panoToggle button{flex:1;padding:8px 5px}
+#panoCal footer{padding:14px 26px;border-top:1px solid #c0e0ec2b;color:#b1cad6;font-size:12.5px}
+#panoCal footer div{gap:10px}
+#panoCal footer b{color:#fff;font-weight:500}
+#panoCal .panoDone{background:#74e8c9;color:#0b2932}
+@media (max-width:680px){
+ #panoCal .panoGrid{grid-template-columns:1fr}
+ #panoCal footer{flex-wrap:wrap;gap:15px}
+}
+@media (max-height:695px){#hud #panoChip{left:calc(var(--edge) + 190px)}}
+@media(min-height:990px){#panoCal{zoom:1.2}}
+@media(min-height:1330px){#panoCal{zoom:1.35}}
+.panoramic #hud #vignette{display:none}
+.panoramic #hud #reveal{opacity:0;transition:opacity .25s ease}
+.panoramic #hud #reveal:is(:hover,:focus-visible){opacity:1}
+#panoCal .panoHelp{display:flex;flex-flow:column;gap:6px;margin-top:16px}
+#panoCal .panoHelp button{border:1px solid #bdddee2e;background:#213844;color:#e3fafb}
+#panoCal .panoHelp button:hover{background:#28555a}
+#panoCal .panoBreak{margin-top:13px;border-top:1px solid #c0e0ec29}
+#panoCal .panoToggle{gap:4px}
+@media(min-width:1000px) and (max-height:900px){
+ #panoCal{width:870px}
+ #panoCal header,#panoCal footer{padding:10px 24px}
+ #panoCal .panoGrid{padding-block:12px}
+ #panoCal label{margin:5px 0 1px}
+ #panoCal h2{font-size:20px;margin-top:1px}
+ #panoCal .panoBreak{margin-top:5px}
+ #panoCal .panoGrid button{padding-block:6px}
+}
+#panoGridTest,#panoGridTest canvas{position:fixed;inset:0;z-index:250;width:100%;height:100%;background:#07161e;user-select:none;-webkit-user-select:none}
+#panoGridTest .patternCard{position:absolute;z-index:251;top:14%;left:50%;transform:translateX(-50%);padding:16px 21px;border:1px solid #aaced936;border-radius:16px;box-shadow:0 12px 40px #020f1799;color:#f7ffff;text-align:center;background:#112836;max-width:90vw;min-width:min(550px,78vw)}
+#panoGridTest .patternCard div{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px auto}
+#panoGridTest .patternCard span{font-size:13px;color:#cbe1e6}
+#panoGridTest .patternCard b{font-weight:550;min-width:16em}
+#panoGridTest .patternCard em{color:#7eeed3;font:500 14px var(--mono);margin-left:6px}
+#panoGridTest .patternCard small{color:#bfd1da;font-size:12px}
+#panoGridTest .patternCard button{background:#26505b;color:white;padding:7px 12px;border:0;border-radius:8px;font:inherit;cursor:pointer}
+#panoGridTest .patternCard button:last-child{background:#7eeed3;color:#0a1e2b}
+#panoGridTest .patternCard button:hover{filter:brightness(1.25)}
+@media(min-height:990px){#panoGridTest .patternCard{zoom:1.35}}
+#panoCal .angleLink{margin-top:7px;justify-content:center;gap:6px;width:100%;padding-block:5px;font-size:12px}
+#panoCal .angleLink[aria-pressed="false"]{background:#ffffff08}
+#panoCal input[hidden]{display:none}
+@media(min-width:1000px) and (max-height:790px){#panoCal{zoom:.88;max-height:104dvh}}
+@media(min-width:1000px) and (max-height:740px){#panoCal{zoom:.815;max-height:114dvh}}
+#panoCal .panoChart{padding:14px 16px}
+#panoCal .panoChart strong{font-size:14px}
+#panoCal .panoDiagram{padding:12px 0 2px}
+#panoCal .panoDiagram svg{display:block;width:100%;height:100px}
+#panoCal .panoSpace{display:grid;grid-template-columns:1fr auto;gap:6px;color:#c5d6e0;font-size:12px}
+#panoCal .panoSpace b{color:#e2fff9;font:500 12px var(--mono);text-align:right}
+#panoCal [data-seat]{margin-top:11px;width:100%;color:#87f3d9;background:#6af4da12;border:1px solid #6af4da33;font-size:12px;padding:8px}
+#panoCal [data-seat]:disabled{color:#bad1d7;cursor:default}
+#panoCal [data-seat]:enabled:hover{background:#6af4da22}
+#panoCal .panoStatus>div{padding-block:8px}
+#panoCal .panoFoot{font-size:12px;line-height:1.48;margin-top:12px}
+
+#panoWaiting{position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);max-width:min(80vw,430px);padding:20px 24px;background:#0e202ef5;border:1px solid #c0e0ec2b;color:#cefff5;border-radius:16px;line-height:1.6;text-align:center}

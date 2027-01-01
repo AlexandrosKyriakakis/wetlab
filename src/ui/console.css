@@ -1,0 +1,41 @@
+#hud .fields.pairFields{grid-template-columns:repeat(2,1fr)}
+#hud .consoleTabs,#hud .playlistOptions{display:flex;gap:4px;padding:4px;background:#0003;border:1px solid var(--line);border-radius:11px;margin-bottom:18px}
+#hud .playlistOptions{background:none;padding:0;border:none;margin:14px 0}
+#hud .consoleTabs button,#hud .playlistOptions button{flex:1;font-size:12px;padding:9px 5px}
+#hud .playlistOptions button{font-size:11.5px;border:1px solid var(--line);border-radius:8px;white-space:normal;line-height:1.35}
+#hud .playlistOptions button.marked{border-color:#67f4d0a6}
+#hud #consoleView small,#hud #liveTime,#hud .cue>span{font:500 11px/1.4 var(--mono);color:#aac4d1}
+#hud .localConnection{margin-bottom:20px}
+#hud .signalCard{padding:16px 16px 12px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(125deg,#a3faef11,#759ac30d)}
+#hud .signalCard h3{margin:11px 0 8px;font-size:18px}
+#hud .signalCard strong{font-weight:450;font-size:13px;color:#c7dce4}
+#hud .signalCard .liveTitle>svg{color:var(--mint)}
+#hud .linebar{height:3px;border-radius:4px;overflow:hidden;background:var(--line);margin:14px 0 7px}
+#hud .linebar i{display:block;height:100%;background:var(--mint)}
+#hud .signalCard button[data-do=cue-list]{margin-left:auto}
+#hud .instrumentList{margin:5px 0 14px}
+#hud .instrumentList button{width:100%;gap:10px;padding:12px 0;border-radius:0;border-bottom:1px solid var(--line);justify-content:flex-start;font-size:13px;font-weight:450}
+#hud .instrumentList span{margin-left:auto;font:500 10px var(--mono);color:var(--dim);text-transform:uppercase}
+#hud .instrumentList i{height:6px;width:6px;background:#97bfd166;border-radius:50%}
+#hud .instrumentList .current{background:var(--mint);box-shadow:0 0 9px #67f4d0aa}
+#hud .cue{display:flex;align-items:center;gap:9px;padding:14px 0;border-bottom:1px solid var(--line)}
+#hud .cue strong{display:block;font-size:13px;font-weight:550;margin-bottom:3px}
+#hud .cue .line,#hud .cue>span:last-child{margin-left:auto;gap:2px}
+#hud .cue .iBtn{height:26px;width:25px}
+#hud .cueLinks{margin:8px 0 14px}
+#hud .chooseReport{display:block;color:#cadfe7;font-size:12px;margin:12px 0}
+#hud .chooseReport select{display:block;margin-top:6px;padding:9px 6px;border-radius:9px;border:1px solid var(--line);width:100%;background:#21323e;font-size:12px}
+#hud .comparison .largest{color:var(--mint)}
+#hud .lensLink{font-size:13px;gap:7px;border-radius:10px;color:#9ffbdf;padding:11px 0;white-space:normal}
+#hud .lensLink:hover{background:none;text-decoration:underline}
+#hud .experimentExtras{display:flex;align-items:center;justify-content:space-between;gap:9px;flex-wrap:wrap;margin-top:9px}
+#hud .experimentExtras .linkBtn{font-size:12px}
+#hud .guideGlossary{margin-top:12px}
+#hud #panelBody .concept>summary{padding:12px 0}
+#hud #panelBody .concept>p{margin-top:0;font-size:13px}
+#hud #panelBody .concept>.line{margin:4px 0 14px}
+#hud .concept{border-bottom:1px solid var(--line)}
+@media(max-width:1020px) and (min-width:760px){#hud #nav button{padding:0 8px;gap:5px;font-size:12px}#hud #tools button span,#hud #logo em{display:none}#hud #tools .iBtn{width:29px}}
+@media(max-width:920px) and (min-width:760px){#hud #nav button span{display:none}#hud #nav button{width:42px;padding:0}#hud .cue{gap:6px}#hud .cue>span:first-child{display:none}}
+@media(max-width:430px){#hud #logo span{display:none}#hud #logo{padding:4px 7px}#hud .tourLine button{font-size:10.8px}}
+@media(max-width:350px){#hud #tools .iBtn,#hud #nav button,#hud #tools button{width:28px}#hud #logo{padding:4px}}

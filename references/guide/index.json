@@ -1,0 +1,90 @@
+[
+  {
+    "id": "guide-01",
+    "title": "Wet and dry laboratories",
+    "publisher": "Hong Kong University of Science and Technology",
+    "url": "https://lab-portal.hkust.edu.hk/lab-types",
+    "type": "article",
+    "local": "",
+    "note": "The university distinguishes hands-on experiments involving liquids from activities such as computational modelling.",
+    "locator": "Lab Types, WET Lab and DRY Lab",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-02",
+    "title": "API",
+    "publisher": "MDN Web Docs",
+    "url": "https://developer.mozilla.org/en-US/docs/Glossary/API",
+    "type": "article",
+    "local": "",
+    "note": "An API defines the interactions one program makes available to another. The tablet interface in this exhibit is illustrative.",
+    "locator": "MDN Glossary, opening definition",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-03",
+    "title": "Personal protective equipment at work",
+    "publisher": "Health and Safety Executive",
+    "url": "https://www.hse.gov.uk/ppe/overview.htm",
+    "type": "article",
+    "local": "",
+    "note": "The UK regulator explains how individual protection relates to a workplace risk assessment and other measures. The displayed objects are examples only.",
+    "locator": "Overview and When to use PPE",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-04",
+    "title": "Polaris precision balances and air currents",
+    "publisher": "Adam Equipment",
+    "url": "https://adamequipment.com/polaris-precision-balances-us.html",
+    "type": "catalogue",
+    "local": "",
+    "note": "A draft shield limits disturbances from air movement. This general principle also explains the glass surround on the OHAUS exhibit. Its dimensions come from OHAUS.",
+    "locator": "Product description, paragraph on the optional draft shield",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-05",
+    "title": "Resolution in light microscopy",
+    "publisher": "Nikon MicroscopyU",
+    "url": "https://www.microscopyu.com/microscopy-basics/resolution",
+    "type": "article",
+    "local": "",
+    "note": "Resolution describes whether a camera or viewer can distinguish nearby points. Enlarging an image alone need not reveal more detail.",
+    "locator": "Opening definition and Figure 1",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-06",
+    "title": "The microscope optical train",
+    "publisher": "Nikon MicroscopyU",
+    "url": "https://www.microscopyu.com/microscopy-basics/components",
+    "type": "article",
+    "local": "",
+    "note": "A compound microscope forms a magnified view through its lenses. The objective and eyepiece play different roles in forming and viewing the image.",
+    "locator": "Opening overview and discussion of objective and eyepiece magnification around Figure 8",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-07",
+    "title": "De Laval cream separator, around 1900",
+    "publisher": "Powerhouse Collection",
+    "url": "https://collection.powerhouse.com.au/object/49258",
+    "type": "article",
+    "local": "",
+    "note": "The museum explains how spinning helped separate cream from milk. The exhibit uses this historical example to explain centrifugal separation in familiar terms.",
+    "locator": "Object 49258, account of the separator and its steel bowl",
+    "rights": "Link only."
+  },
+  {
+    "id": "guide-08",
+    "title": "Why does water curve, and what is a meniscus?",
+    "publisher": "University of Illinois Urbana-Champaign, Physics Van",
+    "url": "https://van.physics.illinois.edu/ask/listing/2220",
+    "type": "article",
+    "local": "",
+    "note": "Water curves upward next to a glass wall. The low point sits in the middle of the visible arc.",
+    "locator": "Question 2220, explanation of the water surface in a graduated cylinder",
+    "rights": "Link only."
+  }
+]

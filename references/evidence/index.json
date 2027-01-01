@@ -1,0 +1,95 @@
+[
+  {
+    "id": "evidence-01",
+    "title": "Kalydeco public assessment report",
+    "publisher": "European Medicines Agency",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/kalydeco",
+    "type": "article",
+    "local": "",
+    "note": "The European record identifies ivacaftor as the active substance in Kalydeco and explains the role of the CFTR protein in cystic fibrosis.",
+    "locator": "Overview, How does Kalydeco work? and Product details, Active substance",
+    "rights": "Official public record. Link and independent summary only."
+  },
+  {
+    "id": "evidence-02",
+    "title": "Kalydeco label, September 2025",
+    "publisher": "US Food and Drug Administration",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/203188s042%2C207925s020lbl.pdf",
+    "type": "article",
+    "local": "",
+    "note": "The label records initial US approval in 2012. Ivacaftor helps responsive CFTR channels open more often. Human data describe absorption affected by food, extensive plasma protein binding, metabolism mainly via CYP3A and predominantly fecal elimination after conversion.",
+    "locator": "Reference ID 5665325. Highlights, §11 Description, §12.1 Mechanism of Action, §12.3 Pharmacokinetics",
+    "rights": "Dated regulatory record. Link and independent summary only. Historical evidence, no prescribing guidance."
+  },
+  {
+    "id": "evidence-03",
+    "title": "Structural identification of a hotspot on CFTR for potentiation",
+    "publisher": "Liu et al. · Science · 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31221859/",
+    "type": "article",
+    "local": "",
+    "note": "The authors reported a structure showing ivacaftor bound to human CFTR. The structure provides evidence of physical contact, which differs from evidence of a change in function.",
+    "locator": "Abstract, PMID 31221859, DOI 10.1126/science.aaw7611",
+    "rights": "Article rights retained by the authors and publisher. Bibliographic link and original summary only."
+  },
+  {
+    "id": "evidence-04",
+    "title": "Rescue of CF airway epithelial cell function in vitro by a CFTR potentiator, VX-770",
+    "publisher": "Van Goor et al. · PNAS · 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19846789/",
+    "type": "article",
+    "local": "",
+    "note": "The authors observed higher chloride secretion in human bronchial cells with the G551D/F508del combination of CFTR variants. Secretion remained below the comparison group without cystic fibrosis.",
+    "locator": "Abstract, result on chloride secretion in human bronchial epithelia, PMID 19846789, DOI 10.1073/pnas.0904709106",
+    "rights": "Article rights retained by the authors and publisher. Bibliographic link and original summary only."
+  },
+  {
+    "id": "evidence-05",
+    "title": "CFTR function and clinical response to modulators parallel nasal epithelial organoid swelling",
+    "publisher": "Anderson et al. · American Journal of Physiology, Lung Cellular and Molecular Physiology · 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34009038/",
+    "pageUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8321858/#F0003",
+    "type": "article",
+    "local": "",
+    "note": "The authors compared electrical signals in cell sheets with swelling in matched 3D nasal organoids. Overall patterns often agreed. In one F508del/G551D example, swelling better reflected the reported difference between ivacaftor alone and a combination.",
+    "locator": "Abstract and Results paragraph immediately before Figure 3, particularly panel B, PMID 34009038, DOI 10.1152/ajplung.00639.2020",
+    "rights": "Article rights retained by the authors and publisher. Link and original summary only. No figure reproduced."
+  },
+  {
+    "id": "evidence-06",
+    "title": "Ivacaftor partially corrects airway inflammation in a humanized G551D rat",
+    "publisher": "Green et al. · American Journal of Physiology, Lung Cellular and Molecular Physiology · 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33825507/",
+    "pageUrl": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8285630/#sec2-8",
+    "type": "article",
+    "local": "",
+    "note": "The study reported partial relief of airway inflammation in a rat model. It documents approval by the University of Alabama at Birmingham institutional animal care and use committee. Approval covered that study only.",
+    "locator": "Abstract, final sentences, and Study Approvals, PMID 33825507, DOI 10.1152/ajplung.00082.2021",
+    "rights": "Article rights retained by the authors and publisher. Bibliographic link and original summary only."
+  },
+  {
+    "id": "evidence-07",
+    "title": "G970R-CFTR mutation results predominantly in a splicing defect",
+    "publisher": "Fidler et al. · Clinical and Translational Science · 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33278322/",
+    "type": "article",
+    "local": "",
+    "note": "In a separate study involving a different combination of variants, G970R/F508del, the intestinal organoids showed no response to ivacaftor. The investigators reported no detectable mature CFTR protein in that model.",
+    "locator": "Abstract, findings on intestinal organoids, PMID 33278322, DOI 10.1111/cts.12927",
+    "rights": "Bibliographic link and original summary only."
+  },
+  {
+    "id": "evidence-08",
+    "title": "Ivacaftor compound record",
+    "publisher": "PubChem · US National Library of Medicine",
+    "type": "data",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/compound/16220172",
+    "pageUrl": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/16220172/synonyms/JSON",
+    "local": "ivacaftor.json",
+    "note": "Identifier 16220172 ties the research name VX-770 to ivacaftor. Kalydeco appears in the synonym list as the brand name of a product containing it.",
+    "locator": "CID 16220172, Synonyms, first four entries in the linked PUG REST response",
+    "rights": "Excerpt of public factual identifiers from PubChem. No compound preparation or use instructions.",
+    "sha256": "af33382b231126dec61b0abc3601705227d3561b2e9935df847934db2060ba8a",
+    "bytes": 267
+  }
+]

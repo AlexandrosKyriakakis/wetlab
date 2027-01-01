@@ -1,0 +1,72 @@
+#readingRoom.rrIn360>:is(.rrSeatIris,#readingVoice:not([hidden])){display:flex!important}
+.rrSeatIris{
+  position:absolute;right:1.25em;top:5.2em;bottom:5.4em;z-index:3;max-height:54em;
+  width:min(26em,38vw);max-width:calc(100% - 2.5em);border-radius:1.12em;
+  background:#081a24fa;box-shadow:0 12px 38px #06192145;border:1px solid #eefcff24;
+  overflow:hidden;box-sizing:border-box;font-size:clamp(14px,.94vw,24px)
+}
+#readingRoom .rrSeatIris .rrChat{min-width:0;flex:1;padding:0 1em;max-width:100%;border:0;background:none;box-sizing:border-box}
+#readingRoom .rrSeatIris :is(.rrAsk,.rrSuggestions){flex:none}
+#readingRoom .rrSeatIris .rrChatTop{padding:.8em 0;gap:.6em}
+#readingRoom .rrSeatIris .rrChatTop #iris{flex-shrink:0}
+#readingRoom .rrSeatIris .rrChatTop button{min-width:2.35em;min-height:2.35em;padding:.5em}
+.rrSeatIris .rrIrisReturn,.rrSeatIris .rrIrisObject button,.rrPaneSwap{
+  display:inline-flex;align-items:center;justify-content:center;font:inherit;border:none;color:var(--rrMint);background:#83f5e616;
+  border-radius:.64em;cursor:pointer
+}
+.rrSeatIris .rrIrisReturn:hover,.rrSeatIris .rrIrisObject button:hover,.rrPaneSwap:not(:disabled):hover{background:#83f5e630}
+.rrPaneSwap{margin-top:.7em;padding:.45em .7em;font-size:.92em}
+.rrPaneSwap:disabled{display:none}
+.rrIrisObject{padding:.78em 0;flex:none;font-size:.93em;color:var(--rrText);border-bottom:1px solid var(--rrRule)}
+.rrIrisObjectTitle,.rrIrisObjectLine{display:flex;align-items:center;justify-content:space-between;gap:.6em}
+.rrIrisObjectTitle b{font-weight:560;line-height:1.32;color:var(--rrMint)}
+.rrIrisObjectTitle button{padding:.43em}
+.rrIrisObjectLine{font-size:.88em;color:#d7ebf0}
+.rrIrisObjectLine span:first-child{min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.rrIrisObjectLine span:last-child{white-space:nowrap}
+.rrSeatIris .rrMsg{font-size:.95em;max-width:100%;padding:.86em;line-height:1.52}
+.rrSeatIris .rrMessages{padding:.9em 0 0}
+.rrSeatIris .rrSuggestions{display:flex;gap:.32em;padding-block:.56em}
+#readingRoom .rrSeatIris .rrSuggestions button{font-size:.81em;padding:.45em .6em;min-height:2.4em}
+.rrSeatIris .rrAsk{padding:0 0 1em;gap:.5em}
+.rrSeatIris .rrAsk input{padding:.7em}
+.rrSeatIris .rrAsk button{max-height:3.2em}
+.rrFocusDetails p,.rrFocusDetails h4{margin:.8em 0 0}
+.rrFocusDetails h4{margin-top:1em!important}
+.rrSeatRef{display:block;color:var(--rrQuiet)}
+.rrObjectPhoto{display:block;color:var(--rrText);text-decoration:none;margin:.8em 0}
+.rrObjectPhoto img{width:100%;max-height:12em;object-fit:contain;background:#fff;border-radius:.44em}
+.rrObjectPhoto span{font-size:.85em;color:var(--rrQuiet)}
+.rrObjectPhoto span svg{vertical-align:middle}
+.rrSeatTarget{
+  position:absolute;translate:-50% -50%;width:1em;height:1em;display:flex;align-items:center;justify-content:center;
+  background:#0b383e72;border:2px solid #fff;box-shadow:0 0 0 1px #03202570,0 2px 12px #0005;
+  border-radius:50%;pointer-events:none
+}
+.rrSeatTarget::before{content:'';display:block;background:#82ffdd;border-radius:50%;width:.49em;height:.49em}
+#readingRoom:has(.rrSeatIris) .rrSurround :is(.rrSeatHint,.rrSeatLaunch){opacity:0;pointer-events:none}
+#readingRoom:has(.rrSeatIris) .rrSurround .rrSeatCaption{max-width:50vw;left:35%}
+@media(max-width:1030px){.rrSeatIris{width:min(25em,47vw)}}
+@media(max-width:800px){
+  .rrSeatIris{bottom:8em;width:min(24em,57vw);right:1em}
+  #readingRoom:has(.rrSeatIris) .rrSurround .rrSeatCaption{max-width:36vw;left:21%;font-size:.93em}
+}
+@media(max-width:600px),(max-height:610px){
+  .rrSeatIris{top:.64em;bottom:.64em;right:.64em;width:min(29em,94vw);max-width:calc(100vw - 1.3em)}
+  #readingRoom .rrSeatIris .rrChatTop{padding:.46em 0}
+  #readingRoom .rrSeatIris .rrSuggestions{flex-wrap:nowrap;overflow-x:auto}
+  .rrSeatIris .rrIrisObject{padding:.5em 0}
+  .rrSeatIris .rrAsk{padding-bottom:.7em}
+}
+@media(max-height:438px){
+  #readingRoom .rrSeatIris .rrSuggestions{display:none}
+}
+@media(min-width:601px) and (min-height:611px){
+  .rrSeatIris.rrIrisAtLeft{right:auto;left:1.25em}
+  #readingRoom:has(.rrIrisAtLeft) .rrSurround .rrSeatCaption{left:65%}
+}
+@media(min-width:601px) and (max-width:800px) and (min-height:611px){
+  #readingRoom:has(.rrIrisAtLeft) .rrSurround .rrSeatCaption{left:79%}
+}
+.rrIrisAtLeft .rrIrisSlide svg{transform:scaleX(-1)}
+@media(max-width:600px),(max-height:610px){#readingRoom .rrIrisSlide{display:none}}

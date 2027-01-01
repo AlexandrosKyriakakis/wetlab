@@ -1,0 +1,74 @@
+[
+  {
+    "id": "atlas-01",
+    "title": "Parts of the large bowel",
+    "publisher": "Cancer Research UK / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File%3ADiagram_showing_the_parts_of_the_large_bowel_CRUK_329.svg",
+    "type": "drawing",
+    "local": "large-bowel.svg",
+    "note": "The labels place the colon and rectum in the large bowel. This is a general diagram.",
+    "locator": "CRUK 329 · 30 July 2014 · labelled illustration",
+    "rights": "Original file, unchanged. Cancer Research UK / Wikimedia Commons. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
+    "sha256": "500e45f0b8c8a2d770df77c9c26c9f0208a9c9a76470c8ca464ddd1cd36cbd1d",
+    "bytes": 58604
+  },
+  {
+    "id": "atlas-02",
+    "title": "Colon, low mag",
+    "publisher": "CoRus13 / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File%3AColon%2C_low_mag.jpg",
+    "type": "photo",
+    "local": "colon.jpg",
+    "note": "The contributor identifies the image as normal colon histology. A separate teaching image, unrelated to KEYNOTE-177.",
+    "locator": "19 June 2018 · 4,272 × 2,848 · H&E",
+    "rights": "CoRus13 / Wikimedia Commons. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ JPEG metadata removed. Pixels unchanged.",
+    "sha256": "7d15bc2a676f214adaa8057a7b4f95bd2f433bc83bb6b664236655b8743cfa8e",
+    "bytes": 2164665
+  },
+  {
+    "id": "atlas-03",
+    "title": "Colorectal adenocarcinoma · low magnification",
+    "publisher": "Nephron / Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File%3AColorectal_adenocarcinoma_--_low_mag.jpg",
+    "type": "photo",
+    "local": "adenocarcinoma.jpg",
+    "note": "A published micrograph of colorectal adenocarcinoma. It is independent of the cohort, the other image and the clinical outcomes.",
+    "locator": "Original photograph · 4,272 × 2,848 · H&E",
+    "rights": "Original file, unchanged. Nephron / Wikimedia Commons. CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
+    "sha256": "ecc4ded860c4b2840f0d3d89045b63245fdcd0e4a37b841b3fb8cc81001ff37d",
+    "bytes": 6433311
+  },
+  {
+    "id": "atlas-04",
+    "title": "Adenocarcinoma",
+    "publisher": "US National Cancer Institute",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/adenocarcinoma",
+    "type": "article",
+    "local": "",
+    "note": "Defines this type of cancer by the kind of tissue where it begins.",
+    "locator": "NCI Dictionary of Cancer Terms · Adenocarcinoma",
+    "rights": "Public definition linked and described in our own words."
+  },
+  {
+    "id": "atlas-05",
+    "title": "The large intestine",
+    "publisher": "US National Cancer Institute",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/large-intestine",
+    "type": "article",
+    "local": "",
+    "note": "Distinguishes the colon and rectum as parts of the large intestine.",
+    "locator": "NCI Dictionary of Cancer Terms · The large intestine",
+    "rights": "Public definition linked and described in our own words."
+  },
+  {
+    "id": "atlas-06",
+    "title": "H&E",
+    "publisher": "US National Cancer Institute",
+    "url": "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/h-and-e-staining",
+    "type": "article",
+    "local": "",
+    "note": "Background for the colours in the two archived photographs.",
+    "locator": "NCI Dictionary of Cancer Terms · H&E",
+    "rights": "Public definition linked and described in our own words."
+  }
+]

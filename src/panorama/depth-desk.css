@@ -1,0 +1,110 @@
+/* The left side of the lower console stays still as observations arrive.
+   Review controls belong to the notebook, playback to the center display. */
+#operatorDesk[data-depth]{
+  --d-gap:clamp(15px,2.4vh,36px)
+}
+#operatorDesk[data-depth] .od-instrument{padding-top:calc(var(--d-gap)*1.3)}
+#operatorDesk[data-depth] h1{font-size:clamp(32px,min(3.42vw,5.25vh),72px)}
+#operatorDesk[data-depth] .od-question{margin-top:.55em}
+#operatorDesk .od-controls [data-do=depth] svg{color:var(--d-accent)}
+#operatorDesk .od-depth{
+  flex:1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.15fr);
+  grid-template-rows:minmax(min-content,1fr) auto;gap:var(--d-gap) 2vw;
+  border-top:1px solid var(--d-line);padding-top:var(--d-gap);align-items:center
+}
+#operatorDesk .od-depth .od-kicker{color:var(--d-accent);letter-spacing:.065em}
+#operatorDesk .od-depth article h2{
+  font-size:clamp(22px,min(1.95vw,3.3vh),42px);line-height:1.16;font-weight:555;
+  letter-spacing:-.04em;margin:.42em 0 .45em;text-wrap:balance
+}
+#operatorDesk .od-depth article h3{margin:1em 0 .35em;font-size:1em;font-weight:610}
+#operatorDesk .od-depth article p{line-height:1.5}
+#operatorDesk .od-depth article p:last-child{color:#b4cad5}
+#operatorDesk .od-depth figure{
+  align-self:center;padding:1em 1.15em .68em;gap:.45em;
+  background:linear-gradient(147deg,#142f3e,#0b202e);
+}
+#operatorDesk .od-depth figcaption,#operatorDesk .od-depth-links{
+  display:flex;gap:.4em;align-items:center;justify-content:space-between
+}
+#operatorDesk .od-depth figcaption b{font-weight:550;letter-spacing:-.022em}
+#operatorDesk .od-depth figcaption span{
+  display:flex;gap:.55em;align-items:center;color:#d9e8ef;
+  font:500 var(--d-label)/1.2 var(--d-mono)
+}
+#operatorDesk .od-depth figcaption span::before{
+  content:'';background:var(--beam);width:10px;height:10px;
+  border-radius:50%;box-shadow:0 0 .6em color-mix(in srgb,var(--beam) 42%,transparent)
+}
+#operatorDesk .od-depth figcaption .pending{color:#ffcf8d}
+#operatorDesk .od-depth figcaption .pending::before{
+  width:0;height:0;background:none;border:5px solid transparent;
+  border-width:8px 5px 0;border-top-color:currentColor;border-radius:0;box-shadow:none
+}
+#operatorDesk .od-depth-plot svg{
+  width:100%;max-height:24.8vh;fill:#bdd3df;
+  font:500 14px/1.2 var(--d-mono);letter-spacing:-.025em
+}
+#operatorDesk .od-depth-links{border-top:1px solid var(--d-line);padding-top:.42em}
+#operatorDesk .od-depth-links button{
+  padding:.35em .1em;line-height:1.3;letter-spacing:-.011em;
+  font-size:var(--d-label);font-weight:505;gap:.4em
+}
+#operatorDesk .od-depth-links [data-do=trace-depth]{color:var(--d-accent)}
+#operatorDesk .od-depth-links button:hover:not(:disabled){background:none;color:#b9ffef;text-decoration:underline}
+#operatorDesk .od-depth-history,#operatorDesk .od-depth-base{
+  grid-column:1/-1;align-self:stretch;min-height:4.15em;
+  display:flex;align-items:stretch;gap:clamp(4px,.48vw,12px)
+}
+#operatorDesk .od-depth-base{
+  align-items:center;justify-content:space-evenly;flex-wrap:wrap;
+  border:1px solid var(--d-line);border-radius:.71em;
+  background:#91cdf006;color:#b5cbd6;font-size:var(--d-button);min-height:4.6em
+}
+#operatorDesk .od-depth-base b{font:500 1.08em/1.4 var(--d-mono);color:#e4f7fa}
+#operatorDesk .od-depth-base span b{margin-left:.5em}
+#operatorDesk .od-depth-history>div{
+  min-width:5.7em;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;gap:.24em
+}
+#operatorDesk .od-depth-history small{font-size:var(--d-label);color:#abc1cd;font-weight:480}
+#operatorDesk .od-depth-history>p{
+  order:1;margin-left:auto;max-width:38ch;align-self:center;
+  color:#aec6d1;font-size:var(--d-label);line-height:1.45
+}
+#operatorDesk .od-depth-history>div button{font-size:var(--d-label);padding:.3em .39em .3em 0;color:var(--d-accent);gap:.26em}
+#operatorDesk .od-depth-history>button{
+  flex:1;max-width:9em;display:flex;flex-direction:column;align-items:center;gap:.26em;
+  padding:.51em .19em;border:1px solid var(--d-line);border-radius:.64em;
+  background:#152e3a73;font:500 var(--d-label)/1.25 var(--d-mono);
+  letter-spacing:-.022em;color:#a8c3d1;transition:background .12s
+}
+#operatorDesk .od-depth-history>button b{
+  font-size:1.12em;letter-spacing:-.016em;font-weight:500;color:#e5f1f6
+}
+#operatorDesk .od-depth-history :is(button.current,button[aria-pressed=true]){
+  background:#67f4d00f;border-color:#67f4d097;color:var(--d-accent)
+}
+#operatorDesk .od-depth-history>button[aria-current=true]{background:#67f4d024;border-color:var(--d-accent)}
+#operatorDesk .od-depth-history>button:hover{border-color:#b6deee85}
+@media(max-height:810px),(max-width:1260px){
+  #operatorDesk[data-depth]{--d-gap:clamp(12px,1.86vh,18px)}
+  #operatorDesk[data-depth] .od-instrument{padding-top:var(--d-gap)}
+  #operatorDesk .od-depth article p{line-height:1.39}
+  #operatorDesk .od-depth figure{padding:.68em .85em .52em}
+  #operatorDesk .od-depth article h3{margin:.74em 0 .24em}
+  #operatorDesk .od-depth-plot svg{max-height:24vh;font-size:15px}
+  #operatorDesk .od-depth-history>div{min-width:5.12em}
+  #operatorDesk .od-depth-links button{font-size:12px}
+  #operatorDesk .od-depth-links svg{width:14px;height:14px}
+}
+@media(max-width:980px){
+  #operatorDesk .od-depth{grid-template-columns:1fr}
+  #operatorDesk .od-depth figure{max-width:500px;justify-self:center;width:100%}
+  #operatorDesk .od-depth-history{flex-wrap:wrap}
+  #operatorDesk .od-depth-history>button{flex:1 0 68px}
+  #operatorDesk .od-depth-base{gap:.65em;padding:.6em}
+}
+@media(max-width:580px){
+  #operatorDesk .od-depth-links button{font-size:11px}
+  #operatorDesk .od-depth-links svg:last-child{display:none}
+}

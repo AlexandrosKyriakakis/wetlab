@@ -1,0 +1,193 @@
+.essay-writer {
+  --ew-mint: var(--mint, #67f4d0);
+  --ew-warm: #ffcb8c;
+  --ew-dim: #acc0ca;
+  --ew-line: #b8d9e339;
+  --ew-gap: clamp(12px, 2.4cqi, 21px);
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: auto;
+  overscroll-behavior: contain;
+  container-type: inline-size;
+  color-scheme: dark;
+  color: #eff7fa;
+  font: 400 14px/1.5 "Inter Variable", Inter, -apple-system, system-ui, sans-serif;
+  letter-spacing: -.01em;
+  pointer-events: auto;
+  user-select: text;
+  -webkit-user-select: text;
+  touch-action: auto;
+}
+.essay-writer *, .essay-writer {box-sizing: border-box}
+.essay-writer [hidden] {display: none !important}
+.essay-writer .ew-label {
+  display: grid;
+  gap: clamp(8px, 1.3cqi, 12px);
+  padding-bottom: var(--ew-gap);
+  cursor: text;
+  flex: none;
+}
+.essay-writer .ew-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font: 500 10.5px/1.4 var(--mono, "IBM Plex Mono", monospace);
+  text-transform: uppercase;
+  letter-spacing: .095em;
+  color: var(--ew-mint);
+}
+.essay-writer .ew-question {
+  max-width: 64ch;
+  font-size: clamp(16px, 1.9cqi + 8px, 22px);
+  font-weight: 520;
+  letter-spacing: -.025em;
+  line-height: 1.42;
+  text-wrap: pretty;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+.essay-writer .ew-paper {
+  display: flex;
+  flex: 1 1 auto;
+  min-height: 132px;
+  min-width: 0;
+}
+.essay-writer textarea.ew-field {
+  flex: 1 1 100%;
+  width: 100%;
+  min-width: 0;
+  min-height: 0;
+  margin: 0;
+  padding: var(--ew-gap) max(var(--ew-gap), (100cqi - 72ch) / 2);
+  border: 1px solid #bcdce44d;
+  border-radius: 13px;
+  box-shadow: inset 0 2px 8px #020c1221;
+  outline: none;
+  background: #05151eab;
+  color: #f1f7f8;
+  caret-color: var(--ew-mint);
+  font: 420 clamp(16px, .6cqi + 13px, 19px)/1.67 "Inter Variable", Inter, -apple-system, system-ui, sans-serif;
+  letter-spacing: -.007em;
+  line-break: auto;
+  overflow-wrap: anywhere;
+  text-align: start;
+  resize: none;
+  appearance: none;
+  overscroll-behavior: contain;
+  scrollbar-color: #7998a5aa transparent;
+  scrollbar-width: thin;
+  user-select: text;
+  -webkit-user-select: text;
+  transition: border-color .15s, box-shadow .15s;
+}
+.essay-writer textarea.ew-field::placeholder {color: #91aab6;opacity: 1}
+.essay-writer textarea.ew-field::selection, .essay-writer .ew-copy::selection {background: #75ebd0;color: #0b2730}
+.essay-writer textarea.ew-field:hover {border-color: #bad4de85}
+.essay-writer textarea.ew-field:focus, #hud .essay-writer textarea.ew-field:focus-visible {
+  border-color: #73e7cb;
+  box-shadow: inset 0 0 0 1px #73e7cb3d;
+  outline: none;
+}
+.essay-writer .ew-footer, .essay-writer .ew-save, .essay-writer .ew-actions {
+  display: flex;
+  flex: none;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+}
+.essay-writer .ew-footer {
+  justify-content: space-between;
+  min-height: 38px;
+  padding: 5px 1px 0;
+  font-size: 12.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--ew-dim);
+}
+.essay-writer .ew-save {margin-left: auto}
+.essay-writer .ew-status {display: inline-flex;align-items: center;gap: 7px}
+.essay-writer .ew-status::before {
+  content: "";
+  flex-shrink: 0;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #94b1bd;
+}
+.essay-writer[data-state="saved"] .ew-status::before {
+  width: 9px;
+  height: 5px;
+  border: solid var(--ew-mint);
+  border-width: 0 0 1.7px 1.7px;
+  border-radius: 0;
+  background: none;
+  transform: translateY(-1px) rotate(-45deg);
+}
+.essay-writer:is([data-state="conflict"],[data-state="offline"],[data-state="unsaved"],[data-state="limit"]) .ew-status::before {
+  background: var(--ew-warm);
+}
+.essay-writer .ew-warning {
+  font-size: 12.5px;
+  color: var(--ew-warm);
+  padding: 3px 0;
+}
+.essay-writer .ew-conflict {
+  display: grid;
+  flex: none;
+  gap: 8px;
+  padding: var(--ew-gap);
+  margin-top: 8px;
+  background: #ffc28709;
+  color: #d3e1e7;
+  font-size: 13px;
+  border: 1px solid #ffd09540;
+  border-radius: 13px;
+}
+.essay-writer .ew-conflict strong {font-size: 14px;font-weight: 570;color: var(--ew-warm)}
+.essay-writer .ew-copy {
+  padding: 10px 13px;
+  max-height: clamp(90px, 19vh, 200px);
+  margin: 2px 0 5px;
+  overflow: auto;
+  background: #061923ae;
+  font: 400 14px/1.56 "Inter Variable", Inter, -apple-system, system-ui, sans-serif;
+  color: #e8f1f5;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border-radius: 8px;
+}
+.essay-writer button, #hud .essay-writer button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 550 12.5px/1.3 "Inter Variable", Inter, -apple-system, system-ui, sans-serif;
+  letter-spacing: -.01em;
+  border: 1px solid var(--ew-line);
+  border-radius: 9px;
+  color: #eaf8fa;
+  background: #d8fbff09;
+  white-space: normal;
+  padding: 7px 10px;
+  min-height: 32px;
+  cursor: pointer;
+}
+.essay-writer button:hover, #hud .essay-writer button:hover {background: #e7ffff1f;border-color: #d1e4eb8c}
+.essay-writer button:focus-visible, .essay-writer .ew-copy:focus-visible {outline: 2px solid var(--ew-mint);outline-offset: -2px}
+.essay-writer .ew-actions button, #hud .essay-writer .ew-actions button {min-height: 38px;flex: 1 1 auto}
+.essay-writer button.ew-mine, #hud .essay-writer button.ew-mine {color: #082520;background: var(--ew-mint);border-color: transparent}
+.essay-writer button.ew-mine:hover, #hud .essay-writer button.ew-mine:hover {background: #95ffdf}
+@container (max-width: 375px) {
+  .essay-writer .ew-footer {font-size: 12px;gap: 4px 8px}
+  .essay-writer .ew-save {gap: 6px}
+  .essay-writer .ew-actions {gap: 6px}
+  .essay-writer .ew-paper {min-height: 112px}
+}
+@media (prefers-reduced-motion: reduce) { .essay-writer textarea.ew-field {transition: none} }
+.essay-writer .ew-tag {flex-wrap:wrap;row-gap:.35em}
+.essay-writer .ew-tag .ew-progress{color:var(--ew-quiet,#b3c6ca);letter-spacing:.02em;text-transform:none;font-size:1.09em;margin-left:auto}
+@media (max-width:620px) {
+  .essay-writer .ew-tag .ew-progress {flex-basis:100%;padding-left:23px}
+}

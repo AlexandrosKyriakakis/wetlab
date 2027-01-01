@@ -1,0 +1,22 @@
+body.inLook #hud{display:none!important}
+#mouseLook{position:fixed;inset:0;pointer-events:none;color:#f5fbfb;font:500 13px/1.3 'Inter Variable';text-rendering:optimizeLegibility;user-select:none;--look-bg:#0d222ee8}
+#mouseLook[hidden],#mouseLook [hidden],#mouseLook.uncluttered{display:none!important}
+#mouseLook>i{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:5px;height:5px;background:#fff;border-radius:100%;box-shadow:0 0 0 1px #071623b0,0 1px 5px #0f1822b0}
+#mouseLook.aimed>i{background:#78ffe4;box-shadow:0 0 0 1.5px #07162376,0 0 0 5px #fbffff3b,0 1px 8px #0f182260}
+#mouseLook .lookTarget,#mouseLook .lookKeys{position:absolute;left:50%;transform:translateX(-50%);max-width:90vw;display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 16px;border:1px solid #e1fbff26;border-radius:15px;box-shadow:0 5px 17px #09161b24;background:var(--look-bg);backdrop-filter:blur(14px)}
+#mouseLook .lookTarget{bottom:13%;font-size:14px}
+#mouseLook b{display:inline-block;font-size:12px;font-weight:510;color:#78f3d9;padding-left:13px;border-left:1px solid #dcfff03d}
+#mouseLook .lookKeys{bottom:24px;color:#d9e3eb;gap:8px;white-space:nowrap;font-size:12px}
+#mouseLook .lookKeys span{color:#7bfae1;padding-right:6px}
+#mouseLook .lookKeys kbd{font:500 12px/1.3 var(--mono);letter-spacing:0;border:1px solid #cdf8ef3b;border-radius:5px;padding:2px 6px;margin-left:6px;color:#fff}
+#mouseLook[data-mode=steer] .lookKeys{bottom:34px}
+@media(max-height:700px){#mouseLook .lookTarget{bottom:101px}}
+@media(max-width:680px){#mouseLook .lookKeys{white-space:normal;flex-wrap:wrap;width:93vw;bottom:12px}#mouseLook .lookTarget{bottom:136px}}
+
+#hud .walkPrefs{padding:18px 17px 6px;border-radius:16px;background:#88e7e80a;box-shadow:inset 0 0 0 1px #e1fbff16;margin:14px 0}
+#hud .walkPrefs label{font:500 13px/1.35 'Inter Variable';margin:0 0 8px;display:block}
+#hud .walkPrefs label span,#hud .walkPrefs>div{display:flex;align-items:center;justify-content:space-between}
+#hud .walkPrefs label span{gap:7px}
+#hud .walkPrefs output{color:var(--mint);font:500 12px var(--mono);letter-spacing:0}
+#hud .walkPrefs input[type=range]{width:100%;margin:5px 0;padding:0;accent-color:var(--mint);border:0;height:18px;cursor:pointer}
+#hud .walkPrefs small{font:400 12px 'Inter Variable';letter-spacing:0;line-height:1.4;color:#bbced7;text-transform:none}

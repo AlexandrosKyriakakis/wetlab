@@ -1,0 +1,42 @@
+#operatorDesk .od-card{
+  display:grid;grid-template-rows:auto auto minmax(14em,1fr) auto;
+  height:100%;min-height:28em;padding:1.7vh var(--d-edge) max(4.7vh,43px);
+  gap:clamp(.48em,1.56vh,1.8em);
+}
+#operatorDesk .od-card-heading{display:flex;align-items:center;justify-content:space-between;gap:1em}
+#operatorDesk .od-card-heading .od-kicker{color:var(--d-accent)}
+#operatorDesk .od-card h3{margin:0;font:530 clamp(23px,2.5vw,54px)/1.04 'Inter Variable',sans-serif;letter-spacing:-.04em}
+#operatorDesk .od-card button,#operatorDesk .od-back-to-card{
+  display:inline-flex;align-items:center;justify-content:center;
+  gap:.64em;color:var(--d-muted);font-size:var(--d-button);
+  min-height:2.5em;padding:.49em .8em;border:1px solid var(--d-line);
+  border-radius:.6em;background:#e4fbff06
+}
+#operatorDesk .od-back-to-card{margin:1.3em 0 0 var(--d-edge)}
+#operatorDesk .od-card [data-view=art]{
+  position:relative;width:100%;height:100%;min-height:0;padding:0;
+  overflow:hidden;background:#04121a;cursor:zoom-in
+}
+#operatorDesk .od-card canvas{object-fit:contain;width:100%;height:100%;position:absolute;inset:0}
+#operatorDesk .od-card [data-view=art] span{
+  position:absolute;display:flex;right:.6em;bottom:.6em;background:#10202ee0;
+  padding:.6em;border:1px solid var(--d-line);border-radius:50%;color:white
+}
+#operatorDesk .od-card [data-view=art]:not(:focus-visible):not(:hover) span{opacity:.5}
+#operatorDesk .od-card-wide [data-view=art]{
+  position:fixed;inset:0;z-index:400;cursor:zoom-out;border:none;border-radius:0;
+  background:#03131a;box-shadow:0 0 0 12em #03131a
+}
+#operatorDesk .od-card-wide [data-view=art] canvas{inset:1.5% 1.5% 44px;width:97%;height:calc(98.5% - 44px)}
+#operatorDesk .od-card-notes nav{display:flex;gap:.38em;align-items:center;flex-wrap:wrap}
+#operatorDesk .od-card-notes button[data-src]{margin-left:auto}
+#operatorDesk .od-card button:is([aria-pressed=true],:hover),#operatorDesk .od-back-to-card:hover{
+  background:#66fad710;color:var(--d-accent);border-color:#66fad74a
+}
+#operatorDesk .od-card-notes p{margin:.8em 0 0;color:#ddeff1;text-wrap:pretty;max-width:78ch;min-height:4.5em;line-height:1.5}
+@media(max-height:750px),(max-width:960px){
+  #operatorDesk .od-card{padding-inline:1.4em;gap:.58em}
+  #operatorDesk .od-card h3{font-size:1.6em}
+  #operatorDesk .od-card-notes p{min-height:3em;font-size:.94em}
+  #operatorDesk .od-card button{font-size:12px;padding:.47em .63em}
+}

@@ -1,0 +1,222 @@
+/* The native dialog owns its focus and scrolling independently of the 3D view. */
+#density-lens {
+  --dl-A:#67f4d0;
+  --dl-B:#ffc985;
+  --dl-muted:#a9bfca;
+  --dl-rule:#aac9d526;
+  --dl-surface:#0b1c26;
+  --dl-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --dl-pad:clamp(16px,3vw,52px);
+  --dl-gap:clamp(16px,1.7vw,28px);
+  position:fixed;
+  inset:0;
+  margin:0;
+  width:100%;
+  height:100vh;
+  height:100dvh;
+  max-width:none;
+  max-height:none;
+  overflow:auto;
+  overscroll-behavior:contain;
+  background:#07151e;
+  color:#edf6f7;
+  border:0;
+  padding:0;
+  font:400 14px/1.5 'Inter Variable',Inter,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.01em;
+  font-variant-numeric:tabular-nums;
+  -webkit-font-smoothing:antialiased;
+  color-scheme:dark;
+  text-align:left;
+  scroll-padding:95px 0 40px;
+  pointer-events:auto;
+  scrollbar-color:#91adbf55 transparent;
+  scrollbar-width:thin;
+}
+#density-lens::backdrop {background:#07151e}
+#density-lens, #density-lens *, #density-lens *::before, #density-lens *::after {box-sizing:border-box}
+#density-lens :is(button,input,fieldset,h1,h2,h3,p) {margin:0;padding:0;border:0;min-width:0}
+#density-lens :is(h1,h2,h3) {font-weight:550;letter-spacing:-.04em;line-height:1.15;text-wrap:balance}
+#density-lens h1 {font-size:22px}
+#density-lens h2 {font-size:clamp(25px,2.25vw,37px);letter-spacing:-.049em;line-height:1.2}
+#density-lens h3 {font-size:clamp(17px,1.45vw,22px);letter-spacing:-.033em;line-height:1.23}
+#density-lens p {color:var(--dl-muted);text-wrap:pretty}
+#density-lens :is(button, input, a, summary) {color:inherit;font:inherit;letter-spacing:inherit;cursor:pointer;touch-action:manipulation}
+#density-lens button {display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:40px;font-size:13px;font-weight:550;border:1px solid var(--dl-rule);border-radius:11px;padding:0 15px;background:#cbeffd06;transition:background-color .15s,color .15s,border-color .15s}
+#density-lens :is(a,button,summary):hover {color:white;background:#e6f4ff10}
+#density-lens :focus-visible {outline:2px solid var(--dl-A);outline-offset:3px}
+#density-lens svg {display:block;flex-shrink:0;pointer-events:none}
+#density-lens .dl-frame {max-width:1440px;width:100%;margin:auto;padding-left:max(var(--dl-pad),env(safe-area-inset-left));padding-right:max(var(--dl-pad),env(safe-area-inset-right))}
+#density-lens .dl-header {position:sticky;top:0;background:#07151ef7;border-bottom:1px solid var(--dl-rule);z-index:5;padding-top:env(safe-area-inset-top)}
+#density-lens .dl-header .dl-frame {display:flex;align-items:center;gap:13px;min-height:72px}
+#density-lens .dl-header .dl-frame > svg {color:var(--dl-A)}
+#density-lens .dl-credit {color:var(--dl-muted);font:500 10.5px var(--dl-mono);padding-left:17px;border-left:1px solid var(--dl-rule);text-transform:uppercase;letter-spacing:.1em}
+#density-lens .dl-actions {display:flex;align-items:center;gap:12px;margin-left:auto}
+#density-lens :is(.dl-sr,input[type=radio]) {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;pointer-events:none}
+#density-lens .dl-apply {background:var(--dl-A);color:#062621;border-color:transparent;font-weight:580;white-space:nowrap}
+#density-lens .dl-apply:hover {background:#95ffdf}
+#density-lens .dl-close {width:40px;flex-shrink:0;border-radius:50%;padding:0}
+#density-lens .dl-intro {padding:clamp(21px,3.8vh,48px) 0 clamp(20px,3.1vh,35px);display:flex;align-items:center;gap:16px;justify-content:space-between}
+#density-lens .dl-intro p {margin-top:7px;font-size:14px}
+#density-lens .dl-reset {flex-shrink:0;color:#d4e4eb}
+#density-lens .dl-grid {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:var(--dl-gap)}
+#density-lens .dl-panel {display:flex;flex-direction:column;min-width:0;background:var(--dl-surface);border:1px solid var(--dl-rule);border-radius:18px;padding:clamp(18px,2vw,26px)}
+#density-lens .dl-tag {font:500 10.5px/1.35 var(--dl-mono);letter-spacing:.1em;color:var(--dl-A);text-transform:uppercase}
+#density-lens .dl-row {display:flex;align-items:center;gap:10px}
+#density-lens .dl-graph-head, #density-lens .dl-compare>h3 {margin-top:9px;min-height:30px}
+#density-lens .dl-graph-head {justify-content:space-between}
+#density-lens .dl-plot {position:relative;flex:1;min-height:clamp(155px,22vh,292px);cursor:crosshair;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#density-lens .dl-plot svg {position:absolute;width:100%;height:100%;overflow:visible}
+#density-lens input[type=range] {display:block;width:100%;height:38px;appearance:none;-webkit-appearance:none;background:transparent;position:relative;accent-color:var(--case);border-radius:10px;touch-action:pan-y}
+#density-lens input[type=range]::-webkit-slider-runnable-track {height:4px;border-radius:12px;background:var(--track)}
+#density-lens input[type=range]::-moz-range-track {height:4px;border-radius:12px;background:var(--track)}
+#density-lens input[type=range]::-webkit-slider-thumb {-webkit-appearance:none;background:var(--case);border:2px solid #0a1922;border-radius:50%;width:17px;height:17px;box-shadow:0 0 0 1px var(--case);margin-top:-6.5px}
+#density-lens input[type=range]::-moz-range-thumb {background:var(--case);border:2px solid #0a1922;border-radius:50%;width:13px;height:13px;box-shadow:0 0 0 1px var(--case)}
+#density-lens .dl-presets {display:flex;gap:8px;flex-wrap:wrap}
+#density-lens .dl-presets button {flex:1;min-height:39px;font-size:13px;gap:7px;padding:0 10px;white-space:nowrap;border-radius:10px}
+#density-lens .dl-note {margin-top:15px;font-size:12.5px;line-height:1.55}
+#density-lens .dl-case input {--track:linear-gradient(90deg,var(--case) var(--pos),#31505e var(--pos))}
+#density-lens .dl-ruler {display:flex;justify-content:space-between;margin-top:-3px}
+#density-lens .dl-interpret {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:var(--dl-gap);padding:clamp(18px,3.2vh,34px) 0}
+#density-lens .dl-interpret>section {padding:0 12px 0 17px;border-left:2px solid #67f4d052}
+#density-lens .dl-interpret>section+section {border-color:#81baf05e}
+#density-lens .dl-interpret>section+section .dl-tag {color:#abd8ff}
+#density-lens .dl-interpret p {margin-top:7px;color:#d1e0e6;font-size:13.5px}
+#density-lens .dl-math {border-block:1px solid var(--dl-rule)}
+#density-lens summary {display:flex;align-items:center;padding:15px 2px;gap:10px;font-size:14px;font-weight:550;color:#e5f0f3}
+#density-lens summary::-webkit-details-marker {display:none}
+#density-lens summary>svg:first-child {color:var(--dl-A)}
+#density-lens summary>svg:last-child {margin-left:auto}
+#density-lens details[open] summary>svg:last-child {transform:rotate(180deg)}
+#density-lens summary span {font:500 11.5px var(--dl-mono);color:var(--dl-muted);margin-left:10px}
+#density-lens .dl-math-content {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:15px var(--dl-gap);align-items:start;padding:8px 0 20px}
+#density-lens .dl-math-content p {max-width:68ch;font-size:13.5px}
+#density-lens .dl-equations {font:500 13px/1.8 var(--dl-mono);color:#edf6f7;overflow-wrap:anywhere}
+#density-lens .dl-equations b {margin-right:6px;color:var(--dl-A)}
+#density-lens .dl-equations div+div b {color:var(--dl-B)}
+#density-lens .dl-table-wrap {grid-column:2;min-width:0;width:100%;overflow:auto;max-height:240px;overscroll-behavior:contain;border:1px solid var(--dl-rule);border-radius:12px}
+#density-lens table {width:100%;border-collapse:collapse;font:500 12px var(--dl-mono);text-align:right}
+#density-lens caption {text-align:left;padding:13px;color:var(--dl-muted)}
+#density-lens :is(td,th) {padding:8px 12px}
+#density-lens th {font-weight:500;color:var(--dl-muted)}
+#density-lens thead {position:sticky;top:0;background:#102633}
+#density-lens tbody tr.dl-marked {background:#67f4d01c}
+#density-lens footer {display:flex;align-items:center;gap:12px 25px;flex-wrap:wrap;justify-content:space-between;font-size:12px;color:var(--dl-muted);padding:17px 0 max(24px,env(safe-area-inset-bottom))}
+#density-lens footer nav {display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px}
+#density-lens footer a {display:inline-flex;align-items:center;gap:3px;color:var(--dl-A);text-decoration:none;font-weight:520}
+#density-lens footer a:hover {text-decoration:underline;background:none}
+#density-lens [hidden] {display:none!important}
+#density-lens .dl-cases {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.4vw,36px);position:relative;flex:auto;align-items:center;margin:15px 0 20px}
+#density-lens .dl-cases::before {content:'';position:absolute;inset:0 auto 0 50%;width:1px;background:var(--dl-rule)}
+#density-lens :is(.dl-case,[data-choose],[data-marker]) {--case:var(--dl-A)}
+#density-lens :is([data-case=B],[data-choose=B],[data-marker=B]) {--case:var(--dl-B)}
+#density-lens .dl-case {display:flex;flex-direction:column;align-items:stretch;min-width:0}
+#density-lens .dl-case label {justify-content:space-between;font-size:14px;font-weight:550;white-space:nowrap;gap:4px}
+#density-lens .dl-case label span {display:flex;align-items:center;gap:8px}
+#density-lens :is(.dl-key,.dl-case) i {display:block;width:9px;height:9px;background:var(--case);border-radius:50%;flex:none}
+#density-lens :is([data-choose=B],[data-case=B]) i {border-radius:1px}
+#density-lens .dl-case label b {color:var(--case);font:500 16px/1.3 var(--dl-mono)}
+#density-lens .dl-vessel {width:100%;height:clamp(124px,19vh,201px);margin:7px auto}
+#density-lens .dl-mass {font:500 clamp(20px,2.02vw,31px)/1.15 var(--dl-mono);text-align:center;letter-spacing:-.06em;white-space:nowrap}
+#density-lens .dl-density {font:500 12.5px/1.3 var(--dl-mono);color:var(--dl-muted);text-align:center;margin:7px 0 4px;white-space:nowrap}
+#density-lens .dl-ruler, #density-lens .dl-x-axis, #density-lens .dl-y-axis {font:500 11px/1 var(--dl-mono);color:var(--dl-muted);letter-spacing:-.025em}
+#density-lens .dl-presets {padding-top:16px;border-top:1px solid var(--dl-rule)}
+#density-lens .dl-presets button {font-size:12px}
+#density-lens .dl-presets button[aria-pressed=true], #density-lens .dl-zoom[aria-pressed=true] {border-color:#67f4d067;background:#67f4d014;color:var(--dl-A)}
+#density-lens .dl-graph-head {gap:6px;min-height:34px}
+#density-lens .dl-zoom {gap:6px;font-size:12px;padding:0 10px;min-height:34px;border-radius:9px;white-space:nowrap}
+#density-lens .dl-key {display:flex;align-items:stretch;gap:9px;margin:15px 0 6px}
+#density-lens .dl-key button {font-size:12px;font-weight:520;white-space:nowrap;padding:0 12px;border-radius:9px}
+#density-lens .dl-key button[aria-pressed=true] {border-color:color-mix(in srgb,var(--case) 56%,transparent);background:color-mix(in srgb,var(--case) 7%,transparent)}
+#density-lens .dl-chart {display:flex;flex-direction:column;position:relative;margin:24px 12px 0 64px;flex:auto}
+#density-lens .dl-plot {min-height:191px}
+#density-lens .dl-x-axis {position:relative;height:34px}
+#density-lens .dl-x-axis span {position:absolute;top:14px;transform:translateX(-50%)}
+#density-lens .dl-y-axis {position:absolute;inset:0 calc(100% + 10px) 34px auto;pointer-events:none}
+#density-lens .dl-y-axis span {position:absolute;right:0;white-space:nowrap;transform:translateY(50%)}
+#density-lens .dl-points {position:absolute;inset:0;pointer-events:none}
+#density-lens .dl-points i {position:absolute;width:4px;height:4px;background:#d1eeff;box-shadow:0 0 0 1px #103044;transform:translate(-50%,50%);border-radius:50%}
+#density-lens .dl-marker {position:absolute;bottom:0;width:1px;background:var(--case);pointer-events:none}
+#density-lens .dl-marker[data-marker=B] {background:repeating-linear-gradient(to top,var(--case),var(--case) 5px,transparent 5px,transparent 8px)}
+#density-lens .dl-marker i {position:absolute;top:0;left:0;transform:translate(-50%,-50%);height:14px;width:14px;background:var(--case);border:2px solid #07151e;border-radius:50%}
+#density-lens .dl-marker[data-marker=B] i {width:11px;height:11px;border-radius:2px}
+#density-lens .dl-marker.dl-active i {box-shadow:0 0 0 1.5px var(--case),0 0 12px #aee4f870}
+#density-lens .dl-probe {position:absolute;inset:0 auto 0 0;width:1px;background:#b9daf164;pointer-events:none}
+#density-lens .dl-probe span {position:absolute;left:0;top:var(--height);transform:translateX(var(--shift));font:500 11px var(--dl-mono);white-space:nowrap;background:#06131c;border:1px solid var(--dl-rule);border-radius:7px;padding:5px 9px}
+#density-lens .dl-axis-caption {text-align:center;font-size:12px;color:var(--dl-muted);font-weight:550;padding-left:52px}
+#density-lens .dl-graph p {margin-top:13px;border-top:1px solid var(--dl-rule);padding-top:13px;min-height:51px}
+#density-lens .dl-interpret h3 {margin-top:7px;font-size:clamp(17px,1.4vw,20px)}
+#density-lens .dl-equations {margin:14px 0}
+#density-lens .dl-math-content p+p {margin-top:12px}
+@media(min-width:861px) and (max-height:940px) {
+  #density-lens .dl-intro {padding:2.5vh 0 2.2vh}
+  #density-lens .dl-panel {padding:clamp(17px,2.4vh,24px)}
+  #density-lens .dl-interpret {padding:2.2vh 0}
+  #density-lens .dl-vessel {height:clamp(116px,17vh,164px)}
+}
+@media(min-width:861px) and (max-height:780px) {
+  #density-lens .dl-intro {padding:14px 0}
+  #density-lens .dl-intro p {margin-top:5px}
+  #density-lens .dl-graph-head, #density-lens .dl-compare>h3 {margin-top:5px}
+  #density-lens .dl-cases {margin:10px 0 12px}
+  #density-lens .dl-presets {padding-top:10px}
+  #density-lens .dl-vessel {margin:4px auto}
+  #density-lens .dl-key {margin:11px 0 4px}
+  #density-lens .dl-plot {min-height:151px}
+  #density-lens .dl-graph p {margin-top:9px;padding-top:9px}
+}
+@media(max-width:1060px) {
+  #density-lens .dl-key {gap:7px}
+  #density-lens .dl-key button {padding:0 7px;font-size:11.5px}
+  #density-lens .dl-presets button {padding:0 7px}
+}
+@media(max-width:860px) {
+  #density-lens .dl-grid, #density-lens .dl-interpret, #density-lens .dl-math-content {grid-template-columns:1fr}
+  #density-lens .dl-table-wrap {grid-column:1}
+  #density-lens .dl-header .dl-frame {min-height:60px;gap:10px}
+  #density-lens h1 {font-size:17px}
+  #density-lens .dl-actions {gap:8px}
+  #density-lens .dl-apply {font-size:12px;padding:0 11px}
+  #density-lens .dl-credit {display:none}
+  #density-lens .dl-vessel {height:148px}
+  #density-lens .dl-mass {font-size:25px}
+  #density-lens .dl-key button {font-size:12px;padding:0 10px}
+}
+@media(max-width:550px) {
+  #density-lens {scroll-padding:76px 0 84px}
+  #density-lens .dl-apply {position:fixed;bottom:max(10px,env(safe-area-inset-bottom));right:16px;left:16px;z-index:9;min-height:44px;font-size:13px;box-shadow:0 8px 0 19px #07151efc}
+  #density-lens .dl-close {width:38px;min-height:38px}
+  #density-lens:has(.dl-apply) .dl-content {padding-bottom:calc(68px + env(safe-area-inset-bottom))}
+  #density-lens .dl-intro {position:relative;align-items:flex-start;gap:8px;padding:20px 0 19px}
+  #density-lens .dl-intro h2 {margin-right:73px;font-size:24px}
+  #density-lens .dl-intro p {font-size:13px}
+  #density-lens .dl-reset {position:absolute;right:0;top:20px;padding:0 8px;min-height:36px;border-radius:9px;font-size:11.5px;gap:5px}
+  #density-lens .dl-panel {padding:16px}
+  #density-lens .dl-vessel {height:clamp(86px,29vw,140px)}
+  #density-lens .dl-density {font-size:11px}
+  #density-lens .dl-mass {font-size:clamp(18px,5.25vw,25px)}
+  #density-lens .dl-ruler {font-size:10px}
+  #density-lens .dl-case label {font-size:12.5px}
+  #density-lens .dl-case label b {font-size:14px}
+  #density-lens .dl-presets button {padding:0 5px;font-size:11.5px}
+  #density-lens .dl-key button {flex:1;padding:0 5px;font-size:11px;gap:6px}
+  #density-lens .dl-zoom {font-size:11px;padding:0 8px}
+  #density-lens .dl-x-axis, #density-lens .dl-y-axis {font-size:10px}
+  #density-lens .dl-y-axis {right:calc(100% + 6px)}
+  #density-lens .dl-chart {margin:18px 10px 0 52px}
+  #density-lens .dl-plot {min-height:164px}
+  #density-lens .dl-probe span {font-size:10px;padding:4px 5px}
+  #density-lens summary {position:relative;flex-wrap:wrap;gap:5px 9px;padding-right:24px}
+  #density-lens summary span {display:block;font-size:11px;width:100%;margin-left:27px}
+  #density-lens summary>svg:last-child {position:absolute;right:4px;top:calc(50% - 8px)}
+  #density-lens :is(th,td) {padding:8px 5px}
+  #density-lens table {font-size:11px}
+}
+@media(max-width:365px) {
+  #density-lens .dl-zoom svg {display:none}
+  #density-lens .dl-key {gap:5px}
+  #density-lens .dl-key button {font-size:10px;gap:4px}
+  #density-lens .dl-presets {gap:5px}
+  #density-lens .dl-presets button {font-size:10.5px}
+  #density-lens .dl-graph-head h3 {font-size:16px}
+}

@@ -1,0 +1,171 @@
+#readingRoom.rrInMedicine[open]{display:block}
+#readingRoom.rrInMedicine>:not(.rrMedicine):not(.rrNotice):not(.rrSeatIris):not(#readingVoice):not([data-pad-decoration]){display:none!important}
+#readingRoom.rrInMedicine>:is(.rrSeatIris,#readingVoice:not([hidden])){display:flex!important}
+#readingRoom .rrMedicine [hidden]{display:none!important}
+#readingRoom .rrMedicine{
+  position:absolute;inset:0;overflow:hidden;color:#f5fbfa;outline:none;
+  --medPad:clamp(10px,1.3vw,40px);--medDark:#071b26ed;
+  --medLine:#dff5ff30;--medSoft:#c5d8e2;--medLit:#95f6d8;
+  font-size:clamp(14px,1vw,25px);user-select:none
+}
+.rrMedicine *{box-sizing:border-box}
+.rrMedicine .medLook{position:absolute;inset:0;cursor:grab;touch-action:none;outline:none}
+.rrMedicine .medLook:active{cursor:grabbing}
+.rrMedicine :is(.medSurface,.medError,.medAside){
+  display:flex;align-items:center;gap:.34em;padding:.36em;
+  background:var(--medDark);border:1px solid var(--medLine);border-radius:1em;
+  box-shadow:0 3px 14px #06142520,0 1px 3px #06142516
+}
+.rrMedicine b{font-weight:590}
+.rrMedicine .medTop{
+  position:absolute;top:var(--medPad);left:var(--medPad);right:var(--medPad);
+  display:flex;gap:.6em;min-width:0;justify-content:space-between;align-items:flex-start;pointer-events:none
+}
+.rrMedicine .medTop .medSurface{pointer-events:auto}
+.rrMedicine .medTop header{padding:.86em 1.13em;gap:1.4em}
+.rrMedicine time{color:var(--medLit);font-size:.9em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.rrMedicine i{height:1.24em;border-left:1px solid #ffffff3f;margin:0 .1em}
+.rrMedicine :is(.medIntro,.medDone){
+  position:absolute;bottom:calc(var(--medPad) + 5.2em);
+  left:50%;transform:translateX(-50%);max-width:calc(100% - 2 * var(--medPad));width:max-content;
+  flex-wrap:wrap;gap:.62em;padding:.54em;justify-content:center
+}
+.rrMedicine :is(.medIntro,.medDone) b{padding:0 .6em;font-size:.97em}
+.rrMedicine .medFoot{
+  position:absolute;bottom:var(--medPad);left:50%;transform:translateX(-50%);
+  display:flex;flex-direction:column;gap:.66em;align-items:center;
+  width:max-content;max-width:calc(100% - 2 * var(--medPad));pointer-events:none
+}
+.rrMedicine .medCaption{
+  color:#fff;background:#00121bf2;padding:.5em .85em;border-radius:.43em;
+  text-align:center;font-weight:480;max-width:min(46em,86vw);font-size:1.18em;line-height:1.34;
+  box-shadow:0 2px 6px #06142536;text-wrap:balance
+}
+.rrMedicine footer.medSurface{
+  display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:.23em .82em;padding:.33em .56em .12em;
+  max-width:100%;pointer-events:auto
+}
+.rrMedicine :is(.medScenes,.medTransport,.medScale){display:flex;align-items:center;gap:.14em;justify-content:center}
+#readingRoom .rrMedicine button{
+  color:inherit;font:inherit;font-weight:530;font-size:.93em;line-height:1.28;cursor:pointer;
+  background:none;border:1px solid transparent;display:inline-flex;align-items:center;justify-content:center;
+  gap:.5em;padding:.56em .78em;min-height:2.59em;border-radius:.72em;flex-shrink:0
+}
+#readingRoom .rrMedicine button:has(>svg:only-child){padding:.51em;width:2.59em}
+.rrMedicine button svg{width:1.23em;height:1.23em;flex:none}
+#readingRoom .rrMedicine button:hover{background:#d4edfa20}
+#readingRoom .rrMedicine button[aria-pressed=true]{color:var(--medLit);background:#a8f7df22}
+#readingRoom .rrMedicine button:is([data-med=both],[data-med=play],[data-med=study]){background:var(--medLit);color:#072928}
+#readingRoom .rrMedicine button:is([data-med=both],[data-med=play],[data-med=study]):hover{background:#c2ffee}
+#readingRoom .rrMedicine button:is([data-med=again],[data-med=quiet]){border-color:#bedce94b}
+#readingRoom .rrMedicine button:disabled{color:#a5b8c988;cursor:default;background:none}
+#readingRoom .rrMedicine :is(button,input,a,summary):focus-visible{outline:2px solid #ffde99;outline-offset:1px}
+.rrMedicine input[type=range]{
+  grid-column:1/-1;appearance:none;cursor:pointer;display:block;min-width:0;width:calc(100% - 1.1em);
+  height:1em;margin:0 .55em;background:linear-gradient(to right,#8df4d4 var(--pct,0),#aac6e05e var(--pct,0)) center/100% .22em no-repeat
+}
+.rrMedicine input[type=range]::-webkit-slider-thumb{appearance:none;background:#9cfce0;width:.72em;height:.72em;border-radius:100%}
+.rrMedicine .medError{position:absolute;left:50%;top:22%;transform:translateX(-50%);padding:.8em 1.25em}
+.rrMedicine .medTop,.rrMedicine footer{transition:opacity .22s}
+.rrMedicine:is(.medHidden,.medRest) :is(.medTop,.medTop>*,footer){pointer-events:none;opacity:0}
+.rrMedicine:is(.medHidden,.medRest) .medCaption{transform:translateY(4em)}
+.rrMedicine.medHidden .medCaption{display:none}
+.rrMedicine .medAside{
+  position:absolute;right:var(--medPad);top:calc(var(--medPad) + 4.4em);
+  bottom:calc(var(--medPad) + 5em);width:min(32em,46vw);padding:.3em .2em;
+  background:#071c26fb;display:grid;grid-template-rows:auto minmax(0,1fr);align-items:stretch
+}
+.rrMedicine .medAside header,.rrMedicine .medBelow{
+  display:flex;gap:.6em;align-items:center;justify-content:space-between;
+  padding:.62em 1em;border-bottom:1px solid var(--medLine)
+}
+.rrMedicine .medSheet{overflow:auto;color:var(--medSoft);outline:none;user-select:text;padding:.5em 1.28em 2em;overscroll-behavior:contain}
+.rrMedicine .medSheet h2{color:#f4f7fc;font:400 1.88em/1.18 var(--rrBook);margin:.36em 0;text-wrap:balance}
+.rrMedicine .medSheet h3{font-size:1em;font-weight:570;color:#fff;margin:1.6em 0 0}
+.rrMedicine .medSheet p{line-height:1.65;margin:.8em 0}
+.rrMedicine .medSheet :is(summary,.medDoc){color:var(--medLit);cursor:pointer}
+.rrMedicine .medSheet :is(.medDoc,.medImage){display:inline-flex;align-items:center;gap:.86em;color:var(--medLit);text-decoration:none}
+.rrMedicine .medSheet :is(.medDoc,.medImage):hover{text-decoration:underline}
+.rrMedicine .medImage img{width:min(39%,12em);border-radius:.6em;aspect-ratio:1}
+.rrMedicine .medImage small{display:block;color:var(--medSoft);margin-top:.35em}
+.rrMedicine .medLimit{padding:1em 1.25em;background:#b5f3e010;border-left:3px solid var(--medLit);margin:1.2em 0}
+.rrMedicine .medLimit b{color:var(--medLit)}
+.rrMedicine .medLimit p{margin:.34em 0 0}
+#readingRoom[data-role=below] .rrMedicine{display:grid;grid-template-rows:auto minmax(0,1fr);background:#091c29;font-size:clamp(15px,1.28vw,31px)}
+.rrMedicine .medBelow{padding:1em 2em}
+.rrMedicine .medBelow+.medSheet{display:grid;grid-template-columns:1.2fr 1fr;align-content:start;gap:4em;padding:2.6em 3em}
+.rrMedicine .medBelow+.medSheet h2{font-size:2.4em}
+.rrMedicine .medBelow+.medSheet h3{margin:0 0 .62em}
+.rrMedicine .medSources{min-width:0;overflow-wrap:anywhere}
+@media(max-width:980px){
+  .rrMedicine .medTop header{max-height:3.4em;gap:.6em}
+  .rrMedicine .medTop header b{font-size:.95em}
+  .rrMedicine .medTools button:has(svg) span,.rrMedicine .medScale{display:none}
+  .rrMedicine footer.medSurface{grid-template-columns:auto minmax(0,1fr)}
+  .rrMedicine .medBelow{padding:.7em .9em}
+  .rrMedicine .medBelow b{display:none}
+  .rrMedicine .medBelow+.medSheet{padding:1.45em;gap:2em}
+}
+@media(max-width:735px){
+  .rrMedicine .medTop header b,.rrMedicine .medTools i{display:none}
+  .rrMedicine .medTop header{padding:.98em .72em}
+  .rrMedicine .medAside{inset:var(--medPad);width:auto}
+  .rrMedicine .medBelow+.medSheet{display:block}
+  .rrMedicine .medBelow+.medSheet h3{margin-top:2em}
+  .rrMedicine :is(.medIntro,.medDone) b{width:100%;text-align:center}
+  .rrMedicine .medScenes{counter-reset:topic;gap:0}
+  #readingRoom .rrMedicine .medScenes button{counter-increment:topic;padding:.38em;min-width:2.3em}
+  .rrMedicine .medScenes button:after{content:counter(topic)}
+  .rrMedicine .medScenes button span{display:none}
+}
+@media(max-width:495px){
+  .rrMedicine .medTop{justify-content:center}
+  .rrMedicine .medTop header{display:none}
+  .rrMedicine .medTools{gap:.18em}
+  .rrMedicine :is(.medIntro,.medDone){bottom:calc(var(--medPad) + 6em);gap:.28em;padding:.42em}
+  #readingRoom .rrMedicine footer .medScenes button{min-width:2em}
+  .rrMedicine footer.medSurface{gap:.14em .32em;padding:.32em}
+  #readingRoom .rrMedicine footer button{font-size:.89em}
+  #readingRoom .rrMedicine .medBelow button span{display:none}
+  #readingRoom .rrMedicine :is(.medIntro,.medDone) button{font-size:.89em;padding:.6em .54em}
+  .rrMedicine .medCaption{font-size:1.05em}
+}
+@media(max-height:530px){
+  .rrMedicine .medAside{inset:var(--medPad);width:auto;left:auto;max-width:min(36em,95vw)}
+  .rrMedicine :is(.medIntro,.medDone) b,.rrMedicine.medCover footer{display:none}
+  .rrMedicine :is(.medIntro,.medDone){bottom:var(--medPad)}
+  .rrMedicine .medCaption{font-size:1em}
+}
+@media(prefers-reduced-motion:reduce){.rrMedicine .medTop,.rrMedicine footer{transition:none}}
+
+/* In a low landscape window place captions beside the transport. */
+@media(max-height:530px) and (orientation:landscape){
+  .rrMedicine .medFoot{width:calc(100% - 2 * var(--medPad));flex-direction:row;gap:.56em;justify-content:center}
+  .rrMedicine .medCaption{font-size:.94em;line-height:1.28;max-width:calc(100% - 10.15em);padding:.4em .6em}
+  .rrMedicine footer.medSurface{order:-1;display:flex;flex:none;padding:.24em}
+  .rrMedicine.medCover footer.medSurface,.rrMedicine footer :is(.medScale,.medScenes,input[type=range]){display:none}
+  .rrMedicine:is(.medRest,.medHidden) .medCaption{transform:none;max-width:96%}
+  .rrMedicine:is(.medRest,.medHidden) footer.medSurface{position:absolute}
+}
+@media(max-height:530px) and (min-width:736px){
+  .rrMedicine .medTop header b{display:none}
+}
+.rrMedicine .medSheet:focus-visible{outline:1px solid var(--medLine);outline-offset:-2px}
+
+#readingRoom .rrMedicine [data-med=begin]{background:#d4edfa19;color:#fff}
+#readingRoom .rrMedicine [data-med=begin]:hover{background:#d4edfa2b}
+#readingRoom .rrMedicine[data-guided^="R-"] .medTransport{display:none}
+#readingRoom .rrMedicine[data-guided^="R-"] .medScenes button:disabled{color:#b4c8ce}
+#readingRoom .rrMedicine[data-guided^="R-"] .medScenes button[aria-pressed=true]{color:var(--medLit);background:#a8f7df22}
+.rrMedicine .medStatus{color:var(--medLit);padding:0 .58em;font-size:.86em;line-height:1.4}
+.rrMedicine .medStatus span{display:block;color:var(--medSoft);font-size:.86em}
+@media(max-width:650px){
+  .rrMedicine .medIntro i,.rrMedicine .medIntro [data-med=quiet] span,.rrMedicine .medStatus span{display:none}
+}
+@media(max-width:495px){
+  .rrMedicine .medIntro{max-width:20em}
+  #readingRoom .rrMedicine .medIntro [data-med=both]{width:100%}
+}
+@media(max-height:530px) and (orientation:landscape){
+  .rrMedicine .medIntro i,.rrMedicine .medIntro [data-med=quiet] span{display:none}
+}

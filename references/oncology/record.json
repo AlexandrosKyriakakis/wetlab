@@ -1,0 +1,46 @@
+{
+  "trial": "KEYNOTE-177",
+  "registry": "NCT02563002",
+  "scope": "Previously untreated metastatic colorectal cancer with MSI-H or dMMR",
+  "groups": ["Pembrolizumab", "Chemotherapy"],
+  "assigned": [153, 154],
+  "total": 307,
+  "initial": {
+    "source": "oncology-01",
+    "year": 2020,
+    "pfsMonths": [16.5, 8.2],
+    "pfs95": [[5.4,32.4],[6.1,10.2]],
+    "pfsHR": 0.6,
+    "hr95": [0.45,0.8]
+  },
+  "planned": {
+    "source": "oncology-02",
+    "year": 2022,
+    "cutoff": "2021-02-19",
+    "osMonths": [null, 36.7],
+    "osHR": 0.74,
+    "hr95": [0.53,1.03],
+    "p": 0.036,
+    "alpha": 0.025,
+    "pAndAlphaPrecision": "Rounded values in the published abstract",
+    "fullText": {
+      "source": "oncology-07",
+      "p": 0.0359,
+      "alpha": 0.0246
+    },
+    "crossed": 93
+  },
+  "extended": {
+    "source": "oncology-03",
+    "year": 2025,
+    "online": "2024-12-02",
+    "cutoff": "2023-07-17",
+    "osMonths": [77.5,36.7],
+    "osHR": 0.73,
+    "hr95": [0.53,0.99],
+    "fiveYearPercent": [54.8,44.2],
+    "crossed": [57,39],
+    "effectiveCrossoverPercent": 62,
+    "followUpMonths": 73.3
+  }
+}

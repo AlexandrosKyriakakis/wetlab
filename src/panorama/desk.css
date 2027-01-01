@@ -1,0 +1,248 @@
+/* Built-in display only. Keep the 3D viewport, center HUD and source viewer independent. */
+#operatorDesk {
+  --d-ink:#0a1922;
+  --d-muted:#a8beca;
+  --d-line:#b6deee25;
+  --d-accent:#67f4d0;
+  --d-edge:clamp(22px,3.3vw,74px);
+  --d-gap:clamp(20px,3.1vh,48px);
+  --d-body:clamp(14px,min(1.11vw,1.81vh),21px);
+  --d-label:clamp(11px,min(.88vw,1.48vh),17px);
+  --d-button:clamp(13px,min(.98vw,1.62vh),19px);
+  --d-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  position:fixed;inset:0;isolation:isolate;z-index:45;
+  display:grid;grid-template-columns:minmax(0,1.99fr) minmax(340px,1fr);
+  grid-template-rows:clamp(66px,8.5vh,112px) minmax(0,1fr);
+  font:400 var(--d-body)/1.52 'Inter Variable',Inter,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.014em;
+  color:#f5fbfb;background:#081822;overflow:hidden;
+  -webkit-font-smoothing:antialiased;pointer-events:auto;
+}
+#operatorDesk *,#operatorDesk *::before,#operatorDesk *::after{box-sizing:border-box}
+#operatorDesk *{scrollbar-color:#4b6a78 transparent;scrollbar-width:thin}
+#operatorDesk [hidden]{display:none!important}
+#operatorDesk :is(h1,h2,h3,p,figure,form,code){margin:0}
+#operatorDesk svg{display:block;flex-shrink:0}
+#operatorDesk :is(input,button){font:inherit;color:inherit;letter-spacing:inherit;background:none;border:none;min-width:0}
+#operatorDesk button{
+  display:inline-flex;align-items:center;justify-content:center;gap:.55em;
+  padding:.63em .93em;font-size:var(--d-button);line-height:1.28;
+  font-weight:520;border-radius:.68em;white-space:nowrap;cursor:pointer;
+  transition:background .15s,color .15s,border-color .15s;
+}
+#operatorDesk button:hover:not(:disabled){background:#b4edff12}
+#operatorDesk button:disabled{cursor:default}
+#operatorDesk button:focus-visible{outline:2px solid var(--d-accent);outline-offset:3px}
+#operatorDesk :is(.od-outline,.prompts button){border:1px solid #bee6fa39}
+#operatorDesk .od-top{
+  grid-column:1/-1;display:flex;gap:2vw;align-items:center;
+  border-bottom:1px solid var(--d-line);padding:0 var(--d-edge);
+  background:#0b1c27;
+}
+#operatorDesk .od-top :is(.od-mark,nav){display:flex;align-items:center;gap:clamp(9px,.8vw,20px)}
+#operatorDesk .od-mark svg{color:var(--d-accent);width:clamp(30px,2.4vw,47px);height:auto}
+#operatorDesk .od-mark strong{font-size:clamp(23px,1.8vw,35px);font-weight:605;letter-spacing:-.059em}
+#operatorDesk .od-mark small{
+  margin-left:.25em;padding-left:1.26em;border-left:1px solid #94b5c650;
+  font:500 var(--d-label)/1.3 var(--d-mono);
+  letter-spacing:.12em;text-transform:uppercase;color:#bcd1dd;
+}
+#operatorDesk .od-name{font-size:var(--d-button);color:var(--d-muted)}
+#operatorDesk .od-top nav{margin-left:auto}
+#operatorDesk .od-top .od-outline{background:#e8fdff07}
+#operatorDesk .od-top .od-outline:hover{background:#b4edff19}
+#operatorDesk .od-run{
+  min-height:0;overflow:auto;overscroll-behavior:contain;
+  background:radial-gradient(ellipse at 2% 5%,#1d535729,transparent 58%);
+}
+#operatorDesk .od-wait{display:grid;place-items:center;height:100%;color:var(--d-muted)}
+#operatorDesk .od-instrument{
+  display:flex;flex-direction:column;justify-content:space-between;
+  min-height:100%;gap:var(--d-gap);padding:calc(var(--d-gap)*1.5) var(--d-edge) var(--d-gap);
+}
+#operatorDesk .od-intro{
+  display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:1vw;
+}
+#operatorDesk .od-kicker{
+  display:flex;align-items:center;gap:1.15em;color:var(--d-muted);
+  font:500 var(--d-label)/1.3 var(--d-mono);letter-spacing:.08em;text-transform:uppercase;
+}
+#operatorDesk .od-state{display:flex;align-items:center;gap:.66em;font-size:1.26em;color:var(--d-accent)}
+#operatorDesk .od-state::before{content:'';width:.7em;height:.7em;background:currentColor;border-radius:50%;box-shadow:0 0 .85em #70f4d055}
+#operatorDesk:is([data-status=paused],[data-status=canceled]) .od-state{color:#ffcb83}
+#operatorDesk .od-id:empty{display:none}
+#operatorDesk .od-category{border-left:1px solid #d5faff33;padding-left:1.15em}
+#operatorDesk h1{font-size:clamp(34px,min(3.64vw,5.8vh),76px);line-height:1.1;letter-spacing:-.05em;font-weight:555;margin-top:.32em}
+#operatorDesk .od-question{grid-column:1/-1;margin-top:.7em;color:#bed3de;font-size:1.06em;line-height:1.46;text-wrap:pretty}
+#operatorDesk .od-clock{display:flex;gap:.25em;align-items:baseline;color:var(--d-accent);font:500 clamp(31px,min(2.84vw,4.5vh),62px)/1.37 var(--d-mono);letter-spacing:-.055em}
+#operatorDesk .od-clock small{font-size:.51em;color:var(--d-muted);letter-spacing:-.02em}
+#operatorDesk .od-steps{
+  display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(5px,.55vw,12px);padding-bottom:calc(var(--d-gap)*.6);
+}
+#operatorDesk .od-steps button{
+  display:grid;grid-template-columns:auto minmax(0,1fr);justify-items:start;
+  border-radius:3px;padding:.7em 0;gap:.94em .52em;color:#97b0bd;
+}
+#operatorDesk .od-steps button:not(:disabled):hover{color:white;background:none}
+#operatorDesk .od-steps button[data-phase=current]{color:var(--d-accent)}
+#operatorDesk .od-steps button[data-phase=done]{color:#dbf5f2}
+#operatorDesk .od-steps b{font:500 .89em/1 var(--d-mono);opacity:.85}
+#operatorDesk .od-steps strong{font-weight:540}
+#operatorDesk .od-steps b:empty{display:none}
+#operatorDesk .od-steps b:empty+strong{grid-column:1/-1}
+#operatorDesk .od-steps span{grid-column:1/-1;width:100%;background:#c9e6f027;height:clamp(5px,.62vh,9px);border-radius:8px;overflow:hidden}
+#operatorDesk .od-steps button[data-phase=current] span{background:#67f4d057}
+#operatorDesk .od-steps i{display:block;transform-origin:left center;width:100%;height:100%;background:var(--d-accent);border-radius:inherit}
+#operatorDesk .od-steps button:not(:disabled):hover span{box-shadow:0 0 0 2px #c6f4f651}
+#operatorDesk .od-controls{display:flex;align-items:center;gap:.55em;flex-wrap:wrap}
+#operatorDesk .od-controls>button{height:clamp(41px,5.1vh,61px)}
+#operatorDesk .od-primary{background:var(--d-accent);color:#082522;min-width:9.1em;font-weight:615}
+#operatorDesk .od-primary:hover:not(:disabled){background:#9affe4}
+#operatorDesk .od-primary:not([data-do=again]) svg{fill:currentColor}
+#operatorDesk .od-push{flex:1}
+#operatorDesk .od-speeds{display:flex;gap:1px;align-items:center;padding:4px;border-radius:.69em;background:#d6f5ff0b}
+#operatorDesk .od-speeds button{font:500 var(--d-label)/1 var(--d-mono);padding:.8em .85em;color:#b7c8d0}
+#operatorDesk .od-speeds button[aria-pressed=true]{color:var(--d-accent);background:#67f4d018}
+#operatorDesk .od-live{
+  display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,2.5vw,56px);
+  flex:1;align-items:stretch;border-top:1px solid var(--d-line);padding-top:calc(var(--d-gap)*1.19);
+}
+#operatorDesk .od-note{align-self:center;overflow-wrap:anywhere}
+#operatorDesk .od-focus{color:var(--d-accent);letter-spacing:.06em}
+#operatorDesk .od-note h2{font-size:clamp(23px,min(2.05vw,3.47vh),44px);line-height:1.19;letter-spacing:-.035em;font-weight:550;margin:.45em 0 .58em}
+#operatorDesk .od-note h3{font-size:1em;font-weight:590;margin:1.12em 0 .3em}
+#operatorDesk p{color:#c4d5dd;line-height:1.56;text-wrap:pretty}
+#operatorDesk .od-why{color:var(--d-muted)}
+#operatorDesk figure{
+  display:grid;align-self:stretch;grid-template-rows:auto minmax(0,1fr) auto;gap:.4em;
+  align-items:center;justify-items:stretch;
+  background:linear-gradient(151deg,#122d3b,#0d212e);border:1px solid #a7d6e628;
+  border-radius:clamp(15px,1.2vw,27px);padding:.9em 1.22em 1em;
+}
+#operatorDesk .od-source{padding:.3em .1em;color:#d5e6e9;white-space:normal;text-align:left;font-size:.84em}
+#operatorDesk .od-source svg:first-child{color:var(--d-accent)}
+#operatorDesk .od-source:hover:not(:disabled){background:none;color:var(--d-accent)}
+#operatorDesk .od-visual{display:grid;align-items:center;min-height:clamp(168px,21.5vh,310px)}
+#operatorDesk .od-diagram{display:block;width:100%;max-height:30vh;fill:var(--d-muted);font:500 14px var(--d-mono)}
+#operatorDesk .od-legend{font:500 var(--d-label)/1.35 var(--d-mono);letter-spacing:-.015em;color:#bad0db;text-align:center}
+#operatorDesk table{
+  width:100%;text-align:right;border-collapse:collapse;font:500 clamp(12px,min(1vw,1.64vh),20px)/1.35 var(--d-mono);
+}
+#operatorDesk caption{font:500 .9em/1.4 'Inter Variable',sans-serif;text-align:left;padding:.3em 0;color:var(--d-muted)}
+#operatorDesk th{font-weight:500;color:#afc3cf}
+#operatorDesk :is(td,th){padding:.48em .12em}
+#operatorDesk th:first-child{text-align:left}
+#operatorDesk tr{border-bottom:1px solid var(--d-line)}
+#operatorDesk tbody tr:last-child{border:0}
+#operatorDesk tr.od-reading{background:#67f4d011;color:var(--d-accent)}
+#operatorDesk tbody i{display:inline-block;width:.52em;height:.52em;background:var(--color);border-radius:50%;margin:0 .45em 0 .15em}
+#operatorDesk .od-cases{display:grid;grid-template-columns:1fr 1fr}
+#operatorDesk .od-cases>div{display:grid;align-items:center;justify-items:center;gap:.42em}
+#operatorDesk .od-cases b{font:500 .88em/1.2 var(--d-mono);color:#b4cbd5}
+#operatorDesk .od-cases svg{width:80%;max-height:16vh;fill:#d7efff;font:500 14px var(--d-mono)}
+#operatorDesk .od-cases strong{font:500 1.06em/1.2 var(--d-mono);color:var(--d-accent)}
+#operatorDesk .od-archive{display:grid;gap:.7em}
+#operatorDesk .od-archive small{display:flex;align-items:center;gap:.5em;color:var(--d-accent);font:500 .84em/1.2 var(--d-mono)}
+#operatorDesk .od-archive strong{font-weight:550;font-size:1.19em;line-height:1.28;letter-spacing:-.025em}
+#operatorDesk .od-archive p{font-size:.91em;line-height:1.45}
+#operatorDesk .od-path{display:grid;grid-template-columns:1fr 1fr;text-align:center;gap:.55em}
+#operatorDesk .od-path span{font:500 .9em var(--d-mono);text-align:left;color:#b6cdde}
+#operatorDesk .od-path span+span{text-align:right}
+#operatorDesk .od-path :is(i,strong,small){grid-column:1/-1}
+#operatorDesk .od-path i{height:.63em;border-radius:4px;background:linear-gradient(to right,#ab8fff,#66baff,#72e9ae,#ffc66a,#ff897e)}
+#operatorDesk .od-path strong{font:500 1.7em/1.2 var(--d-mono);margin-top:.65em}
+#operatorDesk .od-path small{color:var(--d-muted)}
+#operatorDesk .od-api{
+  display:flex;align-items:center;gap:1.28em;padding-top:calc(var(--d-gap)*.73);
+  border-top:1px solid var(--d-line);font:500 var(--d-label)/1.5 var(--d-mono);
+}
+#operatorDesk .od-api>span{display:flex;align-items:center;gap:.48em;white-space:nowrap}
+#operatorDesk .od-api code{overflow-wrap:anywhere;font:inherit;color:#b6cad5;letter-spacing:-.014em}
+#operatorDesk .od-api svg{color:#91adbc}
+#operatorDesk .od-api b{color:var(--d-accent);font-weight:500}
+#operatorDesk .od-api small{margin-left:auto;color:var(--d-muted);white-space:nowrap;font-size:.97em}
+
+/* The right-hand conversation does not rerender when the experiment seeks. */
+#operatorDesk aside{
+  display:grid;grid-template-rows:auto auto minmax(0,1fr);position:relative;
+  border-left:1px solid var(--d-line);background:#0d202d;
+  padding:calc(var(--d-gap)*1.17) clamp(18px,2.12vw,52px) var(--d-gap);
+  --chat-size:clamp(14px,min(1.02vw,1.7vh),20px);
+}
+#operatorDesk aside>header{display:flex;align-items:center;gap:.58em}
+#operatorDesk aside>header>svg{width:1.94em;height:1.94em;color:var(--d-accent)}
+#operatorDesk aside h2{font-size:clamp(24px,1.68vw,36px);line-height:1.2;letter-spacing:-.04em;font-weight:550}
+#operatorDesk aside .iBtn{margin-left:auto;padding:.6em;color:var(--d-muted)}
+#operatorDesk aside .iBtn:disabled{opacity:.42}
+#operatorDesk .od-context{display:flex;align-items:center;gap:.48em;flex-wrap:wrap;color:var(--d-muted);font-size:var(--d-button);margin:1em 0;padding-bottom:1.35em;border-bottom:1px solid var(--d-line)}
+#operatorDesk .od-context b{font-weight:500;color:#ebf4f7}
+#operatorDesk .od-chat{min-height:0}
+#operatorDesk #chat{display:grid;grid-template-rows:minmax(0,1fr) auto auto;gap:.95em;height:100%;font-size:var(--chat-size)}
+#operatorDesk #answers{display:flex;flex-direction:column;align-items:stretch;min-height:0;overflow:auto;overscroll-behavior:contain;gap:1.2em;overflow-wrap:anywhere;padding-right:.22em}
+#operatorDesk .salute{margin:auto;display:flex;align-items:center;flex-direction:column;text-align:center;padding:.3em .6em}
+#operatorDesk .salute h2{margin:.85em 0 .49em;font-size:1.31em}
+#operatorDesk .salute p{max-width:29ch;color:var(--d-muted)}
+#operatorDesk .od-flower{display:grid;place-items:center;color:var(--d-accent);position:relative}
+#operatorDesk .od-flower::before{content:'';position:absolute;inset:-1.84em;border-radius:50%;background:radial-gradient(circle,#67f4d01c,transparent 70%)}
+#operatorDesk .od-flower svg{width:clamp(68px,min(5.5vw,9.3vh),138px);height:auto}
+#operatorDesk .od-flower g{stroke-width:.7}
+#operatorDesk .ask-q{align-self:flex-end;background:#224050;color:#ecf8fe;max-width:94%;padding:.68em .93em;border-radius:.95em .95em .16em .95em}
+#operatorDesk .answer small{display:flex;align-items:center;gap:.45em;color:var(--d-accent);font-size:.93em;font-weight:550}
+#operatorDesk .answer em{font:500 .72em var(--d-mono);letter-spacing:.05em;color:var(--d-muted);margin-left:.5em}
+#operatorDesk .answer p{margin:.32em 0 0;color:#e3eff4}
+#operatorDesk .line{display:flex;gap:.72em;flex-wrap:wrap}
+#operatorDesk .linkBtn{font-size:.85em;white-space:normal;line-height:1.4;color:var(--d-accent);padding:.35em 0}
+#operatorDesk .salute .linkBtn{margin-top:.92em}
+#operatorDesk .linkBtn:hover:not(:disabled){background:none;text-decoration:underline}
+#operatorDesk .thinking{color:var(--d-muted);font-size:.92em}
+#operatorDesk .prompts{display:flex;flex-wrap:wrap;gap:.44em}
+#operatorDesk .prompts button{padding:.62em .8em;white-space:normal;text-align:left;color:#d6e7ef;background:#cbeafe04;font-size:.875em;font-weight:455}
+#operatorDesk #ask{display:flex;align-items:center;gap:.5em;padding:.57em;background:#081822;border:1px solid #63808e8f;border-radius:.93em}
+#operatorDesk #ask:focus-within{border-color:var(--d-accent);box-shadow:0 0 0 3px #67f4d00d}
+#operatorDesk #ask input{flex:1;font-size:1em;outline:none}
+#operatorDesk #ask input::placeholder{color:#9eb5bf}
+#operatorDesk #ask button{width:2.5em;height:2.5em;padding:0;flex-shrink:0}
+#operatorDesk #ask svg{width:1.27em;height:1.27em}
+#operatorDesk #ask button:disabled{opacity:.6}
+#operatorDesk #ask button:last-child{background:var(--d-accent);color:#082522}
+#operatorDesk #ask button:last-child:hover{background:#9affe4}
+#operatorDesk #mic.recording{background:#ff716533;color:#ffb5a4}
+#operatorDesk .od-notice{position:absolute;bottom:6em;left:8%;right:8%;padding:.86em 1em;background:#20424f;border:1px solid var(--d-line);border-radius:1em;font-size:var(--d-button)}
+@media(max-width:1250px),(max-height:780px){
+  #operatorDesk{--d-edge:2.5vw;--d-gap:2.55vh;grid-template-rows:64px minmax(0,1fr)}
+  #operatorDesk .od-live{gap:1.75vw}
+  #operatorDesk .od-note p{line-height:1.44}
+  #operatorDesk .od-steps button{gap:.7em .4em}
+  #operatorDesk .od-controls{gap:.33em}
+  #operatorDesk .od-controls>button{padding-inline:.72em}
+  #operatorDesk .od-primary{min-width:8.1em}
+  #operatorDesk .od-speeds button{padding:.77em .61em}
+  #operatorDesk figure{padding:.62em .95em .81em}
+  #operatorDesk :is(td,th){padding-block:.32em}
+  #operatorDesk .od-api small{display:none}
+}
+@media(max-width:980px){
+  #operatorDesk{grid-template-columns:minmax(0,1fr) 315px}
+  #operatorDesk .od-name,#operatorDesk .od-steps b{display:none}
+  #operatorDesk .od-steps strong{grid-column:1/-1}
+  #operatorDesk .od-live{grid-template-columns:1fr}
+  #operatorDesk .od-visual{max-width:420px;justify-self:center;width:100%}
+  #operatorDesk .od-mark small{display:none}
+  #operatorDesk .od-intro{grid-template-columns:1fr}
+  #operatorDesk .od-clock{font-size:23px}
+}
+@media(max-width:730px){
+  #operatorDesk{display:block;overflow:auto;--d-edge:5vw;--d-gap:20px}
+  #operatorDesk .od-top{min-height:65px;flex-wrap:wrap;padding-block:12px}
+  #operatorDesk .od-top nav{flex-wrap:wrap;gap:3px;margin:0}
+  #operatorDesk .od-top button{padding:7px}
+  #operatorDesk .od-instrument{padding-top:1.1em}
+  #operatorDesk .od-steps{grid-template-columns:repeat(3,minmax(0,1fr))}
+  #operatorDesk .od-controls{flex-wrap:wrap;gap:5px}
+  #operatorDesk .od-speeds{order:4;flex-basis:100%}
+  #operatorDesk .od-speeds button{flex:1}
+  #operatorDesk .od-api{flex-wrap:wrap;gap:6px}
+  #operatorDesk .od-kicker{flex-wrap:wrap}
+  #operatorDesk aside{height:max(560px,85vh);border-left:none;border-top:1px solid var(--d-line)}
+}
+@media(prefers-reduced-motion:reduce){#operatorDesk button{transition:none}}

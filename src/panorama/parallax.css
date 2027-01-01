@@ -1,0 +1,18 @@
+#seatStatus{
+  position:fixed;left:50%;top:1.6vh;transform:translateX(-50%);z-index:36;
+  display:flex;align-items:center;gap:8px;
+  max-width:min(90vw,540px);padding:10px 15px;border-radius:22px;border:1px solid #d5faff33;
+  font:500 13px/1.45 'Inter Variable';color:#edfaff;background:#071e2af7;
+  box-shadow:0 1px 5px #05131e27;pointer-events:none
+}
+#seatStatus[hidden],#seatStatus button[hidden]{display:none}
+#seatStatus:not([data-state="manual"]){padding:4px 5px 4px 16px}
+#seatStatus:not([data-state="manual"])::before{content:"";width:8px;height:8px;background:#74e9ba;border-radius:50%}
+#seatStatus button{
+  display:grid;place-items:center;cursor:pointer;pointer-events:auto;
+  width:30px;height:30px;border-radius:50%;border:0;background:#e4fcff17;color:white
+}
+#seatStatus button:hover{background:#e4fcff2b}
+#seatStatus button:focus-visible{outline:2px solid #91f9db}
+#panoCal .leanHelp{font-size:12px;line-height:1.5;color:#bcd3dc;margin:6px 0 0}
+#panoCal .leanHelp b{font-weight:550;color:#edfaff}

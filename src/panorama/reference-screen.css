@@ -1,0 +1,170 @@
+/* Right display in a Panorama study. Keep this palette independent of the
+   center's paper drawing and the room renderer underneath the screen. */
+#referenceScreen{
+  --rs-mint:#67f4d0;--rs-line:#b6deee27;--rs-muted:#a8beca;
+  --rs-edge:clamp(20px,min(2.6vw,4.35vh),76px);
+  --rs-mono:'IBM Plex Mono',ui-monospace,Menlo,monospace;
+  --rs-label:clamp(11px,min(.85vw,1.42vh),18px);
+  --rs-body:clamp(15px,min(1.2vw,2.03vh),28px);
+  --rs-control:clamp(13px,min(1vw,1.68vh),22px);
+  position:fixed;inset:0;isolation:isolate;z-index:60;
+  display:grid;grid-template-columns:minmax(0,1fr) clamp(340px,28vw,700px);
+  grid-template-rows:auto minmax(0,1fr);column-gap:var(--rs-edge);
+  padding:0 var(--rs-edge) var(--rs-edge);
+  overflow:hidden;background:#091923;color:#f5fbfb;
+  font:400 var(--rs-body)/1.52 'Inter Variable',Inter,-apple-system,system-ui,sans-serif;
+  letter-spacing:-.014em;-webkit-font-smoothing:antialiased;
+}
+#referenceScreen,#referenceScreen *{box-sizing:border-box;scrollbar-color:#466575 transparent;scrollbar-width:thin}
+#referenceScreen [hidden]{display:none!important}
+#referenceScreen :is(h1,h2,p){margin:0;text-wrap:pretty}
+#referenceScreen svg{display:block;flex-shrink:0}
+#referenceScreen :is(button,a){
+  display:inline-flex;align-items:center;justify-content:center;gap:.56em;
+  background:none;color:inherit;text-decoration:none;
+  font:530 var(--rs-control)/1.3 'Inter Variable',Inter,-apple-system,system-ui,sans-serif;
+  border:none;border-radius:.72em;letter-spacing:-.015em;white-space:nowrap;
+  min-height:2.86em;min-width:2.86em;padding:.6em;cursor:pointer;
+  transition:color .15s,background .15s,border-color .15s
+}
+#referenceScreen :is(button,a) svg{width:1.28em;height:1.28em}
+#referenceScreen :is(button:not(:disabled),a):hover{background:#c9e6f015;color:white}
+#referenceScreen :is(button,a,.rs-copy):focus-visible{outline:2px solid var(--rs-mint);outline-offset:2px}
+#referenceScreen button:disabled{opacity:.35;cursor:default}
+#referenceScreen small,#referenceScreen footer span{
+  display:block;font:500 var(--rs-label)/1.35 var(--rs-mono);
+  text-transform:uppercase;letter-spacing:.085em;color:var(--rs-mint)
+}
+#referenceScreen :is(.rs-header,nav,.rs-tools,footer),#referenceScreen .rs-tools>div{display:flex;align-items:center}
+#referenceScreen .rs-header{grid-column:1/-1;gap:1em;padding:calc(var(--rs-edge)*.83) 0}
+#referenceScreen .rs-header>svg{color:var(--rs-mint);width:2.45em;height:auto}
+#referenceScreen .rs-header small span{color:var(--rs-muted);margin-left:.3em}
+#referenceScreen h1{font-size:clamp(24px,min(2.18vw,3.8vh),50px);font-weight:550;line-height:1.14;letter-spacing:-.039em;margin-top:.17em}
+#referenceScreen .rs-header nav{margin-left:auto;gap:.58em}
+#referenceScreen .rs-header button:not(:last-child){padding-inline:1em;border:1px solid var(--rs-line)}
+#referenceScreen [data-do=swap]{color:var(--rs-mint);background:#67f4d009}
+#referenceScreen .rs-view{
+  display:grid;position:relative;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto;
+  border-radius:clamp(15px,1.25vw,28px);overflow:hidden;
+  background:radial-gradient(ellipse at 50% 43%,#264656,#132c3a 64%,#0f2432);
+  box-shadow:inset 0 0 0 1px #bbe0f41a
+}
+#referenceScreen .rs-view:has(~aside[hidden]),#referenceScreen .rs-sources{grid-column:1/-1}
+#referenceScreen .rs-sources{overflow:auto;overscroll-behavior:contain;padding:0 var(--rs-edge) var(--rs-edge);background:#112934;border-radius:1em}
+#referenceScreen .rs-sources article{max-width:72ch;margin:auto;padding:1.55em 0;border-bottom:1px solid var(--rs-line)}
+#referenceScreen .rs-sources a{font-size:1.26em;white-space:normal;padding:.32em 0;min-height:2.1em;letter-spacing:-.03em}
+#referenceScreen .rs-sources a:hover{color:var(--rs-mint);background:none}
+#referenceScreen .rs-sources p{color:#c5d7df}
+#referenceScreen :is(.rs-stage,.rs-strip button){
+  position:relative;container-type:size;display:grid;place-items:center;
+  user-select:none;-webkit-user-select:none;overflow:hidden
+}
+#referenceScreen .rs-stage{cursor:zoom-in;touch-action:none;outline:none}
+#referenceScreen .rs-stage.rs-enlarged{cursor:grab}
+#referenceScreen .rs-stage.rs-enlarged:active{cursor:grabbing}
+#referenceScreen .rs-art{
+  position:absolute;display:block;overflow:hidden;pointer-events:none;visibility:hidden;
+  width:min(100cqw,calc(100cqh * var(--ratio)));aspect-ratio:var(--ratio);background:white
+}
+#referenceScreen .rs-art.rs-loaded{visibility:visible}
+#referenceScreen .rs-art img{position:absolute;inset:0;display:block;width:100%;height:100%;max-width:none;max-height:none}
+#referenceScreen .rs-stage .rs-art{box-shadow:0 12px 50px #06141c35}
+#referenceScreen .rs-message{
+  position:absolute;inset:0;display:grid;place-items:center;text-align:center;
+  padding:2em;pointer-events:none;color:#d9ecf4
+}
+#referenceScreen .rs-tools{
+  background:#0f2432;border-top:1px solid #bbe0f41a;
+  gap:.95em;padding:.62em .85em;min-width:0;color:#d9e7ef
+}
+#referenceScreen .rs-percent{min-width:4.7em;text-align:center;font:500 var(--rs-control)/1.4 var(--rs-mono);color:#e8f4fa}
+#referenceScreen .rs-tip{font-size:var(--rs-control);color:var(--rs-muted);border-left:1px solid var(--rs-line);padding-left:1.26em}
+#referenceScreen [data-do=crop]{margin-left:auto;color:var(--rs-mint)}
+#referenceScreen .rs-notes{
+  display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain;
+  margin:-4px;padding:4px;gap:calc(var(--rs-edge)*.78)
+}
+#referenceScreen .rs-gallery{flex-direction:column;align-items:stretch;flex-shrink:0;gap:.86em}
+#referenceScreen .rs-gallery>div:first-child{display:flex;align-items:center;gap:.4em}
+#referenceScreen .rs-gallery small{margin-right:auto;color:#c0d5df}
+#referenceScreen .rs-gallery button{border:1px solid var(--rs-line)}
+#referenceScreen .rs-strip{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.66em}
+#referenceScreen .rs-strip button{
+  width:100%;aspect-ratio:1.36;min-width:0;min-height:0;padding:0;
+  background:#f7fafb;border:none;border-radius:.6em;opacity:.73;
+  transition:opacity .15s
+}
+#referenceScreen .rs-strip button:hover{opacity:1;background:#f7fafb}
+#referenceScreen .rs-strip button[aria-pressed=true]{opacity:1;box-shadow:0 0 0 2px #091923,0 0 0 4px var(--rs-mint)}
+#referenceScreen .rs-strip button[aria-pressed=true]:focus-visible{outline-color:white;outline-offset:4px}
+#referenceScreen .rs-copy{padding-top:.6em;overflow-wrap:anywhere;min-height:0;overflow:auto}
+#referenceScreen .rs-gallery:not([hidden])+.rs-copy{padding-top:calc(var(--rs-edge)*.78);border-top:1px solid var(--rs-line)}
+#referenceScreen h2{font-size:clamp(25px,min(2.14vw,3.69vh),48px);font-weight:545;line-height:1.15;letter-spacing:-.04em;margin:.37em 0 .28em}
+#referenceScreen .rs-credit{font-size:.92em;color:var(--rs-muted);overflow-wrap:anywhere}
+#referenceScreen .rs-caption{color:#dbe8ee;margin-top:1.11em}
+#referenceScreen .rs-model{margin-top:1.3em;padding-left:1.1em;border-left:2px solid #67f4d07a}
+#referenceScreen .rs-model p{margin-top:.48em;color:#bed3de;font-size:.95em}
+#referenceScreen footer{justify-content:space-between;flex-shrink:0;margin-top:auto;border-top:1px solid var(--rs-line);padding-top:calc(var(--rs-edge)*.68)}
+#referenceScreen footer span{color:var(--rs-muted)}
+#referenceScreen footer a{background:#67f4d015;padding-inline:1.07em;color:var(--rs-mint)}
+#referenceScreen footer a:hover{background:#67f4d026}
+@media(min-aspect-ratio:3/2){
+  #referenceScreen .rs-notes{gap:calc(var(--rs-edge)*.5)}
+  #referenceScreen .rs-copy{line-height:1.41}
+  #referenceScreen .rs-gallery:not([hidden])+.rs-copy{padding-top:.92em}
+  #referenceScreen .rs-notes :is(.rs-caption,.rs-model){margin-top:.76em}
+  #referenceScreen .rs-notes footer{padding-top:.78em}
+  #referenceScreen .rs-strip:has(button:nth-child(5)){grid-template-columns:repeat(5,minmax(0,1fr))}
+  #referenceScreen .rs-strip:has(button:nth-child(6):last-child){grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media(max-width:1150px){
+  #referenceScreen .rs-tip{display:none}
+  #referenceScreen .rs-header nav{gap:4px}
+}
+@media(max-width:960px),(max-height:620px){
+  #referenceScreen{--rs-edge:17px;grid-template-columns:minmax(0,1fr) 32vw}
+  #referenceScreen .rs-header{gap:.65em}
+  #referenceScreen .rs-header button:not(:last-child){padding:.55em}
+  #referenceScreen .rs-header nav span{display:none}
+  #referenceScreen .rs-strip{gap:.55em}
+  #referenceScreen .rs-tools{padding:.32em;gap:.25em}
+  #referenceScreen .rs-credit{font-size:.89em}
+  #referenceScreen h2{font-size:22px}
+  #referenceScreen .rs-copy p{font-size:14px}
+}
+@media(max-width:780px) and (min-height:540px),(orientation:portrait){
+  #referenceScreen{
+    grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(200px,1fr) auto;
+    row-gap:1em;--rs-edge:clamp(14px,3.5vw,25px);overflow:auto
+  }
+  #referenceScreen .rs-header{padding:var(--rs-edge) 0 0}
+  #referenceScreen .rs-header>svg{display:none}
+  #referenceScreen .rs-header small span{display:none}
+  #referenceScreen h1{font-size:clamp(19px,4vw,27px)}
+  #referenceScreen .rs-notes{max-height:47vh;gap:.88em}
+  #referenceScreen .rs-copy{padding:.25em 0 0}
+  #referenceScreen .rs-gallery:not([hidden])+.rs-copy{padding-top:0;border:none}
+  #referenceScreen .rs-copy small{font-size:10px}
+  #referenceScreen h2{margin:.19em 0;font-size:clamp(20px,3vw,26px)}
+  #referenceScreen .rs-caption,#referenceScreen .rs-model{margin-top:.7em}
+  #referenceScreen footer{padding-top:.65em}
+}
+@media(max-width:780px),(max-height:540px),(orientation:portrait){
+  #referenceScreen .rs-gallery{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:.75em}
+  #referenceScreen .rs-gallery>div:first-child{grid-column:2;grid-row:1}
+  #referenceScreen .rs-gallery small{display:none}
+  #referenceScreen .rs-strip{display:flex;overflow:auto;padding:5px;margin:-5px;scrollbar-width:none}
+  #referenceScreen .rs-strip button{width:auto;height:clamp(44px,6.1vh,70px);flex-shrink:0}
+}
+@media(max-width:680px) and (max-height:539px){
+  #referenceScreen{--rs-edge:12px;grid-template-columns:minmax(0,1fr) minmax(180px,36vw)}
+  #referenceScreen .rs-header>svg,#referenceScreen .rs-header small span{display:none}
+  #referenceScreen .rs-tools{flex-wrap:wrap}
+  #referenceScreen h1,#referenceScreen h2{font-size:18px}
+  #referenceScreen footer{flex-wrap:wrap;gap:.5em}
+}
+@media(max-width:380px){
+  #referenceScreen .rs-tools{flex-wrap:wrap}
+  #referenceScreen .rs-tools button{min-width:2.45em}
+  #referenceScreen .rs-percent{min-width:3.3em}
+}

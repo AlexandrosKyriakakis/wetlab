@@ -1,0 +1,18 @@
+#hud .pr-collection p svg{vertical-align:text-bottom;color:var(--mint,#73f2d5)}
+#hud .pr-collection h4{display:flex;align-items:center;gap:10px}
+#hud .pr-collection h4 span{flex:auto;text-align:right;font:500 11px var(--mono);letter-spacing:0}
+#hud .pr-row{display:flex;gap:8px;align-items:center;border-bottom:1px solid #e6f4ff1e;padding:12px 0}
+#hud .pr-row .pr-product{flex:auto;min-width:0;line-height:1.28}
+#hud .pr-product b{font-size:14px;font-weight:550;display:block}
+#hud .pr-product small{font-size:11.5px;color:#acc4d1;display:block;margin-top:3px}
+#hud .pr-row select{flex:none;padding:6px 5px;width:auto;min-width:0;font:500 11.5px var(--mono);height:34px}
+#hud .pr-commands{display:flex;align-items:center;gap:4px;flex-shrink:0}
+#hud .pr-commands button{font-size:12px;gap:5px;padding:8px 9px;min-height:34px}
+#hud .pr-commands button:first-child{color:#84f8de}
+@media(max-width:450px),(max-height:510px) and (max-width:740px){
+  #hud .pr-row{gap:4px}
+  #hud .pr-commands button{padding:7px}
+  #hud .pr-commands button:first-child svg{display:none}
+  #hud .pr-product b{font-size:13px}
+  #hud .pr-row select{padding-inline:3px}
+}
