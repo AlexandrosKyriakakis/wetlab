@@ -76,7 +76,7 @@ function decorate(source) {
   const ext = (source.local || href).split('.').pop().split(/[?#]/)[0].toUpperCase();
   const topic = topics[source.category] || titleCase(source.category);
   const text = fold([source.id, source.title, source.publisher, source.note, source.locator,
-    source.type, source.category, topic, source.local, source.rights, ext].join(' '));
+    source.type, source.category, topic, source.local, source.snapshot?.file, source.url, source.pageUrl, source.rights, ext].join(' '));
   return { ...source, href, cover, thumbnail, ext, topic, text, photo,
     url: linkURL(source.url), pageUrl: linkURL(source.pageUrl) };
 }
@@ -199,6 +199,9 @@ export function library(ids = []) {
     }
     results = all.filter(r => (!category || category === r.category)
       && (!selectedType || selectedType === r.type) && tokens.every(term => r.text.includes(term)));
+    // Other records can mention the requested citation in their notes.
+    const exact = tokens.length === 1 && results.find(r => r.id === tokens[0]);
+    if (exact) results = [exact];
     const n = results.length;
     const amount = scoped ? (n === 1 ? 'cited source' : 'cited sources') : (n === 1 ? 'reference' : 'references');
     count.replaceChildren(node('span','eyebrow',n + ' ' + amount));

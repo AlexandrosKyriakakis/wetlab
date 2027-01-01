@@ -83,6 +83,18 @@ try{
   await update({connected:false})
   await page.keyboard.press('Escape')
   await page.locator('#panel').waitFor({state:'hidden'})
+  // A source ID should open its own record even when other notes cite it.
+  await page.locator('[data-do=sources]:visible').first().click()
+  const library=page.locator('#library')
+  await library.locator('.lib-id').waitFor()
+  for(const [id,action] of [['primer-01','Open image'],['optics-01','Open PDF'],['rooms-14','View source'],['robot-11','Open local file']]){
+    await library.getByRole('searchbox').fill(id)
+    assert.equal(await library.locator('.lib-id').textContent(),id)
+    const href=await library.getByRole('link',{name:action,exact:true}).getAttribute('href')
+    if(action==='View source')assert.match(href,/^https:/)
+    else assert.ok(href.startsWith(demo.url+'references/'),id)
+  }
+  console.log('Source search, bundled files and publisher links passed.')
   assert.deepEqual(errors,[])
   console.log('Keyboard, mouse, simulated Xbox input and return to keyboard passed.')
 }finally{
