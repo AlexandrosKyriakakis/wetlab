@@ -8,7 +8,12 @@
     "local": "",
     "locator": "Pioneer PX data sheet, pp. 2 and 4, assembled dimensions and outline",
     "note": "Closed enclosure 209 × 321 × 309 mm (W × D × H). The drawing distinguishes the depth with the slide open. Pan diameter 90 mm in the PX224/E column on p. 2.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "OHAUS. Drawing excerpt for private visual reference only.",
+    "snapshot": {
+      "file": "px224-dim.png",
+      "bytes": 76094,
+      "sha256": "fb035c91f504d187a436febfc54ec6b9497fef57bc9c51f2173e1d5beeab8874"
+    }
   },
   {
     "id": "instruments-02",
@@ -19,7 +24,12 @@
     "local": "",
     "locator": "Pioneer PX data sheet, p. 2, central photograph",
     "note": "Family photograph shows a sloping control panel, a clear shield with metal rails, bright pan and contrasting red feet. Button details are illustrative.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "OHAUS. Photograph excerpt for private visual reference only.",
+    "snapshot": {
+      "file": "px224.png",
+      "bytes": 221396,
+      "sha256": "f5654ac936c681c0cba4eb26637641664363f4e1c7403974b7d25f47a4254cc9"
+    }
   },
   {
     "id": "instruments-03",
@@ -42,7 +52,12 @@
     "local": "",
     "locator": "Product image 240028",
     "note": "A broad pale lid with a central port sits behind a sloping panel and two cobalt dials. Only the closed shell is represented.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Eppendorf. Private visual reference only.",
+    "snapshot": {
+      "file": "5425.jpg",
+      "bytes": 35574,
+      "sha256": "05b3300a85275753728ddd0aea552612ebac957defdd2d40e1c1f03efdc044e1"
+    }
   },
   {
     "id": "instruments-05",
@@ -53,7 +68,12 @@
     "local": "",
     "locator": "Educational Microscope ECLIPSE Ei, p. 11, dimensional diagram",
     "note": "The binocular drawing shows 198 mm across the focus knobs, 259 mm from base front to the handle and 377 mm overall height. The eyepieces overhang the base. The drawing applies to the north bench binocular model.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Nikon. Drawing excerpt for private visual reference only.",
+    "snapshot": {
+      "file": "ei-dim.png",
+      "bytes": 104518,
+      "sha256": "ea866d08725db60f449298b288c3fa0cef51d51397ae7861de90bc15a8e9ed4b"
+    }
   },
   {
     "id": "instruments-06",
@@ -64,7 +84,12 @@
     "local": "",
     "locator": "Educational Microscope ECLIPSE Ei, p. 10, product lineup",
     "note": "Two views show the arched white support, dark paired eyepieces, side focus wheels and additional top camera port on the trinocular version.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Nikon. Photograph excerpt for private visual reference only.",
+    "snapshot": {
+      "file": "ei-pair.png",
+      "bytes": 188826,
+      "sha256": "4dcc80db95f66182a3b28fb79a5c011aa07fe4347f95759eaab55d826a14fd08"
+    }
   },
   {
     "id": "instruments-07",
@@ -87,7 +112,12 @@
     "local": "",
     "locator": "Product gallery, front oblique view",
     "note": "Black display bezel with slim top and side edges, a satin silver pedestal and rounded rectangular foot.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Dell. Private visual reference only.",
+    "snapshot": {
+      "file": "p2425h.png",
+      "bytes": 522445,
+      "sha256": "1ffc0b4b2fd981be7b38807e77034a5911eb1ec75b590b3bd07f8e7cb5476cc7"
+    }
   },
   {
     "id": "instruments-09",
@@ -100,8 +130,13 @@
     "locator": "0110061 qtz-wacke matrix qtz 20x XPL.jpg, current revision from 13 January 2024",
     "note": "A sandstone section with mineral grains in a clay-rich matrix. The author provides two views of the same field under different polarization. Shown as an archival image on the virtual monitor.",
     "rights": "M.C. Rygel, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ JPEG metadata removed. Pixels unchanged.",
-    "sha256": "f82da40b175bcf622f606101c59766815134dd58abce547ba5b464aaf2004973",
-    "bytes": 3346316
+    "snapshot": {
+      "file": "sandstone.jpg",
+      "bytes": 3376501,
+      "sha256": "f3213b695498949defa682321fece7447cc464fda7f738a3617a06d8bfd0b706"
+    },
+    "bytes": 3346316,
+    "sha256": "f82da40b175bcf622f606101c59766815134dd58abce547ba5b464aaf2004973"
   },
   {
     "id": "instruments-10",
@@ -114,8 +149,13 @@
     "locator": "Earlier image in the same file history, 13 January 2024",
     "note": "Second archival view of the same sandstone field. Compare the bright and dark grains across the pair. A label for the individual polarization mode is intentionally omitted because both photos share one filename.",
     "rights": "M.C. Rygel, CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ JPEG metadata removed. Pixels unchanged.",
-    "sha256": "4ca61073ba9009eaa62105afc18e7113a6a74802a2e0c8b02620f7bf813273fb",
-    "bytes": 3428195
+    "snapshot": {
+      "file": "sandstone-pair.jpg",
+      "bytes": 3457527,
+      "sha256": "7f2b81492bd40bab633f834c50bdeb1cc63fed5a83b8e006cb9c1ddd63dc7666"
+    },
+    "bytes": 3428195,
+    "sha256": "4ca61073ba9009eaa62105afc18e7113a6a74802a2e0c8b02620f7bf813273fb"
   },
   {
     "id": "instruments-11",
@@ -127,7 +167,12 @@
     "local": "",
     "locator": "Product image, handle and stage close-up",
     "note": "Side photograph shows the lens barrels with coloured rings, rounded stage corners and black grip inset into the carrying frame.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Nikon. Private visual reference only.",
+    "snapshot": {
+      "file": "ei.jpg",
+      "bytes": 15991,
+      "sha256": "c235b7af83afc85be347baecccb30a29ac3131f292267bedc6da12249c0966a0"
+    }
   },
   {
     "id": "instruments-12",
@@ -139,7 +184,12 @@
     "local": "",
     "locator": "ECLIPSE Ei, binocular set, product image 66888",
     "note": "The view shows white marks on the dark prism case and foot, two ribbed focus wheels, a shaped stage clip, and a white arched frame with an inset grip. Compare the outline drawing for overall scale.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Nikon. Exterior photograph for private visual study.",
+    "snapshot": {
+      "file": "ei-binocular.webp",
+      "bytes": 53294,
+      "sha256": "c661ffc0385f3cb6850c9d900dfc0cd7039522c18987545ef4f3fccc955922ea"
+    }
   },
   {
     "id": "instruments-13",
@@ -151,7 +201,12 @@
     "local": "",
     "locator": "ECLIPSE Ei, product photograph 66866",
     "note": "The photograph distinguishes black lens barrels with silver shoulders, coloured bands, and white lettering. The small illustrated cluster represents a selection of these exterior designs.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Nikon. Exterior photograph for private visual study.",
+    "snapshot": {
+      "file": "ei-objectives.webp",
+      "bytes": 17700,
+      "sha256": "7d2f701ef6f44221932d796cb5a6bc259f8d007cdde90e8af9c2bd366385cdeb"
+    }
   },
   {
     "id": "instruments-14",
@@ -163,7 +218,12 @@
     "local": "",
     "locator": "Product gallery, image 3",
     "note": "The rear shows a centred circular Dell mark, a square panel joint, a recessed bottom strip and a brushed pedestal with a cable opening.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Dell. Exterior photograph for private visual study.",
+    "snapshot": {
+      "file": "p2425h-rear.png",
+      "bytes": 283659,
+      "sha256": "b5e3e46364479bf5f993f1c576e63bc40a515bd0a98a89682e69821f0ca00003"
+    }
   },
   {
     "id": "instruments-15",
@@ -175,7 +235,12 @@
     "local": "",
     "locator": "Product gallery, image 6",
     "note": "Side view showing a bowed dark back, the slim vented edge, a short support arm and a backward lean to the metal stand. The angle in the model is estimated.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Dell. Exterior photograph for private visual study.",
+    "snapshot": {
+      "file": "p2425h-side.png",
+      "bytes": 143980,
+      "sha256": "f0ebe07ed60afa56624a95c2fdedab7b3682729b27aa3f8ec9b842ad68cdefbd"
+    }
   },
   {
     "id": "instruments-16",
@@ -187,6 +252,11 @@
     "local": "",
     "locator": "Product gallery, image 4",
     "note": "The exposed underside shows recessed sockets, vent slots, a second pair of openings and compact rear buttons. Port recesses and cable positions are illustrative.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Dell. Exterior photograph for private visual study.",
+    "snapshot": {
+      "file": "p2425h-underside.png",
+      "bytes": 159913,
+      "sha256": "eee9f0483c89204ac2e9e6b3c7c8070c9443dd503cab6db574e82b2b91d7c1a1"
+    }
   }
 ]

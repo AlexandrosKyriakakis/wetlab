@@ -8,8 +8,13 @@
     "local": "",
     "note": "The dual-illuminator stand has a flared foot, a black inset on the curved nose, a round stage and silver objective housings. The camera port is capped in this photograph.",
     "locator": "ECLIPSE LV100N POL LED · product image",
-    "rights": "© Nikon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/"
+    "rights": "© Nikon. Manufacturer image retained for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/",
+    "snapshot": {
+      "file": "lv100n-pol-led.png",
+      "bytes": 153235,
+      "sha256": "23cd0817c81e92c6e7ea92de043898af64d395fc47aed6c840911b2f0ff47156"
+    }
   },
   {
     "id": "polarizing-02",
@@ -20,8 +25,13 @@
     "local": "",
     "note": "The stand is 251 mm wide at the base and 543 mm high before adding a camera. The foot and lower lamp span 461 mm. The eyepieces project another 94 mm, giving about 555 mm overall. The stage stands 202 mm above the bench.",
     "locator": "Dimensions · LV100N POL LED, millimetres",
-    "rights": "© Nikon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/"
+    "rights": "© Nikon. Manufacturer drawing retained for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/",
+    "snapshot": {
+      "file": "lv100n-pol-led-dimensions.png",
+      "bytes": 34071,
+      "sha256": "76da24394ca596305afc0e2cdbd0a5525082d615af8ef40303278420c3a7138a"
+    }
   },
   {
     "id": "polarizing-03",
@@ -32,8 +42,13 @@
     "local": "",
     "note": "The black housing has a ribbed top, rounded ends, tapered lower shell and a narrow front indicator. The photograph establishes the position of the brand and model lettering.",
     "locator": "Digital Sight 100 · product image",
-    "rights": "© Nikon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/"
+    "rights": "© Nikon. Manufacturer image retained for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/",
+    "snapshot": {
+      "file": "digital-sight-100.png",
+      "bytes": 211410,
+      "sha256": "81bcf01ac1668447268e01eb98722e947053b0e316252b0c9e9a573b1b6ff570"
+    }
   },
   {
     "id": "polarizing-04",
@@ -44,8 +59,13 @@
     "local": "",
     "note": "The camera measures 120 mm across, 74 mm deep and 75 mm tall. Its lower face has a circular metal fitting and two banks of slots.",
     "locator": "Dimensions · Digital Sight 100, millimetres",
-    "rights": "© Nikon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/"
+    "rights": "© Nikon. Manufacturer drawing retained for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/",
+    "snapshot": {
+      "file": "digital-sight-100-dimensions.png",
+      "bytes": 40085,
+      "sha256": "9ecae39d914d51a99457ccf224652bb144810e16cdf389575cc5de4c75f4cb4b"
+    }
   },
   {
     "id": "polarizing-05",
@@ -56,8 +76,13 @@
     "local": "",
     "note": "This close view shows the small engraved rings, paired eyepieces, stage clips and dark nosepiece of the dual-illuminator version. The model approximates small lettering, fasteners and surface finishes.",
     "locator": "December 2025 product brochure · printed page 3, right-hand photograph, cropped detail",
-    "rights": "© Nikon Corporation. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/"
+    "rights": "© Nikon Corporation. Excerpt of a manufacturer photograph for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-us/products/industrial-microscopy/industrial-microscopes/upright-pol-eclipse-lv100n-pol-ci-pol/",
+    "snapshot": {
+      "file": "head-stage-detail.png",
+      "bytes": 1076534,
+      "sha256": "f04110f6b083b2ef355804c4c075fd082d47df1363fd4e1f975ac8ae1bbf2317"
+    }
   },
   {
     "id": "polarizing-06",
@@ -68,7 +93,12 @@
     "local": "",
     "note": "Nikon shows the camera on another microscope. The photograph informs the appearance of the short metal collar, camera end panel and exterior finish. The combined height, collar shape and lead routes in this exhibit are estimates.",
     "locator": "Digital Sight 100 · first product feature photograph",
-    "rights": "© Nikon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/"
+    "rights": "© Nikon. Manufacturer image retained for private visual study.",
+    "pageUrl": "https://industry.nikon.com/en-gb/products/industrial-microscopy/digital-cameras/digital-sight-100/",
+    "snapshot": {
+      "file": "digital-sight-mount.jpg",
+      "bytes": 109395,
+      "sha256": "a56563a7e8671847dcf98b1127ad591bc0238bac37017350ece26ac47855bf43"
+    }
   }
 ]

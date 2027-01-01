@@ -9,8 +9,8 @@
     "note": "The labels place the colon and rectum in the large bowel. This is a general diagram.",
     "locator": "CRUK 329 · 30 July 2014 · labelled illustration",
     "rights": "Original file, unchanged. Cancer Research UK / Wikimedia Commons. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/",
-    "sha256": "500e45f0b8c8a2d770df77c9c26c9f0208a9c9a76470c8ca464ddd1cd36cbd1d",
-    "bytes": 58604
+    "bytes": 58604,
+    "sha256": "500e45f0b8c8a2d770df77c9c26c9f0208a9c9a76470c8ca464ddd1cd36cbd1d"
   },
   {
     "id": "atlas-02",
@@ -22,8 +22,13 @@
     "note": "The contributor identifies the image as normal colon histology. A separate teaching image, unrelated to KEYNOTE-177.",
     "locator": "19 June 2018 · 4,272 × 2,848 · H&E",
     "rights": "CoRus13 / Wikimedia Commons. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ JPEG metadata removed. Pixels unchanged.",
-    "sha256": "7d15bc2a676f214adaa8057a7b4f95bd2f433bc83bb6b664236655b8743cfa8e",
-    "bytes": 2164665
+    "snapshot": {
+      "file": "colon.jpg",
+      "bytes": 2180602,
+      "sha256": "be73c27b2ef4f87f8941d31e09e30fe57348c9199e43c28187164d2ebdc097e6"
+    },
+    "bytes": 2164665,
+    "sha256": "7d15bc2a676f214adaa8057a7b4f95bd2f433bc83bb6b664236655b8743cfa8e"
   },
   {
     "id": "atlas-03",
@@ -35,8 +40,8 @@
     "note": "A published micrograph of colorectal adenocarcinoma. It is independent of the cohort, the other image and the clinical outcomes.",
     "locator": "Original photograph · 4,272 × 2,848 · H&E",
     "rights": "Original file, unchanged. Nephron / Wikimedia Commons. CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/",
-    "sha256": "ecc4ded860c4b2840f0d3d89045b63245fdcd0e4a37b841b3fb8cc81001ff37d",
-    "bytes": 6433311
+    "bytes": 6433311,
+    "sha256": "ecc4ded860c4b2840f0d3d89045b63245fdcd0e4a37b841b3fb8cc81001ff37d"
   },
   {
     "id": "atlas-04",

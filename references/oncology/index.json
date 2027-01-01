@@ -108,8 +108,8 @@
     "note": "The DOI points to the later paper. Each section names its own primary record. A null value means a median had yet to be reached.",
     "locator": "record.json · keys link to the 2020, 2022 and 2025 reports in this collection",
     "rights": "Independent table of reported aggregate facts with source keys. No article or person-level data stored.",
-    "sha256": "40ac56a87d20b6faee7b46f0d46045be2d9c575e916c2065b237002cd8e1ef6b",
-    "bytes": 1115
+    "bytes": 1115,
+    "sha256": "40ac56a87d20b6faee7b46f0d46045be2d9c575e916c2065b237002cd8e1ef6b"
   },
   {
     "id": "oncology-11",
@@ -253,8 +253,13 @@
     "note": "A T lymphocyte from a healthy donor. This image has no connection to KEYNOTE-177.",
     "locator": "24 May 2010 · scanning electron micrograph · 1,884 × 1,884 pixels",
     "rights": "U.S. National Institutes of Health work. Public domain in the United States according to the source file record. JPEG metadata removed. Pixels unchanged.",
-    "sha256": "4eca7312827209a7e7018557940575c838c94c3554b925661b4f6e38d236f0a3",
-    "bytes": 3573411
+    "snapshot": {
+      "file": "healthy-t-cell.jpg",
+      "bytes": 3586441,
+      "sha256": "4cb929f4a215eca199389eddb38dd9dc018b0085aab6a807c364143bedbdf0f7"
+    },
+    "bytes": 3573411,
+    "sha256": "4eca7312827209a7e7018557940575c838c94c3554b925661b4f6e38d236f0a3"
   },
   {
     "id": "oncology-24",
@@ -265,7 +270,12 @@
     "local": "",
     "note": "Historical research into a checkpoint preceded later human studies. It does not establish the effects of pembrolizumab in KEYNOTE-177.",
     "locator": "1 October 2018 · press release, p. 3 · discovery of PD-1 and historical animal research",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Unmodified public press release for local educational reference. Rights remain with the Nobel Assembly and credited creators.",
+    "snapshot": {
+      "file": "press-medicine2018.pdf",
+      "bytes": 2725206,
+      "sha256": "5b4a3d89c4a885c8ddb4ab796baa6cc21b153df044b932103e55d394382d7fee"
+    }
   },
   {
     "id": "oncology-25",

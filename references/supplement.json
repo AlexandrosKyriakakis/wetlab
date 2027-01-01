@@ -1,0 +1,29 @@
+[
+  {
+    "file": "0304.jpg",
+    "title": "Franka Hand gallery 0304",
+    "publisher": "Franka Robotics GmbH",
+    "url": "https://franka.de/hs-fs/hubfs/_Frank%20Robotics0304%201_resized.jpg",
+    "rights": "Supplementary source for private study. Retain attribution.",
+    "bytes": 53054,
+    "sha256": "a64b850d03c91f0051c65a6bec73088d370713a789f7230f2933db8b1e1257ea"
+  },
+  {
+    "file": "0464.jpg",
+    "title": "Franka Hand gallery 0464",
+    "publisher": "Franka Robotics GmbH",
+    "url": "https://franka.de/hs-fs/hubfs/_Frank%20Robotics0464_RESIZED.jpg",
+    "rights": "Supplementary source for private study. Retain attribution.",
+    "bytes": 87439,
+    "sha256": "896aa4c6a526a38598efa724825b9586b2b6f0ca0fe5c3220341b41a570a0f36"
+  },
+  {
+    "file": "NISTIR-7383.pdf",
+    "title": "NISTIR 7383 (2013), full source for water-04",
+    "publisher": "NIST",
+    "url": "https://www.nist.gov/system/files/documents/2017/05/09/NISTIR_7383_2013-04-24_2015-01-14.pdf",
+    "rights": "Supplementary source for private study. Retain attribution.",
+    "bytes": 1801418,
+    "sha256": "95a4699e41a3fcc4f327a4e5a28e1b91c05b4dbfd64c1c3ac2e2104d5095306d"
+  }
+]

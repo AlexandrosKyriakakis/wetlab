@@ -1,2 +1,7 @@
-# Preserve the source file and its checksum, including original line endings.
-atlas/large-bowel.svg binary
+# Preserve original asset bytes and keep generated catalogs stable on Windows.
+*.svg binary
+*.dae binary
+*.pdf binary
+*.json text eol=lf
+*.csv text eol=lf
+SOURCES.md text eol=lf

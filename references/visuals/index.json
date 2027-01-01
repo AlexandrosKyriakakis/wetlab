@@ -9,7 +9,12 @@
     "local": "",
     "note": "The thin hoop below the seat is separate from the broad chrome foot ring. The model uses the 400 mm seat in casework-06. Ring height and strut profiles are estimated.",
     "locator": "LABSIT gallery, 9122 integral foam stool with glides. Original file 600 × 916 px.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Bimos product illustration from the Phil Industries gallery. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "bimos-labsit-9122.jpg",
+      "bytes": 25768,
+      "sha256": "fd6a735c95c015000f27e466845a9289056d06924bfa892536a9ff54fa96c259"
+    }
   },
   {
     "id": "visuals-02",
@@ -21,7 +26,12 @@
     "local": "",
     "note": "The closed enclosure has paired metal uprights, a red top edge and visible green-tinted glass edges. The collar around the pan varies across the gallery.",
     "locator": "PX224/E product gallery, image 13290-1 · closed housing, 703 × 1,000 px.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "OHAUS product image from the Ohaus Váhy gallery. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "px224-front.jpg",
+      "bytes": 53684,
+      "sha256": "32485207aa70234d1208f23a68ea8a8cd4f8b2944dba14e202b809e3b14b7531"
+    }
   },
   {
     "id": "visuals-03",
@@ -33,7 +43,12 @@
     "local": "",
     "note": "The three-quarter view shows the sloping white fascia, metal rails and ribbed red feet. The model estimates trim thickness and the small labels.",
     "locator": "PX224/E product gallery, image 13290-2 · closed housing, 738 × 1,000 px.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "OHAUS product image from the Ohaus Váhy gallery. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "px224-left.jpg",
+      "bytes": 56031,
+      "sha256": "2a29d4b15e27115330a0faa63ad3e826bf272db02367004a7d850e966fb0bc8d"
+    }
   },
   {
     "id": "visuals-04",
@@ -45,7 +60,12 @@
     "local": "",
     "note": "The opposite view shows a darker lower housing, raised side grip and shallow silver pan. The gallery illustrates a product family. Minor fittings vary.",
     "locator": "PX224/E product gallery, image 13290-3 · closed housing, 811 × 1,000 px.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "OHAUS product image from the Ohaus Váhy gallery. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "px224-right.jpg",
+      "bytes": 56703,
+      "sha256": "bc30dd071112a509d85b39bc8dd11ab6681c0c551b6d9e7fdcf74e52405acc14"
+    }
   },
   {
     "id": "visuals-05",
@@ -56,6 +76,11 @@
     "local": "",
     "note": "The four clear bottles show white marks and hexagonal patches. The 100 mL bottle sits in front, 250 mL on the left, 500 mL on the right and 1 L behind. This is the photograph from glass-01.",
     "locator": "Page 1, product photograph embedded in the KIMBLE GL45 sheet. Original 1,330 × 1,500 px JPEG 2000 image exported to PNG at native size.",
-    "rights": "© DWK Life Sciences. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© DWK Life Sciences. Figure from glass-01 for private visual study only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "kimble-14395.png",
+      "bytes": 400998,
+      "sha256": "6ebd19b6a0ed47da8b351787858f0be842f8b65dcf7ede3f4d088a21a5829cf5"
+    }
   }
 ]

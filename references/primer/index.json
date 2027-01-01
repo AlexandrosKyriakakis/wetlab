@@ -1,0 +1,81 @@
+[
+  {
+    "id": "primer-01",
+    "title": "Antibodies",
+    "publisher": "David S. Goodsell / RCSB Protein Data Bank",
+    "url": "https://pdb101.rcsb.org/motm/021",
+    "pageUrl": "https://doi.org/10.2210/rcsb_pdb/mom_2001_9",
+    "type": "image",
+    "local": "antibody-example.png",
+    "note": "This illustration shows the general shape of one antibody. The example is a different antibody from pembrolizumab.",
+    "locator": "September 2001 · opening illustration · 878 × 682 pixels",
+    "rights": "Illustration by David S. Goodsell, RCSB PDB. https://doi.org/10.2210/rcsb_pdb/mom_2001_9 · CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Converted from TIFF to PNG at the original dimensions. RGB values are unchanged.",
+    "bytes": 176694,
+    "sha256": "330590258f5fb02186b9574722838a7f1ee2f43fa448d52b4b715e8250be5c69"
+  },
+  {
+    "id": "primer-02",
+    "title": "PD-1 with two partners",
+    "publisher": "David S. Goodsell / RCSB Protein Data Bank",
+    "url": "https://pdb101.rcsb.org/motm/204",
+    "pageUrl": "https://doi.org/10.2210/rcsb_pdb/mom_2016_12",
+    "type": "image",
+    "local": "pd1-partners.png",
+    "note": "The left-hand example shows the pair discussed in the film. The right-hand example adds a second partner for comparison. The grey bands represent cell membranes.",
+    "locator": "December 2016 · opening illustration · PD-L1 at left · 2,652 × 3,416 pixels",
+    "rights": "Illustration by David S. Goodsell, RCSB PDB. https://doi.org/10.2210/rcsb_pdb/mom_2016_12 · CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Converted from TIFF to PNG at the original dimensions. RGB values are unchanged.",
+    "bytes": 1875681,
+    "sha256": "75bddfd69f1bac82c8915f3c921973c999d8d80e333805859278a94de7419b66"
+  },
+  {
+    "id": "primer-03",
+    "title": "Pembrolizumab with PD-1",
+    "publisher": "David S. Goodsell / RCSB Protein Data Bank",
+    "url": "https://pdb101.rcsb.org/motm/204",
+    "pageUrl": "https://doi.org/10.2210/rcsb_pdb/mom_2016_12",
+    "type": "image",
+    "local": "pd1-pembrolizumab.png",
+    "note": "The illustration identifies the medicine and its target. It cannot tell us how people in a study fared.",
+    "locator": "December 2016 · second illustration · 1,902 × 2,420 pixels",
+    "rights": "Illustration by David S. Goodsell, RCSB PDB. https://doi.org/10.2210/rcsb_pdb/mom_2016_12 · CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ Converted from TIFF to PNG at the original dimensions. RGB values are unchanged.",
+    "bytes": 2097110,
+    "sha256": "831384a2b0e879f5dfe3c840b28496c1e68a085475508606b7c3b5c4b0c4c565"
+  },
+  {
+    "id": "primer-04",
+    "title": "Tasuku Honjo & James P. Allison EM1B5540",
+    "publisher": "Bengt Nyman via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Tasuku_Honjo_%26_James_P._Allison_EM1B5540_(46207773701).jpg",
+    "pageUrl": "https://www.flickr.com/photos/bnsd/46207773701/",
+    "type": "image",
+    "local": "honjo-allison-2018.jpg",
+    "note": "The photograph records the laureates at a press conference in Stockholm. It provides historical context for the prize.",
+    "locator": "6 December 2018 · Stockholm press conference · 5,066 × 2,533 pixels",
+    "rights": "Tasuku Honjo & James P. Allison EM1B5540 by Bengt Nyman, 2018. https://www.flickr.com/photos/bnsd/46207773701/ CC BY 2.0, https://creativecommons.org/licenses/by/2.0/ JPEG metadata removed. Pixels unchanged.",
+    "bytes": 6831336,
+    "sha256": "3d365eb2bfc6a342c1e2bf308e2f1903c97cc0b861d1d16c4b3cc946e9c22f16",
+    "snapshot": {
+      "file": "honjo-allison-2018.jpg",
+      "bytes": 6862235,
+      "sha256": "4fb88a1eb8b4f65b1a83cfc5973c0129abd37eebeb643c28100bcf53637c9e6c"
+    }
+  },
+  {
+    "id": "primer-05",
+    "title": "Digestive tract with the colon, rectum, and anus labeled",
+    "publisher": "National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health",
+    "url": "https://www.niddk.nih.gov/news/media-library/17840",
+    "type": "image",
+    "local": "colon-rectum.jpg",
+    "note": "The labels give anatomical context for the word colorectal. The diagram contains no information about any trial participant or tumour feature.",
+    "locator": "NIDDK Media Library · 17840 · N00912-H · 1,725 × 2,400 pixels",
+    "rights": "Credit to the National Institute of Diabetes and Digestive and Kidney Diseases, National Institutes of Health. The NIDDK Media Library designates its images copyright free. JPEG metadata removed. Pixels unchanged.",
+    "bytes": 1040451,
+    "sha256": "f5c6530d52648bac505d87ec058b404e14e9f3b4dacfb85cc444403b8c4f2110",
+    "snapshot": {
+      "file": "colon-rectum.jpg",
+      "bytes": 1058006,
+      "sha256": "da69b0cb0812e3850a45b724979461b7877b9420ca9de4b382becb9312e4579f"
+    }
+  }
+]

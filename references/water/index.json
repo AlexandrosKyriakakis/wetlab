@@ -9,8 +9,8 @@
     "note": "The 61 wavelength and absorption pairs from 400 to 700 nm at 5 nm spacing agree with Pope and Fry (1997). The second column is absorption per metre. The exhibit calculates the percentage of light remaining from absorption alone.",
     "locator": "NASA/TM-2003-211621/Rev4-Vol.IV, Erratum 1, 28 August 2003. Table 1.1, printed p. 4, PDF p. 3, λ and a_w columns.",
     "rights": "Attributed numeric observations only. No machine-readable licence was identified in the erratum. No PDF text, artwork or layout is redistributed.",
-    "sha256": "c53d3f287d5d332b5c60b177344682556b479f58466612d5390ffdc29cade08b",
-    "bytes": 1204
+    "bytes": 1204,
+    "sha256": "c53d3f287d5d332b5c60b177344682556b479f58466612d5390ffdc29cade08b"
   },
   {
     "id": "water-02",
@@ -44,7 +44,12 @@
     "local": "",
     "note": "Equation 1 gives density in kilograms per cubic metre for air-free water between 0 and 40 °C. The exhibit uses this expression to compare two ideal 100 mL volumes. The displayed mass is a calculation. The equation cites Tanaka and colleagues (2001).",
     "locator": "NISTIR 7383 (2013), GLP 10 p. 4, PDF page 14, Equation 1 and footnote 2.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "US National Institute of Standards and Technology. Attributed, single-page reference for private study. No endorsement implied.",
+    "snapshot": {
+      "file": "nist-water-density-p14.pdf",
+      "bytes": 56480,
+      "sha256": "8397281a4246197f21f43467b07c4503baaf0495422524d0f8851d6c1e4067a4"
+    }
   },
   {
     "id": "water-05",
@@ -56,7 +61,12 @@
     "local": "",
     "note": "The photograph shows the bowed navy front, silver lid grip, inset face, Hach oval and two marked recesses. Their contours and locations are estimated visually. The separate teaching tablet belongs to the exhibit.",
     "locator": "Product image, LPV441.99.00012, DR6000 with RFID.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Hach product photograph for private visual study. No redistribution rights assumed. No affiliation or endorsement.",
+    "snapshot": {
+      "file": "dr6000.jpg",
+      "bytes": 5273451,
+      "sha256": "eeb6e47faae66a8f51d7dec8ae17465f1a79b1e63fb5f5ac26f500a0bd0bd08f"
+    }
   },
   {
     "id": "water-06",
@@ -78,7 +88,12 @@
     "local": "",
     "note": "The illustration shows the compound front curves, corner fillets and the joint around the housing. The grid is a visual aid and supplies no measured dimensions.",
     "locator": "DR6000 UV-VIS spectrophotometer, DOC032.52.20118. Page 3, top-left wireframe.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Hach brochure image excerpt for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "dr6000-outline.png",
+      "bytes": 1297419,
+      "sha256": "98a8f145230cce23202f97ce6d7f81f7ad3712574c6eff097b70258bbf0b9561"
+    }
   },
   {
     "id": "water-08",
@@ -89,7 +104,12 @@
     "local": "",
     "note": "An alternate view of the curved two-part casing, raised center of the sliding grip, blue screen border, badge and front port.",
     "locator": "DR6000 UV-VIS spectrophotometer, DOC032.52.20118. Cover image.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Hach brochure image excerpt for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "dr6000-left.png",
+      "bytes": 477810,
+      "sha256": "eea1848004f14f901101cd8d7931e411398081bf1b2834fea23cd67ac4e764ad"
+    }
   },
   {
     "id": "water-09",
@@ -113,7 +133,12 @@
     "local": "",
     "note": "Two wrapped grips and a black pad support the tablet. The model approximates pad shape and tilt.",
     "locator": "R1 Aluminum Hinge Holder Foldable Stand in Space Gray. Third image, front angle.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Satechi product photograph for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "r1-front.jpg",
+      "bytes": 152094,
+      "sha256": "c07f32dda2f905b5f73b93df2dbbe6165b2bb02b4d7a2222a1ba25245c879731"
+    }
   },
   {
     "id": "water-11",
@@ -125,7 +150,12 @@
     "local": "",
     "note": "The hinges are visible at the ends of the silver-grey folding arm. The pose and cutouts are estimated from photographs.",
     "locator": "R1 Aluminum Hinge Holder Foldable Stand in Space Gray. Fourth image, rear angle.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Satechi product photograph for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "r1-back.jpg",
+      "bytes": 183222,
+      "sha256": "1abae9905831db20168f21bde028fd3a4f0e2f28e1365ac7780fad8f5ba8e670"
+    }
   },
   {
     "id": "water-12",

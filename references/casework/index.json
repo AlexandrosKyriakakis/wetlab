@@ -8,7 +8,12 @@
     "local": "",
     "note": "The double bench measures 1,500 or 1,800 mm across. Its 92 mm central spine rises to 1,790 mm from the floor. Glass shelves project 150 mm. Service panels measure 300 × 200 mm.",
     "locator": "pp. 87–89, section and dimensional table",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-87-89-service-spine.pdf",
+      "bytes": 316426,
+      "sha256": "376a187056aa0cc133963f235a15fd71493f927bddd501568125351d6582c43a"
+    }
   },
   {
     "id": "casework-02",
@@ -19,7 +24,12 @@
     "local": "",
     "note": "A 500 × 400 × 250 mm stainless bowl has a raised lip with laminate or a flush joint with a steel top. Counter height is 900 mm.",
     "locator": "p. 122, stainless steel rows",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-122-sinks.pdf",
+      "bytes": 49299,
+      "sha256": "bc35aa5b026b37cbac2e09ff03508d9f50ebd7b6c3a78b7b3ae8e37ac06bfe50"
+    }
   },
   {
     "id": "casework-03",
@@ -30,7 +40,12 @@
     "local": "",
     "note": "Widths of 450, 600, 900 and 1,200 mm share a 550 mm depth. The standing-height version measures 870 mm including a 110 mm recessed base.",
     "locator": "pp. 138–139, elevations and table",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-138-139-fixed.pdf",
+      "bytes": 64802,
+      "sha256": "6e25a35284b5e5076d8a263ff8108a738b08cde5182d264fe655245fb645eb65"
+    }
   },
   {
     "id": "casework-04",
@@ -41,7 +56,12 @@
     "local": "",
     "note": "A 600 × 550 mm cabinet on castors can be 790 mm tall. Drawer front heights include 150, 200 and 350 mm. The wheeled base takes up 110 mm.",
     "locator": "pp. 140–141, elevations and table",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-140-141-mobile.pdf",
+      "bytes": 76186,
+      "sha256": "13f05ed442286b84a33435eedbb10dc0a72b60db8dac3b8994655087cc3f0c83"
+    }
   },
   {
     "id": "casework-05",
@@ -52,7 +72,12 @@
     "local": "",
     "note": "Modules from 600 to 1,800 mm wide in 300 mm steps. Depth options are 600, 750 and 900 mm. The steel profile measures 60 × 25 × 2 mm.",
     "locator": "p. 117, H-frame figure and table",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-117-frame.pdf",
+      "bytes": 35757,
+      "sha256": "02e4d0a82edcc3b553213d7087e7f7cf288026a34ca1569a86dbe7238dd80320"
+    }
   },
   {
     "id": "casework-06",
@@ -63,8 +88,13 @@
     "local": "",
     "note": "Round black seat, 400 mm across, adjustable between 520 and 770 mm high. Five glides, polished aluminium base and a chrome foot ring appear in the product view.",
     "locator": "p. 1, product view and seat dimensions",
-    "rights": "© Bimos. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.bimos.com/uk-en/laboratory-chairs/order-labsit-laboratory-stool"
+    "rights": "© Bimos. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://www.bimos.com/uk-en/laboratory-chairs/order-labsit-laboratory-stool",
+    "snapshot": {
+      "file": "bimos-labsit-3.pdf",
+      "bytes": 143453,
+      "sha256": "625c0ad11183133dac775519aba83d4d8ffaef050f3ae6a67bc06acb12fcf752"
+    }
   },
   {
     "id": "casework-07",
@@ -75,7 +105,12 @@
     "local": "",
     "note": "The upright reaches 300 mm above the counter. Horizontal reach options run from 150 to 300 mm in 50 mm steps. The pictured tap has a green four-lobed knob.",
     "locator": "p. 6, dimensioned product view",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "broen-06-tap.pdf",
+      "bytes": 188637,
+      "sha256": "ff01e7a9c9dbcacaf97315749114ecba6a1002468423093c7a81b00025552396"
+    }
   },
   {
     "id": "casework-08",
@@ -86,7 +121,12 @@
     "local": "",
     "note": "The larger board measures 600 × 360 mm. It carries 18 removable 12 mm diameter pegs in three rows of six above a shallow drip tray.",
     "locator": "p. 78 (PDF page 76), upper image and table",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-xpress-78-pegboard.pdf",
+      "bytes": 53085,
+      "sha256": "63be088fc43ca6cb975c6015808ec689bb40177ce330c3cc6ca80d8a6c7e0d68"
+    }
   },
   {
     "id": "casework-09",
@@ -97,7 +137,12 @@
     "local": "",
     "note": "Sliding glass variants measure 900 or 1,200 mm across and 350 mm deep. Choose 460 or 760 mm height. The sliding panes have small pulls on opposing lower corners.",
     "locator": "pp. 149–150, cabinet elevations and dimensions",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "waldner-149-150-cupboard.pdf",
+      "bytes": 62648,
+      "sha256": "c2d1da91a075a81d9e17f6e14b44dc9f5fbc3a8fc2342216f3c0fff758a7b0a3"
+    }
   },
   {
     "id": "casework-10",
@@ -130,8 +175,13 @@
     "local": "",
     "note": "Shelves with thin edge rails sit on twin uprights. Lime cabinet ends and drawers contrast with white worksurfaces, dark edge strips and a continuous grey floor.",
     "locator": "ROMEROTECH installation photo",
-    "rights": "© Romero. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.romero.es/en/laboratory-furniture/"
+    "rights": "© Romero. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://www.romero.es/en/laboratory-furniture/",
+    "snapshot": {
+      "file": "romero-imperial.jpg",
+      "bytes": 94398,
+      "sha256": "c33ff216be510fb24f07a3f84e6e9df782113e6a93a6d48ec24a865e0a319002"
+    }
   },
   {
     "id": "casework-13",
@@ -142,8 +192,13 @@
     "local": "",
     "note": "Low sloped outlet channels divide back-to-back work surfaces. Narrow removable tray stacks and wheeled pedestals sit between the end frames.",
     "locator": "Benching gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/",
+    "snapshot": {
+      "file": "apmg-lab-benching.jpg",
+      "bytes": 718281,
+      "sha256": "a5ca72431e50909f090b75b6d72f4542f55e8bca020cef5b5cfe663fdb688dd6"
+    }
   },
   {
     "id": "casework-14",
@@ -154,8 +209,13 @@
     "local": "",
     "note": "The cantilevered counter leaves the front open. Floor rails end in black feet. A second shelf above the socket strip has a dark edge.",
     "locator": "Benching gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/",
+    "snapshot": {
+      "file": "apmg-lab-benching-cantilever.jpg",
+      "bytes": 457318,
+      "sha256": "58e9bac0454b8596f1c85d3e9ce8ab40033911fc2dd8067b546bf213b170056d"
+    }
   },
   {
     "id": "casework-15",
@@ -166,8 +226,13 @@
     "local": "",
     "note": "A dark plinth ties together paired doors, horizontal drawer banks and a gap in the middle. Red trim and red outlet housings repeat along the island.",
     "locator": "Benching gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/",
+    "snapshot": {
+      "file": "apmg-fixed-pedestal.jpg",
+      "bytes": 407474,
+      "sha256": "ff9cdf3349df3a20d01a930be0164d0c44730040140ef8155b62e20958e826a5"
+    }
   },
   {
     "id": "casework-16",
@@ -178,8 +243,13 @@
     "local": "",
     "note": "Recessed pulls, visible wheels, white dividers and end sinks appear above a grey speckled floor. The glossy surfaces reflect the windows and light panels.",
     "locator": "Benching gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/benching/",
+    "snapshot": {
+      "file": "apmg-cantilever-mobile-units.jpg",
+      "bytes": 319404,
+      "sha256": "fdbebe7766d37d68b67e17b11043393ee58ba1306de1ffea864a054f771a6a7b"
+    }
   },
   {
     "id": "casework-17",
@@ -190,8 +260,13 @@
     "local": "",
     "note": "White curved spouts, green levers, a four-lobed knob and a stepped tip show how small fittings catch the light beside a dark worktop edge.",
     "locator": "Taps gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/taps/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/taps/",
+    "snapshot": {
+      "file": "apmg-lab-taps.jpg",
+      "bytes": 734588,
+      "sha256": "dd494ad1b4b3717aa26ce2afb71d56692d1da2392a3e6ec600dc212364a76681"
+    }
   },
   {
     "id": "casework-18",
@@ -202,8 +277,13 @@
     "local": "",
     "note": "Dark parallel drain grooves frame a rounded steel bowl. Two taps rise against a clear screen with radiused upper corners.",
     "locator": "Sinks gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/sinks/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/sinks/",
+    "snapshot": {
+      "file": "APMG-Science-Lab-Sinks.webp",
+      "bytes": 47838,
+      "sha256": "642d03b7e49ff634cb89e9053488437cd47e9e83d00762e55d843c623b41b2ee"
+    }
   },
   {
     "id": "casework-19",
@@ -214,8 +294,13 @@
     "local": "",
     "note": "Two white taps sit above a pale bowl. Parallel ridges extend to both sides. Grey base cabinets have curved metal handles.",
     "locator": "Sinks gallery",
-    "rights": "© APMG. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://apmg.co.uk/laboratory-furniture/sinks/"
+    "rights": "© APMG. Private study only. No redistribution licence identified.",
+    "pageUrl": "https://apmg.co.uk/laboratory-furniture/sinks/",
+    "snapshot": {
+      "file": "APMG-Lab-Sinks.webp",
+      "bytes": 75956,
+      "sha256": "e59c85fdf3c2ebcd89d0c09392f4f6df8cbf33294208ff2d711cd33133abb16c"
+    }
   },
   {
     "id": "casework-20",
@@ -226,8 +311,13 @@
     "local": "",
     "note": "Manufacturer photos show a dark worktop edge, long silver pulls, small twin wheels and upper rails. The Spanish tables give 20 mm resin tops and 25 mm steel tops.",
     "locator": "2026 catalogue, pp. 4–6, workbenches, worktops and furniture",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.romero.es/en/laboratory-furniture/"
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "pageUrl": "https://www.romero.es/en/laboratory-furniture/",
+    "snapshot": {
+      "file": "romero-04-06-furniture.pdf",
+      "bytes": 1944861,
+      "sha256": "a59efc1d4b81ba4fa43c2aa76dfb0aa2f3a8ae62b637d2866788a9354dfa47d9"
+    }
   },
   {
     "id": "casework-21",
@@ -249,7 +339,12 @@
     "local": "",
     "note": "A white three-part channel like those visible along the walls in the room photographs. This example stands 167 mm high and projects 50 mm. The image shows a twin UK socket.",
     "locator": "p. 60 (PDF page 1), product illustration",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Publisher-owned catalogue excerpt for private study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "challenger-60-dado.pdf",
+      "bytes": 304350,
+      "sha256": "9c3a1a03839e4ce437e49b500ef8288bdcf5bec4c1adfa763b28518e2c958ff1"
+    }
   },
   {
     "id": "casework-23",
@@ -271,7 +366,12 @@
     "local": "",
     "note": "The K2747WHI face has soft corners, two centrally grouped switches with red upper edges, two slotted screws and small embossed MK emblems. This 2,048 × 2,048 pixel product photo illustrates a comparable fitting. The brand at the campus is unknown.",
     "locator": "K2747WHI, main product photograph",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.eyreandelliston.co.uk/products/mke-k2747whi-twin-switched-socket-2gang-13a-d-p-3900K2747WH2"
+    "rights": "Publisher-owned product photograph for private study. No redistribution licence identified.",
+    "pageUrl": "https://www.eyreandelliston.co.uk/products/mke-k2747whi-twin-switched-socket-2gang-13a-d-p-3900K2747WH2",
+    "snapshot": {
+      "file": "mk-logic-k2747-whi.png",
+      "bytes": 577630,
+      "sha256": "3446c3080cf0f503e19205652a5b951491dac5e54601fa7a9f9646b536637f58"
+    }
   }
 ]

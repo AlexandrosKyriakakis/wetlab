@@ -8,8 +8,13 @@
     "local": "",
     "note": "The horizontal side view places the shoulder 333 mm above the base and the elbow a further 316 mm above it. The published maximum flange reach is 855 mm.",
     "locator": "R02212 v1.2, April 2024, p. 4.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-outline.png",
+      "bytes": 221093,
+      "sha256": "45c84f0f10282c94d1ba19a17d5c68f54992f97f4a5f434abbda6ce6a62c51a3"
+    }
   },
   {
     "id": "robot-02",
@@ -20,7 +25,7 @@
     "local": "",
     "note": "The manufacturer identifies a seven-axis arm. Its published reach concerns the arm, so this figure excludes the protrusion of the fingers.",
     "locator": "Technical specifications and image gallery.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed."
   },
   {
     "id": "robot-03",
@@ -31,8 +36,13 @@
     "local": "",
     "note": "The crossed silhouettes show how narrow the links look compared with the housings. These sloped supports differ from the flat base in the model.",
     "locator": "Product gallery, photograph 4381.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-4381.jpg",
+      "bytes": 37482,
+      "sha256": "a51431575ef703124c25e7860cdd5722478fef189ef72a86d28f7ec4ddbe4c3e"
+    }
   },
   {
     "id": "robot-04",
@@ -43,8 +53,13 @@
     "local": "",
     "note": "The pale shell curves into a stepped metal collar. A small emblem is visible on the rounded cover.",
     "locator": "Product gallery, photograph 4386.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-4386.jpg",
+      "bytes": 33329,
+      "sha256": "efc632974f9169942d54f106411c4ce5352011ae0fa1286f4dd52cc3f1dc995a"
+    }
   },
   {
     "id": "robot-05",
@@ -55,8 +70,13 @@
     "local": "",
     "note": "The machined finish contrasts with the recessed bolt heads, black button and fine gap at the shell seam.",
     "locator": "Product gallery, photograph 0200.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0200.jpg",
+      "bytes": 79114,
+      "sha256": "954f4ce160ef73710a4844c2429028e3ebb7edaaa2e9ece9e60386deca5414bc"
+    }
   },
   {
     "id": "robot-06",
@@ -67,8 +87,13 @@
     "local": "",
     "note": "The cable leaves the brushed-metal ring beside the X6 marking. The pale shell carries triangular index marks.",
     "locator": "Product gallery, photograph 0304.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0304.jpg",
+      "bytes": 65793,
+      "sha256": "e93834c7fd0532372a5435cb75080e1908840d39ead98063f7675ef1298a6369"
+    }
   },
   {
     "id": "robot-07",
@@ -79,8 +104,13 @@
     "local": "",
     "note": "A dark inset at the top contrasts with a pale rounded cap and its printed mark.",
     "locator": "Product gallery, photograph 0265.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0265.jpg",
+      "bytes": 55307,
+      "sha256": "eb8a39226d383a3954e0495480528e62eaf3835f73f8955835e6c74219d482da"
+    }
   },
   {
     "id": "robot-08",
@@ -91,8 +121,13 @@
     "local": "",
     "note": "Soft highlights run along the satin shell. The wordmark on this recent photograph differs from the older marking embossed in the supplied mesh.",
     "locator": "Product gallery, photograph 0041.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0041.jpg",
+      "bytes": 43516,
+      "sha256": "63cedc45b4ab6373a95c0059fd4d6a3b0e4dba81da28abe217f0d271b9b47d77"
+    }
   },
   {
     "id": "robot-09",
@@ -103,8 +138,13 @@
     "local": "",
     "note": "Narrow seams, small index marks and recessed fasteners are visible in the close-up.",
     "locator": "Product gallery, photograph 0127.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0127.jpg",
+      "bytes": 18879,
+      "sha256": "701cb2c984729ec9bd2bf3ec4fc0cc1465d856e07a7628aa7885fab83811e943"
+    }
   },
   {
     "id": "robot-10",
@@ -115,8 +155,13 @@
     "local": "",
     "note": "The mounting rim has rounded corners, recessed fasteners and markings on the sloping shell.",
     "locator": "Product gallery, photograph 0155.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://franka.de/franka-research-3-arm"
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "pageUrl": "https://franka.de/franka-research-3-arm",
+    "snapshot": {
+      "file": "fr3-0155.jpg",
+      "bytes": 16946,
+      "sha256": "6d6ccdde714faac99f3b97657fe5497872021c74b1c69b41fad7ecfbd2a22071"
+    }
   },
   {
     "id": "robot-11",
@@ -124,11 +169,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link0.dae",
     "type": "data",
-    "local": "",
+    "local": "link0.dae",
     "note": "Envelope of the original base shell is 225.64 × 189.15 × 140.00 mm across its local X, Y and Z directions. Ports, raised lettering and trim are modelled.",
     "locator": "Source visual mesh link0.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link0.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link0.dae",
+    "sha256": "3c52a112d1610d645934945b80ea8d9bb3d1635f345098480a33a537bd43224e",
+    "bytes": 7079719
   },
   {
     "id": "robot-12",
@@ -136,11 +183,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link1.dae",
     "type": "data",
-    "local": "",
+    "local": "link1.dae",
     "note": "A single continuous shoulder shell with a 110 mm width along the source X axis.",
     "locator": "Source visual mesh link1.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link1.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link1.dae",
+    "sha256": "5c5846eabc714aefc82ef051a4d09c4fc1c092bca6258b1290227345dd217fcb",
+    "bytes": 906843
   },
   {
     "id": "robot-13",
@@ -148,11 +197,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link2.dae",
     "type": "data",
-    "local": "",
+    "local": "link2.dae",
     "note": "The companion shoulder shell has the same 110 mm width along its source X axis. The first pair forms a rounded joint.",
     "locator": "Source visual mesh link2.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link2.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link2.dae",
+    "sha256": "90a1bd38abdc53d0141719cd8e040f788db337b768a845bb6d53c5c52590498f",
+    "bytes": 921715
   },
   {
     "id": "robot-14",
@@ -160,11 +211,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link3.dae",
     "type": "data",
-    "local": "",
+    "local": "link3.dae",
     "note": "Two material regions distinguish a dark inset from the light housing. The outer profile extends 137.5 mm to one side of the source origin.",
     "locator": "Source visual mesh link3.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link3.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link3.dae",
+    "sha256": "1c7a2a8124e39ad07096c0cce8461b0e650f6752900cfd777bf87c181e81749b",
+    "bytes": 2475274
   },
   {
     "id": "robot-15",
@@ -172,11 +225,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link4.dae",
     "type": "data",
-    "local": "",
+    "local": "link4.dae",
     "note": "The matching shell reverses the long overhang of the lower elbow and retains a separate trim surface.",
     "locator": "Source visual mesh link4.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link4.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link4.dae",
+    "sha256": "dd134cf13cdaced2b67739e4d9fe2ca011cc533936397d9f6303fc740424e2a2",
+    "bytes": 2533228
   },
   {
     "id": "robot-16",
@@ -184,11 +239,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link5.dae",
     "type": "data",
-    "local": "",
+    "local": "link5.dae",
     "note": "The source shell carries the earlier Franka Emika wordmark and an elongated raised trim panel.",
     "locator": "Source visual mesh link5.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link5.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link5.dae",
+    "sha256": "cbcabd369e044eba3f1c2cab84b9ed2ebc1b2f424c6104ad9c5d7410e92fabfe",
+    "bytes": 3259292
   },
   {
     "id": "robot-17",
@@ -196,11 +253,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link6.dae",
     "type": "data",
-    "local": "",
+    "local": "link6.dae",
     "note": "Eight material regions distinguish the rounded housing, cap and small contrasting details.",
     "locator": "Source visual mesh link6.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link6.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link6.dae",
+    "sha256": "907b16fea84931f4881174234065bb647700abf105b432c3ff65360e0ad5cf8b",
+    "bytes": 5252660
   },
   {
     "id": "robot-18",
@@ -208,11 +267,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link7.dae",
     "type": "data",
-    "local": "",
+    "local": "link7.dae",
     "note": "Four material regions cover the metal band, button housing and smaller components.",
     "locator": "Source visual mesh link7.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link7.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robots/fr3/visual/link7.dae",
+    "sha256": "b9d05ac502ff269b1323705de811d07a8eb9920ce711b32ee0497bf16b74989b",
+    "bytes": 4243523
   },
   {
     "id": "robot-19",
@@ -220,11 +281,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/hand.dae",
     "type": "data",
-    "local": "",
+    "local": "hand.dae",
     "note": "Five shell groups, including the cable. The hand spans 204.52 mm along its source Y axis before adding finger geometry.",
     "locator": "Source visual mesh hand.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/hand.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/hand.dae",
+    "sha256": "1b50601d3157f810176aba6db7164d6bdb4ec8b6546a8a725baba2fa2a21c58a",
+    "bytes": 550371
   },
   {
     "id": "robot-20",
@@ -232,11 +295,13 @@
     "publisher": "Franka Robotics GmbH",
     "url": "https://raw.githubusercontent.com/frankarobotics/franka_description/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/finger.dae",
     "type": "data",
-    "local": "",
+    "local": "finger.dae",
     "note": "One 21 mm wide finger, including a separate grip surface. The derived scene instances the shape twice.",
     "locator": "Source visual mesh finger.dae at revision 7aeeddc4.",
     "rights": "Apache-2.0. © 2024 Franka Robotics GmbH. Preserve the accompanying LICENSE and NOTICE. Changes to derived renderings are identified in the GLB metadata.",
-    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/finger.dae"
+    "pageUrl": "https://github.com/frankarobotics/franka_description/blob/7aeeddc449edf8d62b594f9e36a81da53e7796f9/meshes/robot_ee/franka_hand_white/visual/finger.dae",
+    "sha256": "12c7bc9b55ffd0d1d0e3442d3e213ecc4fbebbced15259a20195af464f871fcd",
+    "bytes": 52371
   },
   {
     "id": "robot-21",
@@ -248,7 +313,12 @@
     "local": "",
     "note": "The angled view shows the pale shells, contrasting joint trim, brushed-metal interface and dark band at the base. The profile of the raised lettering matches the older mesh.",
     "locator": "Franka Research 3 gallery, franka2c.jpg.",
-    "rights": "© Bielefeld University. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Bielefeld University. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "fr3-bielefeld.jpg",
+      "bytes": 851230,
+      "sha256": "16656c819b9e24fe4bc9caae65d4ff184131f09da7b36478761bd303318d386c"
+    }
   },
   {
     "id": "robot-22",
@@ -260,7 +330,12 @@
     "local": "",
     "note": "The university photograph shows the hollow shape between the links in a folded pose. The white hand and two darker contact pads give a sense of their scale.",
     "locator": "Franka Research 3 gallery, franka3c.jpg.",
-    "rights": "© Bielefeld University. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Bielefeld University. Private visual reference only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "fr3-bielefeld-2.jpg",
+      "bytes": 808328,
+      "sha256": "5b331bc79268d8e7c756221648631df5ad3650f357a843958b61ce323478896a"
+    }
   },
   {
     "id": "robot-23",
@@ -272,7 +347,12 @@
     "local": "",
     "note": "The standalone product image shows the finger profile, two dark pads and the inset strip across the white shell. The fitted wrist above this housing in Moneta is absent from the source image.",
     "locator": "Franka Hand product image.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "franka-hand.png",
+      "bytes": 111581,
+      "sha256": "d8d5e03736c96230d36634937837c086e0aea2b8778af29603670b35f7b529eb"
+    }
   },
   {
     "id": "robot-24",
@@ -284,7 +364,12 @@
     "local": "",
     "note": "The hand projects beyond the terminal metal collar. A person and laptop give a visual sense of scale. This installation differs from the simulated room.",
     "locator": "Franka Hand product gallery, photograph 0363.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "franka-hand-0363.jpg",
+      "bytes": 55956,
+      "sha256": "48f90bd94258053082abbcacfe751f327cd389fd8bf80c32e7d514a69deaf6c4"
+    }
   },
   {
     "id": "robot-25",
@@ -296,7 +381,12 @@
     "local": "",
     "note": "The oblique view shows the housing edge, an inset silver strip and a loop of cable. The hand is separate from the metal wrist collar.",
     "locator": "Franka Hand product gallery, photograph 0443.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "franka-hand-0443.jpg",
+      "bytes": 97936,
+      "sha256": "5cfb067c1f4039872aaf6fdf5686b6f5ebf7a37404259498393537f1095522ee"
+    }
   },
   {
     "id": "robot-26",
@@ -308,6 +398,11 @@
     "local": "",
     "note": "The photograph shows both curved finger profiles around an object. The model instead shows a display carrier and uses a different pose.",
     "locator": "Franka Hand product gallery, photograph 0570.",
-    "rights": "© Franka Robotics. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Franka Robotics. Local visual reference for private study only. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "franka-hand-0570.jpg",
+      "bytes": 51546,
+      "sha256": "b891fcf4cb9d46e16c04358028390f142e60a8c0b3688badff78a901648cc5d9"
+    }
   }
 ]

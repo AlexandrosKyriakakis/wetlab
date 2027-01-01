@@ -2,7 +2,7 @@
 
 Walk through **Moneta**, a virtual wet lab in your browser. Open a cabinet, take a microscope apart, or follow a robotic arm as it moves a glass filter to a reader. Start with one screen, a mouse and a keyboard. Extra displays and an Xbox controller are optional.
 
-[Quick start](#quick-start) · [Multiple screens](#multiple-screens) · [Controls](docs/controls.md) · [Watch the 40-second walkthrough](docs/walkthrough.mp4?raw=true)
+[Quick start](#quick-start) · [Multiple screens](#multiple-screens) · [Controls](docs/controls.md) · [Data and sources](#data-and-sources) · [Watch the 40-second walkthrough](docs/walkthrough.mp4?raw=true)
 
 [![Walk through the lab, see the microscope, robotic arm and incubator come apart and reassemble, then see the panoramic layout. Select to open the MP4.](docs/walkthrough.webp)](docs/walkthrough.mp4?raw=true)
 
@@ -53,6 +53,16 @@ Choose **Equipment → Robotic arm → Assembly view**. Pick **Forearm**, press 
 - **The controller doesn't respond.** Click the controls window, release the sticks and press **F8** to check the connection. Keyboard and mouse work at any time.
 - **The port is busy.** Stop the other copy, or set `PORT` before running `npm start` and use the addresses printed in the terminal.
 - **A package is missing after an update.** Run `npm ci` and then `npm start`. Check `node --version` if startup fails. The minimum supported version is 22.15.
+
+## Data and sources
+
+[Browse all 291 citations](references/SOURCES.md) or [open the searchable CSV](references/catalog.csv). In the lab, choose **Sources** and search for a publisher or source ID. Each entry explains what the source contributed and where to find it.
+
+- Compare [285 glass filter readings](references/optics/measurements.csv) with the [original NIST tables](references/optics/NIST-SP260-116-Tables10abc.pdf).
+- Explore [61 water absorption measurements](references/water/absorption.json) or trace the [published trial summaries](references/oncology/README.md) back to their reports.
+- See how the [room plan](references/rooms/README.md), [instrument dimensions](references/instruments/README.md) and [arm meshes](references/robot/README.md) shaped the model.
+
+The [source library](references/README.md) explains which files are included and how to check them. Some photographs and manual excerpts are available through publisher links.
 
 ## What stays local
 

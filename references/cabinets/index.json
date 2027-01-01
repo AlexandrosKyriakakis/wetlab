@@ -30,8 +30,13 @@
     "local": "",
     "note": "The white frame surrounds a transparent panel. The square black fascia has an uppercase LIEBHERR mark, two angle marks and a check in a circle above SCIENTIFIC. A round lock is on the left.",
     "locator": "Gallery, straight closed empty · manufacturer TIFF, 1445 × 3911 px, full frame converted to lossless WebP",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-closed-front.webp",
+      "bytes": 3505568,
+      "sha256": "498119112dc54393517c62f5f07290422da35e3b841f2491887538e1cb036b25"
+    }
   },
   {
     "id": "cabinets-04",
@@ -42,8 +47,13 @@
     "local": "",
     "note": "A tall rectangular pull stands proud of the door on two offset brackets. The plain side panel meets the narrow front frame at a fine vertical seam.",
     "locator": "Gallery, oblique closed empty · manufacturer TIFF, 1657 × 3874 px, full frame converted to lossless WebP",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-closed-angle.webp",
+      "bytes": 4134816,
+      "sha256": "4448ddaa8970577979b373994655ec8eda59f200467374075f14429f03006176"
+    }
   },
   {
     "id": "cabinets-05",
@@ -54,8 +64,13 @@
     "local": "",
     "note": "Five wire shelves are visible. Two fields of ribs flank a raised centre strip in the top panel. Short rows of slots are visible at the back. A second maker mark sits above the opening.",
     "locator": "Gallery, straight open empty · manufacturer TIFF, 2033 × 3995 px, full frame converted to lossless WebP",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-open-front.webp",
+      "bytes": 4942846,
+      "sha256": "d5e6ffa6abd1511a5cf0d7f9decfb78ab571d75a5b42f1ab51b78b8c5f030b14"
+    }
   },
   {
     "id": "cabinets-06",
@@ -66,8 +81,13 @@
     "local": "",
     "note": "Right-hand hinges, a pale ribbed perimeter gasket, the top lock catch and short exposed feet are visible. The glass sits inside a narrow metallic rebate.",
     "locator": "Gallery, oblique open empty · manufacturer TIFF, 2105 × 3914 px, full frame converted to lossless WebP",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-open-angle.webp",
+      "bytes": 5225098,
+      "sha256": "8836bc5aaf5124e8433edd5478224cdf483f67047c5e65806a30415c58a2e78e"
+    }
   },
   {
     "id": "cabinets-07",
@@ -78,8 +98,13 @@
     "local": "",
     "note": "Manufacturer scene showing an upright pair beside a run of white casework, under a suspended ceiling. Illustrative context only.",
     "locator": "Gallery, ambient",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-context.webp",
+      "bytes": 40496,
+      "sha256": "6cf05a95e8926c177b838b834eb73b98fac3804c47d3d1b11664a7d66ca61410"
+    }
   },
   {
     "id": "cabinets-08",
@@ -90,8 +115,13 @@
     "local": "",
     "note": "Upper-left red triangular fascia, five small square buttons, an upright dark pull and two short dark front feet.",
     "locator": "Gallery, closed front",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56",
+    "snapshot": {
+      "file": "bd56-closed.jpg",
+      "bytes": 9635,
+      "sha256": "3ada56f3bf481909bf045efa1e39094ddf76dad6870f29f20dd5c1806e75b063"
+    }
   },
   {
     "id": "cabinets-09",
@@ -102,8 +132,13 @@
     "local": "",
     "note": "The outer door turns to the right. The inner pane has its own dark latch and a rounded rectangular gasket. Two wire shelves are visible.",
     "locator": "Gallery, first open view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56",
+    "snapshot": {
+      "file": "bd56-open.jpg",
+      "bytes": 22298,
+      "sha256": "88533bd4ad4bfa650755aefbc0e606122c68a14505662d7d0bedae6f0663f707"
+    }
   },
   {
     "id": "cabinets-10",
@@ -114,8 +149,13 @@
     "local": "",
     "note": "A second angle shows the glass pane open in front of the metal door, with slots in the door edge and a brushed inner surface.",
     "locator": "Gallery, second open view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56",
+    "snapshot": {
+      "file": "bd56-open-2.jpg",
+      "bytes": 21684,
+      "sha256": "434710e1987716bc84a251e7d3fdc27a3aa8ce8ec245a20e246410d3b7b34e07"
+    }
   },
   {
     "id": "cabinets-11",
@@ -126,8 +166,13 @@
     "local": "",
     "note": "The shared silhouette labels 563.5 × 636 × 622 mm (width × depth × height). It differs from the model-specific net housing. Use for relative shape only.",
     "locator": "Gallery, dimensions drawing for BD/BF/ED/FD/FED size 56",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56",
+    "snapshot": {
+      "file": "bd56-dimensions.jpg",
+      "bytes": 14861,
+      "sha256": "3935ebc13150bbed6945a5ca18c66c96ca0edd565750501a3235a36a1ce496c3"
+    }
   },
   {
     "id": "cabinets-12",
@@ -138,8 +183,13 @@
     "local": "",
     "note": "After the volume row, the first dimension row is the 597 × 654 × 1,884 mm exterior. The second is the 460 × 423 × 1,642 mm interior. Both give width × depth × height.",
     "locator": "Scientific and Healthcare 2026, PDF page 49, SRFvg 4011 column, dimension rows",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823"
+    "rights": "Small manufacturer table extract for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.liebherr.com/en-gb/p/srfvg-4011-3011823",
+    "snapshot": {
+      "file": "4011-catalogue.png",
+      "bytes": 25087,
+      "sha256": "d4780961bf766f5056f3aa2ba47581c9f7d3692af9f6eb145d54c573f006961b"
+    }
   },
   {
     "id": "cabinets-13",
@@ -150,8 +200,13 @@
     "local": "",
     "note": "Both article variants list 560 mm width, 565 mm depth and 625 mm height for the housing. The website and data sheet agree on these net values.",
     "locator": "BD 56 data sheet dated 25 Dec 2026, PDF page 2, housing dimensions",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56"
+    "rights": "Small manufacturer table extract for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://www.binder-world.com/int-en/product/bd-56",
+    "snapshot": {
+      "file": "bd56-catalogue.png",
+      "bytes": 21751,
+      "sha256": "56a446e5a79c2a824685d26c3c4bccbe8e89306c22739cbe8ee3093185c1ecd3"
+    }
   },
   {
     "id": "cabinets-14",
@@ -162,7 +217,12 @@
     "local": "",
     "note": "The empty display boxes use this general-storage profile with arched blue clips and clear projecting corner ribs. The manufacturer gives approximate outside dimensions of 180 × 245 × 160 mm including the lid and clips. Shelf letters are exhibit labels.",
     "locator": "First gallery image, 250 × 250 px. See the accompanying product page for the external dimensions.",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://reallyusefulproducts.co.uk/uk/html/onlineshop/rub/b03_0litre.php"
+    "rights": "Manufacturer image for private reference only. Obtain permission before redistribution.",
+    "pageUrl": "https://reallyusefulproducts.co.uk/uk/html/onlineshop/rub/b03_0litre.php",
+    "snapshot": {
+      "file": "box-3l.jpg",
+      "bytes": 21335,
+      "sha256": "5cfacd5e60eb8bfe580ee3b846feb7566a49544d54071ec556779aa94f4517aa"
+    }
   }
 ]

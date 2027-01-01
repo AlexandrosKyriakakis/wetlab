@@ -10,6 +10,7 @@ Node.js 24 is the recommended runtime. The server uses Node’s built-in SQLite 
 | `npm start -- --open` | Starts the lab and opens the browser |
 | `npm ci` | Reinstalls dependencies from the lockfile |
 | `npm run build` | Rebuilds the client and copies its static assets to `dist/` |
+| `npm run sources:check` | Verifies the source indexes, file sizes, checksums, CSV and linked catalog offline |
 | `npm test` | Runs unit and local server tests, skipping optional model checks when unavailable |
 | `npm run test:browser` | Builds the lab, then checks keyboard, mouse, simulated controller input, the screen launcher and synchronized views |
 

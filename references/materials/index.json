@@ -6,10 +6,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_diff_2k.jpg",
     "pageUrl": "https://polyhaven.com/a/terrazzo_tiles",
     "type": "texture",
-    "local": "",
+    "local": "floor-color.jpg",
     "note": "2.000 m square module. The original photograph shows warm aggregate. A pale neutral tint is an exhibit design choice. sRGB colour texture.",
     "locator": "2K Diffuse JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "f3dcde727571f7949f28543afa95fe48ee5d87d5c41de8013c2eb2c4d02e4e15",
+    "bytes": 4553830,
+    "snapshot": {
+      "file": "floor-color.jpg",
+      "bytes": 4554044,
+      "sha256": "26cc390c19e468de03fc9699198398590a7adc1ddd4972e6d6fb65d76403bb66"
+    }
   },
   {
     "id": "materials-02",
@@ -23,7 +30,12 @@
     "locator": "2K nor_gl JPG",
     "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
     "sha256": "b71bd68e23068a9e895e4b923f65efd89c6b6d3f0ed0e747596e2bef0fa7c8c9",
-    "bytes": 509188
+    "bytes": 509188,
+    "snapshot": {
+      "file": "floor-normal.jpg",
+      "bytes": 509402,
+      "sha256": "48f79a943f626c90cfeac4528b765d9f7df862883890a9d05ddf00a2209e0fa4"
+    }
   },
   {
     "id": "materials-03",
@@ -32,10 +44,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/terrazzo_tiles/terrazzo_tiles_rough_2k.jpg",
     "pageUrl": "https://polyhaven.com/a/terrazzo_tiles",
     "type": "texture",
-    "local": "",
+    "local": "floor-rough.jpg",
     "note": "2.000 m square module. The original photograph shows warm aggregate. A pale neutral tint is an exhibit design choice. Linear greyscale map.",
     "locator": "2K Rough JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "a418a9013bf8aad2125a90655cc52a6f0be5ede8fccf8627080fdc63888fd57c",
+    "bytes": 1841872,
+    "snapshot": {
+      "file": "floor-rough.jpg",
+      "bytes": 1841962,
+      "sha256": "23ee634b3550f8e0130406925671a35cc3ebae6be83ee1e543640a19283f64b5"
+    }
   },
   {
     "id": "materials-04",
@@ -44,10 +63,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_diff_1k.jpg",
     "pageUrl": "https://polyhaven.com/a/white_stucco",
     "type": "texture",
-    "local": "",
+    "local": "wall-color.jpg",
     "note": "1.998 m square module of matte off-white plaster. Appropriate for subtle wall relief. sRGB colour texture.",
     "locator": "1K Diffuse JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "9c53e64ec19bf17f1693c711c0982ea8c3f7fd334418cbe33199813b5cf0b4eb",
+    "bytes": 557306,
+    "snapshot": {
+      "file": "wall-color.jpg",
+      "bytes": 557550,
+      "sha256": "5f2d11f5675ffe679155d8e38ed8eaa9b9972126675641e4977c8a4f905f276b"
+    }
   },
   {
     "id": "materials-05",
@@ -61,7 +87,12 @@
     "locator": "1K nor_gl JPG",
     "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
     "sha256": "ddd7ce6ba22d42977693c3df99fbe0892d89fccccf813b09c76b16b7b37ad8d3",
-    "bytes": 931794
+    "bytes": 931794,
+    "snapshot": {
+      "file": "wall-normal.jpg",
+      "bytes": 932038,
+      "sha256": "f0d4f34b30093ceca5e58d5168fc06c2f0cd0b81289708aa3eac7d0801bd069d"
+    }
   },
   {
     "id": "materials-06",
@@ -70,10 +101,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_stucco/white_stucco_rough_1k.jpg",
     "pageUrl": "https://polyhaven.com/a/white_stucco",
     "type": "texture",
-    "local": "",
+    "local": "wall-rough.jpg",
     "note": "1.998 m square module of matte off-white plaster. Appropriate for subtle wall relief. Linear greyscale map.",
     "locator": "1K Rough JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "ff58351df099a34abb2ba516f96db9fab2f7e1b4229fb5cef775823f19d15294",
+    "bytes": 347771,
+    "snapshot": {
+      "file": "wall-rough.jpg",
+      "bytes": 347861,
+      "sha256": "04866e5a27a96148a744c526babad0abc27fe8c1b4c0c7edae65583d1ed6afb1"
+    }
   },
   {
     "id": "materials-07",
@@ -82,10 +120,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_diff_1k.jpg",
     "pageUrl": "https://polyhaven.com/a/ash_veneer",
     "type": "texture",
-    "local": "",
+    "local": "ash-color.jpg",
     "note": "1.000 m square field of light ash with grain along the horizontal axis. A reference for furniture finishes. sRGB colour texture.",
     "locator": "1K Diffuse JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "1ca82bac585d66e7a3e7c2d5094fbc4609482fd396d524545cb298da69399db0",
+    "bytes": 592177,
+    "snapshot": {
+      "file": "ash-color.jpg",
+      "bytes": 592273,
+      "sha256": "13fd87c8b0a5cc1d4e408fb75b3eb629417ea6b1aaf1672b5adf993640486673"
+    }
   },
   {
     "id": "materials-08",
@@ -94,10 +139,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_nor_gl_1k.jpg",
     "pageUrl": "https://polyhaven.com/a/ash_veneer",
     "type": "texture",
-    "local": "",
+    "local": "ash-normal.jpg",
     "note": "1.000 m square field of light ash with grain along the horizontal axis. A reference for furniture finishes. Linear normal map with positive Y up.",
     "locator": "1K nor_gl JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "9bf9fde3eabfa28bc08a3b272d2d934362f1e242394d137693a3a3769ce254bd",
+    "bytes": 397428,
+    "snapshot": {
+      "file": "ash-normal.jpg",
+      "bytes": 397524,
+      "sha256": "824898e187fb1d701b36a898ecd736a0464f49fa46233a35592e1ed9348e7fc4"
+    }
   },
   {
     "id": "materials-09",
@@ -106,10 +158,17 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/ash_veneer/ash_veneer_rough_1k.jpg",
     "pageUrl": "https://polyhaven.com/a/ash_veneer",
     "type": "texture",
-    "local": "",
+    "local": "ash-rough.jpg",
     "note": "1.000 m square field of light ash with grain along the horizontal axis. A reference for furniture finishes. Linear greyscale map.",
     "locator": "1K Rough JPG",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license JPEG metadata removed. Pixels unchanged.",
+    "sha256": "f8dd897a80851f76c11c634d168e7e6df48191c1db06f9acef6e8ae0a029858f",
+    "bytes": 797415,
+    "snapshot": {
+      "file": "ash-rough.jpg",
+      "bytes": 797439,
+      "sha256": "0857c5e1db0c265d1d04c9451041f55b78cc7613d44caf42c7c9cd449e72d835"
+    }
   },
   {
     "id": "materials-10",
@@ -146,10 +205,12 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/greenwich_park_02_2k.hdr",
     "pageUrl": "https://polyhaven.com/a/greenwich_park_02",
     "type": "texture",
-    "local": "",
+    "local": "park.hdr",
     "note": "Alternate outdoor panorama with tree canopy and distant green park. The photograph is from Greenwich.",
     "locator": "2K hdri HDR",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license",
+    "sha256": "09fa7c49d0255d246ea32ca3dacb1486d874042fe466626a6633329388d406d4",
+    "bytes": 7346991
   },
   {
     "id": "materials-13",
@@ -158,10 +219,17 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Cream_spotted_speckled_clean_marble_seamless_texture.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Cream_spotted_speckled_clean_marble_seamless_texture.jpg",
     "type": "texture",
-    "local": "",
+    "local": "pale-speckle.jpg",
     "note": "Fine dark stone flecks with a pale ground. The photographed floor offers a visual alternative to terrazzo without grout lines. Scale unavailable.",
     "locator": "1834 × 1834 px, original file",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/ JPEG metadata removed. Pixels unchanged.",
+    "sha256": "6effc3d83dd952c1bf85b093586124895c420889d3a14316010fe3724fa9dfde",
+    "bytes": 1313825,
+    "snapshot": {
+      "file": "pale-speckle.jpg",
+      "bytes": 1351889,
+      "sha256": "b260bb031692b874b21e106a5268ed9e6e26288901aa6a086cf6ebb35979fae1"
+    }
   },
   {
     "id": "materials-14",
@@ -170,10 +238,17 @@
     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Dark_grey_stainless_steel_heavily_scratched_worn_seamless_metal_surface_texture.jpg",
     "pageUrl": "https://commons.wikimedia.org/wiki/File:Dark_grey_stainless_steel_heavily_scratched_worn_seamless_metal_surface_texture.jpg",
     "type": "texture",
-    "local": "",
+    "local": "metal-color.jpg",
     "note": "Real stainless surface with scattered scratches. The source gives no numeric roughness or physical dimensions. Useful as a subtle wear mask.",
     "locator": "1333 × 1333 px, original file",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/ JPEG metadata removed. Pixels unchanged.",
+    "sha256": "9825ce69ecc9771de524a1078c546d7fe3662588dc9297c2af3c573825f2d0ab",
+    "bytes": 250270,
+    "snapshot": {
+      "file": "metal-color.jpg",
+      "bytes": 283994,
+      "sha256": "d0d5d23e5637853988fde6207a6f979ca4549f2cedab3c347fbebd77208b8ce4"
+    }
   },
   {
     "id": "materials-15",
@@ -182,10 +257,17 @@
     "url": "https://blackwhite.pictures/media/XL/0305/brushed-metal-texture-photos-3324.jpg",
     "pageUrl": "https://blackwhite.pictures/image/brushed-metal-texture-photos-3324",
     "type": "photo",
-    "local": "",
+    "local": "brushed-detail.jpg",
     "note": "Directional glints and curved brush lines in a monochrome detail. Metal grade and physical dimensions are unspecified. Use for inspection only, as the specular lighting is baked into this image.",
     "locator": "3000 × 2000 px, original file",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://creativecommons.org/publicdomain/zero/1.0/ JPEG metadata removed. Pixels unchanged.",
+    "sha256": "b4b22ab7de3d7b2468ea146e939049ba1a874ad1c8becaa1f2ed9473bc768eaf",
+    "bytes": 1042320,
+    "snapshot": {
+      "file": "brushed-detail.jpg",
+      "bytes": 1042381,
+      "sha256": "7e228094bf96a2b15cec43a6d45392d49884744931d828b663cd677524c5c0bf"
+    }
   },
   {
     "id": "materials-16",
@@ -197,7 +279,12 @@
     "local": "",
     "locator": "Manufacturer product image, silver grey, 540 × 520 pixels",
     "note": "Pale mottled sheet with low contrast, used as an appearance reference. Source image channel means are 193, 190 and 190 out of 255. The camera, dye lot and physical width of the product photograph are unknown.",
-    "rights": "Copyright Forbo Flooring Systems. Link only. Rights remain with the publisher or credited creator."
+    "rights": "Copyright Forbo Flooring Systems. Private visual reference only. Excluded from the exported scene.",
+    "snapshot": {
+      "file": "forbo-element-50008.webp",
+      "bytes": 53282,
+      "sha256": "e62a2c5ad4ca3f107511efb71122f4be790f1dedb3e062b9eb54ee7ec70c1cd0"
+    }
   },
   {
     "id": "materials-17",
@@ -208,7 +295,7 @@
     "local": "",
     "locator": "Product code 50008, specification table",
     "note": "2 mm sheet, 200 cm width, light reflectance value 47%, NCS S 2502-B. The finish is a visual comparison with the grey floor in campus photographs. The actual campus supplier is unknown.",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Manufacturer specifications cited for private study. No endorsement."
   },
   {
     "id": "materials-18",
@@ -217,9 +304,11 @@
     "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/8k/quadrangle_cloudy_8k.hdr",
     "pageUrl": "https://polyhaven.com/a/quadrangle_cloudy",
     "type": "texture",
-    "local": "",
+    "local": "courtyard-8k.hdr",
     "note": "Full-resolution input for the view beyond the glass. This is a stand-in. The public file does not establish the scene outside Moneta Suite 6.",
     "locator": "8K equirectangular radiance panorama",
-    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license"
+    "rights": "CC0 1.0. Use, adaptation and redistribution allowed. https://polyhaven.com/license",
+    "sha256": "017ed5468d16753121f8e39768278b7bbeba804a5059d9f7444c6bb6415e4f16",
+    "bytes": 101183815
   }
 ]

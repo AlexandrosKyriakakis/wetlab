@@ -9,11 +9,11 @@ const topics = {
   rooms: 'Lab interiors', casework: 'Lab furniture', cabinets: 'Storage & incubation',
   robot: 'Robotic arm', optics: 'Optics', water: 'Water', glass: 'Glassware',
   instruments: 'Instruments', office: 'Observation room', materials: 'Surface materials',
-  evidence: 'Discovery evidence', oncology:'Colorectal cancer study', atlas:'Anatomy and tissue images', guide: 'Lab concepts', carousel:'Carousel', visuals:'Equipment photos', polarizing:'Polarizing microscope',audio:'Room sounds',
+  evidence: 'Discovery evidence', oncology:'Colorectal cancer study', primer:'Medicine illustrations', atlas:'Anatomy and tissue images', guide: 'Lab concepts', carousel:'Carousel', visuals:'Equipment photos', polarizing:'Polarizing microscope',audio:'Room sounds',
 };
-const media = { audio: Files, photo: Image, drawing: ScanLine, manual: BookOpen, catalogue: PanelTop,
+const media = { image: Image, audio: Files, photo: Image, drawing: ScanLine, manual: BookOpen, catalogue: PanelTop,
   data: Database, article: FileText, texture: Layers, model: Box };
-const types = { audio:'Sound recordings', photo: 'Photos', drawing: 'Drawings', manual: 'Manuals',
+const types = { image:'Illustrations', audio:'Sound recordings', photo: 'Photos', drawing: 'Drawings', manual: 'Manuals',
   catalogue: 'Catalogues', data: 'Data', article: 'Articles', texture: 'Textures', model: '3D models' };
 const imageExt = /\.(avif|gif|jpe?g|png|webp|svg)(\?.*)?$/i;
 const titleCase = text => String(text).replace(/[-_]/g,' ').replace(/^./, c => c.toUpperCase());

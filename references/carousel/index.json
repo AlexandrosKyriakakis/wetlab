@@ -9,7 +9,12 @@
     "local": "",
     "note": "The six shells hang around a central column. The base bears a small blue Eppendorf mark and the crown is blue. Stand dimensions in the scene are estimates from this view.",
     "locator": "Product gallery · image 795955",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "carousel.jpg",
+      "bytes": 70337,
+      "sha256": "f8e7610976d82b4c9936e2594383581c98caa57889583ca54c873f461a6d4f69"
+    }
   },
   {
     "id": "carousel-02",
@@ -21,7 +26,12 @@
     "local": "",
     "note": "Six pale saddle-shaped brackets meet a collar below the blue crown. Their lower forks and two-level face markings are visible with the stand empty.",
     "locator": "Product gallery · image 213422",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "stand.jpg",
+      "bytes": 50685,
+      "sha256": "773c6ea4440ca88749e0eeffa2b2325ec4f8113f31f5a843316ce672e572d5a7"
+    }
   },
   {
     "id": "carousel-03",
@@ -33,7 +43,12 @@
     "local": "",
     "note": "The upper bracket has a curved bridge and fine upturned edges. The fork at the bottom has an open centre and rounded inner edges.",
     "locator": "Product gallery · image 213387",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "bracket.jpg",
+      "bytes": 22878,
+      "sha256": "6440080453e5357b5a64391155aa1a90e955f3c12de5290021279eef271e6b64"
+    }
   },
   {
     "id": "carousel-04",
@@ -45,7 +60,12 @@
     "local": "",
     "note": "The dark blue cap has a narrow parting line, softly rolled edges and a flared neck above the white collar.",
     "locator": "Product gallery · image 213288",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "crown.jpg",
+      "bytes": 57752,
+      "sha256": "7e5374cc71cd9999a83a39f925c52ba19e5a457f7286751fac4f732a6d56388c"
+    }
   },
   {
     "id": "carousel-05",
@@ -57,7 +77,12 @@
     "local": "",
     "note": "The white body has grey side seams, blue vertical lettering, a dark inset and a sculpted grey head. The display model omits readouts.",
     "locator": "Product gallery · image 149704",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "profile.jpg",
+      "bytes": 66706,
+      "sha256": "566b41d5d679ad3179c3ef2e2389fbc6b4bbd453a55f011f7a2e158db8e173e9"
+    }
   },
   {
     "id": "carousel-06",
@@ -69,7 +94,12 @@
     "local": "",
     "note": "The four examples show the shape of the upper shell, fine ribs in the white moulding and matching colour accents near the top and middle.",
     "locator": "Product gallery · image 149705",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "colours.jpg",
+      "bytes": 42815,
+      "sha256": "982ee3c7e7463b64b1d46e803d519d16d1b1d38063a99484dcf66e0209b5c9a1"
+    }
   },
   {
     "id": "carousel-07",
@@ -92,6 +122,11 @@
     "local": "",
     "note": "A second view shows the lateral brand placement, the narrow taper of the white support, the carefully radiused foot and the relative heights of the six shells.",
     "locator": "Product gallery · image 213425",
-    "rights": "© Eppendorf. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Eppendorf. Product photograph for private visual study.",
+    "snapshot": {
+      "file": "front.jpg",
+      "bytes": 98649,
+      "sha256": "01749ba709be99d993aabcfb5d7654a32baa26b771a6b0a11dba1baa803d3b81"
+    }
   }
 ]

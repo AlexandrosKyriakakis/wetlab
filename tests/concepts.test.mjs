@@ -60,6 +60,9 @@ test('the source browser serves bundled references and links out for publisher c
   assert.equal(byId.size, records.length)
   assert.equal(byId.get('rooms-14').href, null)
   assert.ok(byId.get('atlas-01').href)
+  assert.equal(byId.get('primer-01').href, '/references/primer/antibody-example.png')
+  assert.equal(byId.get('optics-01').href, '/references/optics/NIST-SP260-116-Tables10abc.pdf')
+  assert.equal(byId.get('rooms-14').snapshot.sha256.length, 64)
   for (const {id, url, rights, local, category, href, bytes} of records) {
     assert.equal(new URL(url).protocol, 'https:', id)
     assert.ok(rights, id)

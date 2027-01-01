@@ -6,6 +6,7 @@
   "scripts": {
     "start": "node scripts/start.mjs",
     "build": "node scripts/build.mjs",
+    "sources:check": "node scripts/catalog.mjs --check",
     "test": "node --test \"tests/*.test.mjs\"",
     "test:browser": "npm run build && node tests/controls-smoke.mjs && node tests/launcher-smoke.mjs && node tests/screens-smoke.mjs"
   },

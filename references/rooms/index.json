@@ -19,8 +19,13 @@
     "local": "",
     "note": "A broad dark-framed observation window sits above white service trunking. The central double-sided bench has a two-tier shelf spine. Same building only. The image does not establish the layout of ScaleLab 6.",
     "locator": "Moneta building gallery or listing image · moneta_scalelab5-2.jpg",
-    "rights": "© Respective photographer or rights holder. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Respective photographer or rights holder. Publisher-served preview for private visual study only. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta_scalelab5-2.jpg",
+      "bytes": 195408,
+      "sha256": "c5c46362da088632e18d1a6421e458a091385fd772086079bc779e744218ce7e"
+    }
   },
   {
     "id": "rooms-03",
@@ -31,8 +36,13 @@
     "local": "",
     "note": "Pale worktops with very dark edges, two levels of wall shelving, ceiling panels and a broad end window. The wall at right defines a smaller room. Same building only. The image does not establish the layout of ScaleLab 6.",
     "locator": "Moneta building gallery or listing image · moneta_scalelab5-3.jpg",
-    "rights": "© Respective photographer or rights holder. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Respective photographer or rights holder. Publisher-served preview for private visual study only. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta_scalelab5-3.jpg",
+      "bytes": 184366,
+      "sha256": "afd7277974634355bd3498bed37eca1a4987fb37cca0f7b8bb4def712bf71b65"
+    }
   },
   {
     "id": "rooms-04",
@@ -43,8 +53,13 @@
     "local": "",
     "note": "A light sink, curved tap, raised splash guards, drawers with bar pulls and a white door with a narrow timber-trimmed pane and metal kickplate. Same building only. The image does not establish the layout of ScaleLab 6.",
     "locator": "Moneta building gallery or listing image · moneta_scalelab5-4.jpg",
-    "rights": "© Respective photographer or rights holder. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Respective photographer or rights holder. Publisher-served preview for private visual study only. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta_scalelab5-4.jpg",
+      "bytes": 169103,
+      "sha256": "c1bc609b22cc926c201297b021e489362e02985f5f43561d30236c29960b96c1"
+    }
   },
   {
     "id": "rooms-05",
@@ -55,8 +70,13 @@
     "local": "",
     "note": "Grey wheeled pedestal cupboards under the bench, white centre posts with feet, open knee space, slotted shelf standards and a light continuous floor finish. The gallery does not establish a unit number.",
     "locator": "Moneta building gallery or listing image · moneta8636.jpg",
-    "rights": "© Respective photographer or rights holder. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Respective photographer or rights holder. Publisher-served preview for private visual study only. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta8636.jpg",
+      "bytes": 191405,
+      "sha256": "4fdcb477f4aff19b3469e6746a107c818e731866fb2976f21b4443da48e0c166"
+    }
   },
   {
     "id": "rooms-06",
@@ -67,8 +87,13 @@
     "local": "",
     "note": "The square A15 and A24 modules are 600 × 600 × 15 mm. The face is micro-textured white. A size reference for the grid, with no claim about the actual tiles installed at Moneta.",
     "locator": "p. 2 · product description and module table",
-    "rights": "© Rockfon. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.rockfon.co.uk/products/rockfon-medicare-standard/"
+    "rights": "© Rockfon. Public manufacturer data sheet for private study.",
+    "pageUrl": "https://www.rockfon.co.uk/products/rockfon-medicare-standard/",
+    "snapshot": {
+      "file": "rockfon-tile-datasheet.pdf",
+      "bytes": 1389362,
+      "sha256": "3ca6f159e8a703f8234516859b62052f375d7f87770bf382ea09ef23c4d56f3a"
+    }
   },
   {
     "id": "rooms-07",
@@ -79,8 +104,13 @@
     "local": "",
     "note": "This 4000 K panel fits a nominal 600 mm square module. The outer panel measures 595 × 595 × 78 mm, with a 549 mm square inner face. An analogue for recessed light geometry.",
     "locator": "pp. 1–3 · light technical, mechanical and housing, dimensional drawing",
-    "rights": "© Signify. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.lighting.philips.co.uk/content/signify-multibrand/gb/en/product/product-detail-page.911401891685_EU.html"
+    "rights": "© Signify. Public product leaflet for private study.",
+    "pageUrl": "https://www.lighting.philips.co.uk/content/signify-multibrand/gb/en/product/product-detail-page.911401891685_EU.html",
+    "snapshot": {
+      "file": "coreline-panel.pdf",
+      "bytes": 333437,
+      "sha256": "48b951e4159db8f9f9a9f9899de6edcae0ff0c98d2abdb394b621bf902f1ab5a"
+    }
   },
   {
     "id": "rooms-08",
@@ -110,11 +140,13 @@
     "publisher": "TheVyomanaut / Wikimedia Commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/UG_Chemistry_lab.jpg/960px-UG_Chemistry_lab.jpg",
     "type": "photo",
-    "local": "",
+    "local": "UG_Chemistry_lab.jpg",
     "note": "A teaching island has inset sinks, blue drawer fronts, white cupboards, a pegboard and numbered columns beneath a tiled ceiling. A contrasting room example.",
     "locator": "Commons file page · Summary and Licensing",
-    "rights": "© TheVyomanaut. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · Link only.",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:UG_Chemistry_lab.jpg"
+    "rights": "© TheVyomanaut. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · unmodified Commons preview.",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:UG_Chemistry_lab.jpg",
+    "bytes": 173171,
+    "sha256": "b271318e11718e21f6393230146d8bcdc8eba21c220fa6df890b53263fd97ba0"
   },
   {
     "id": "rooms-11",
@@ -122,11 +154,13 @@
     "publisher": "Nalatpohn / Wikimedia Commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/MUIC_chem_lab.jpg/960px-MUIC_chem_lab.jpg",
     "type": "photo",
-    "local": "",
+    "local": "MUIC_chem_lab.jpg",
     "note": "A line of tall glazed enclosures with lower storage, handles and dark vents at Mahidol University International College. A comparison for equipment scale.",
     "locator": "Commons file page · Summary and Licensing",
-    "rights": "© Nalatpohn. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · Link only.",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:MUIC_chem_lab.jpg"
+    "rights": "© Nalatpohn. CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0/ · unmodified Commons preview.",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:MUIC_chem_lab.jpg",
+    "bytes": 101451,
+    "sha256": "e7b9e4d256667aed3057dd4da35d5b4235374654fa231f4b20ce6dbb70bad905"
   },
   {
     "id": "rooms-12",
@@ -134,11 +168,13 @@
     "publisher": "Cjp24 / Wikimedia Commons",
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Chemistry_laboratory2.jpg/960px-Chemistry_laboratory2.jpg",
     "type": "photo",
-    "local": "",
+    "local": "Chemistry_laboratory2.jpg",
     "note": "An occupied equipment bay beside an open aisle. Shows the visual differences between a bare letting photograph and a furnished laboratory, including paperwork, glazed units and a wheeled table.",
     "locator": "Commons file page · Summary and Licensing",
-    "rights": "© Cjp24. CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · Link only.",
-    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chemistry_laboratory2.jpg"
+    "rights": "© Cjp24. CC BY-SA 3.0 · https://creativecommons.org/licenses/by-sa/3.0/ · unmodified Commons preview.",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chemistry_laboratory2.jpg",
+    "bytes": 171361,
+    "sha256": "a72f62ad4991dfa3e15312d8bb3c57e97e541e4394cf203f5ad27ba48f292574"
   },
   {
     "id": "rooms-13",
@@ -149,7 +185,12 @@
     "local": "",
     "note": "This white wall cover has rounded upper and lower edges and a 167 × 50 mm profile. It is a visual analogue for the horizontal service strip seen near the interior window.",
     "locator": "p. 1 · dimensions and profile photograph",
-    "rights": "© Marshall-Tufflex. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Marshall-Tufflex. Public product data sheet for private study.",
+    "snapshot": {
+      "file": "sterling-curve.pdf",
+      "bytes": 170414,
+      "sha256": "149afd4f6c0567e33a3ecfa77ff06af63afbd3b1d51dde30aa3b83d216e553ad"
+    }
   },
   {
     "id": "rooms-14",
@@ -160,8 +201,13 @@
     "local": "",
     "note": "The highlighted suite marked 6 provides the outline, inner partition, bench shapes and door positions. Scaling that polygon to the area in rooms-01 gives estimated interior spans of 5.83 × 8.39 m. The drawing leaves heights and equipment identities unconfirmed.",
     "locator": "Floor Plan · turquoise polygon marked 6 and the linework under it",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "Published by Babraham Research Campus. Copyright remains with the respective rights holders. Unmodified public letting drawing for private study. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta-suite-6.svg",
+      "bytes": 3754951,
+      "sha256": "aa7e4abc9ff3b7f50882b76c783b0a3f33c4b28acdcba82db29a7708213cddab"
+    }
   },
   {
     "id": "rooms-15",
@@ -172,8 +218,13 @@
     "local": "",
     "note": "The end windows have pale horizontal blind slats and thin ladder cords. Divided ceiling panels have a small green corner detail. The other room has a square face with radial black slots. These details inform the visual interpretation of ScaleLab 6.",
     "locator": "Moneta gallery · 1,900 × 1,267 px detail of rooms-02",
-    "rights": "© Babraham Research Campus or the respective photographer. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Babraham Research Campus or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta-scalelab5-observation-detail.jpg",
+      "bytes": 941834,
+      "sha256": "a5e2357194bda2a6bc179fa1b782db8a67747cbccfef4cc5fe27a649238a6fd5"
+    }
   },
   {
     "id": "rooms-16",
@@ -184,8 +235,13 @@
     "local": "",
     "note": "The charcoal door lining has a stepped profile. The white door has mitred timber glazing beads, a narrow push plate, a round metal fitting and a broad kick plate. A small dial and rocker sit beside it. The square ceiling grille has a perforated face. Specific brands are unclear.",
     "locator": "Moneta gallery · 1,900 × 1,267 px detail of rooms-04",
-    "rights": "© Babraham Research Campus or the respective photographer. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Babraham Research Campus or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta-scalelab5-side-room-detail.jpg",
+      "bytes": 862641,
+      "sha256": "acdd027a27152b2eb78bb761174022ca5c257124e0d6fb783a327b0ec7c3ecf3"
+    }
   },
   {
     "id": "rooms-17",
@@ -196,8 +252,13 @@
     "local": "",
     "note": "A round, stepped detector and a white square fitting sit against pale ceiling tiles. The window has a dark horizontal frame with fine blind cords in front. The photograph does not establish a unit number or a detector model.",
     "locator": "Moneta gallery · 1,900 × 1,267 px detail of rooms-05",
-    "rights": "© Babraham Research Campus or the respective photographer. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Babraham Research Campus or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta-ceiling-detail.jpg",
+      "bytes": 874732,
+      "sha256": "17ffd60f0ca688b38b0c42160a4207747ed571565c3b5f39d6f0d1eb80627e2c"
+    }
   },
   {
     "id": "rooms-18",
@@ -208,8 +269,13 @@
     "local": "",
     "note": "The raised horizontal blind forms a thin stacked band below its headrail. Fine vertical supports remain visible across the stack. The picture shows an office elsewhere in Moneta, with different lighting and flooring.",
     "locator": "Moneta gallery · moneta_office1-1.jpg, 1,000 × 667 px",
-    "rights": "© Babraham Research Campus or the respective photographer. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/"
+    "rights": "© Babraham Research Campus or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "pageUrl": "https://www.babraham.com/availability/scalelab-6-moneta/",
+    "snapshot": {
+      "file": "moneta-office-blind.jpg",
+      "bytes": 337769,
+      "sha256": "11609631f5ec0f5db1021be0d9b79db354ccb86ca50f03d31b4a4bde4120d8c1"
+    }
   },
   {
     "id": "rooms-19",
@@ -220,7 +286,12 @@
     "local": "",
     "note": "The white face has 24 black vanes and a small circular centre cap. The simulator adapts this geometry to a 600 mm square grid, using the published 598 mm panel size. The campus photograph shows a similar radial pattern without identifying the make.",
     "locator": "VDW_Q_img_03V1 · straight-on product view, 600 × 601 px. Nominal size table on the product page.",
-    "rights": "© TROX UK or the respective photographer. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© TROX UK or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "trox-vdw-square.png",
+      "bytes": 293680,
+      "sha256": "15d4db35500fd0a241e7327c530311f2f014a4a3f20c256d6f62e622f4ca1676"
+    }
   },
   {
     "id": "rooms-20",
@@ -231,7 +302,12 @@
     "local": "",
     "note": "The perforations are 5 mm across in staggered rows. This detail and the slim white perimeter serve as a comparison for the ceiling grille visible in rooms-16. The exact campus fitting is unknown.",
     "locator": "Front product image, 600 × 600 px. Diffuser face description on the product page.",
-    "rights": "© TROX UK or the respective photographer. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© TROX UK or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "snapshot": {
+      "file": "trox-adlql-square.png",
+      "bytes": 606597,
+      "sha256": "075a25f148a2abad58abaa336662647d4025d3b6a60d99a144c53ae3e486458c"
+    }
   },
   {
     "id": "rooms-21",
@@ -242,7 +318,12 @@
     "local": "",
     "note": "A close-up of white 25 mm aluminium slats shows a curved profile, fine ladder cords and lift slots. The model uses this size as a visual analogue. The actual campus blind supplier and slat width are unconfirmed.",
     "locator": "Second product photograph, 600 × 600 px. Specifications on the product page.",
-    "rights": "© Luxaflex UK or the respective photographer. Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.luxaflex.co.uk/products/cleanplus-0867-metal-venetians/"
+    "rights": "© Luxaflex UK or the respective photographer. Unmodified publisher photo for private visual study. No redistribution licence identified.",
+    "pageUrl": "https://www.luxaflex.co.uk/products/cleanplus-0867-metal-venetians/",
+    "snapshot": {
+      "file": "luxaflex-cleanplus-slats.jpg",
+      "bytes": 26618,
+      "sha256": "406e4fd990bf1de9aae04e4f7dca04b491788bb47235cfc1b4b198438de95a90"
+    }
   }
 ]

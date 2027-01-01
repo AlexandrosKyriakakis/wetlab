@@ -52,7 +52,12 @@
     "local": "",
     "note": "Seat 450 × 420 mm, seat height range 450–650 mm, backrest height 420 mm. The photograph shows a light blue frame with a black cushion and a polished base.",
     "locator": "Page 1, dimensions and illustration",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "snapshot": {
+      "file": "labsit2.pdf",
+      "bytes": 222440,
+      "sha256": "f7b46d1160474269c45658264012b23202d73a768151a254c2044a46db16e783"
+    }
   },
   {
     "id": "office-06",
@@ -63,8 +68,13 @@
     "local": "",
     "note": "About 1.05 m long with knitted cuffs, standing collar, off-centre closure and front pocket. The drape and hanger are modeled estimates.",
     "locator": "Product image and description",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://sourcechemicals.com/product/lab-coat-howie-style-white-polycotton"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://sourcechemicals.com/product/lab-coat-howie-style-white-polycotton",
+    "snapshot": {
+      "file": "howie.webp",
+      "bytes": 24868,
+      "sha256": "c0b613fd3851f338c6e16b69f88666505849ec5711baf775851b492c22f744e9"
+    }
   },
   {
     "id": "office-07",
@@ -97,8 +107,13 @@
     "local": "",
     "note": "The white surround, central camera, silver lower panel and folded stand frame the display. The on-screen report belongs to the simulation.",
     "locator": "A closer look, Silver, front",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/imac/"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/imac/",
+    "snapshot": {
+      "file": "imac-silver.jpg",
+      "bytes": 121589,
+      "sha256": "6884f8f45f27f88419aba987550e5be52a1cbc3039224ae347c7554e12f71d4e"
+    }
   },
   {
     "id": "office-10",
@@ -109,8 +124,13 @@
     "local": "",
     "note": "Portrait front and rear views show the bezel radii, camera and metal perimeter. The model turns the screen to landscape and adds a custom wall mount.",
     "locator": "First product image",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/shop/product/fd3y4ll/a/refurbished-ipad-a16-wi-fi-128gb-silver"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/shop/product/fd3y4ll/a/refurbished-ipad-a16-wi-fi-128gb-silver",
+    "snapshot": {
+      "file": "ipad.jpg",
+      "bytes": 260535,
+      "sha256": "f60b20d4f89bb0e8706b316901e2645ce6d11891eafdc7cf5eeaa1081bfabc0e"
+    }
   },
   {
     "id": "office-11",
@@ -121,8 +141,13 @@
     "local": "",
     "note": "The compact MXCK3B keyboard is 278.9 × 114.9 mm and 4.1–10.9 mm high. The British key layout and Touch ID ring are modeled from this view. The printed symbols are approximations.",
     "locator": "Top view and Size and Weight",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxck3b/a/magic-keyboard-with-touch-id-for-mac-models-with-apple-silicon-usb-c-british-english"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxck3b/a/magic-keyboard-with-touch-id-for-mac-models-with-apple-silicon-usb-c-british-english",
+    "snapshot": {
+      "file": "touch.jpg",
+      "bytes": 377484,
+      "sha256": "389f1d7a6678385622f30ef64cd5f8b3238d6d6c75b9c056ff02ca76deadcc8a"
+    }
   },
   {
     "id": "office-12",
@@ -133,8 +158,13 @@
     "local": "",
     "note": "MXK53 has a white upper surface above a silver body. The footprint is 57.1 × 113.5 mm and the height is 21.6 mm. Edge transitions are estimated.",
     "locator": "Oblique view and Size and Weight",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface",
+    "snapshot": {
+      "file": "mouse.jpg",
+      "bytes": 169854,
+      "sha256": "baf97abef4380e090ab4df93fa767f9a5d6b62b12cdf14e9c6bded8af18b51bd"
+    }
   },
   {
     "id": "office-13",
@@ -145,8 +175,13 @@
     "local": "",
     "note": "Four vertical port openings, the stand hinge, the cable slot and the rear mark are visible. Details near the edges are estimates.",
     "locator": "A closer look, Silver, rear",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/imac/"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/imac/",
+    "snapshot": {
+      "file": "imac-back.jpg",
+      "bytes": 74199,
+      "sha256": "3db987befeb343b7a6ab35032f2acbea2accf234e874ffcc75d5dd59caf40e17"
+    }
   },
   {
     "id": "office-14",
@@ -157,8 +192,13 @@
     "local": "",
     "note": "Shows the base, sloping support, tilt pivot and round side opening. The model uses a fixed viewing angle.",
     "locator": "A closer look, Silver, side",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/imac/"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/imac/",
+    "snapshot": {
+      "file": "imac-side.jpg",
+      "bytes": 19813,
+      "sha256": "1e2be8690be1c46164ec76227539adb8ea95007606cb6d31ec84aaa933b25149"
+    }
   },
   {
     "id": "office-15",
@@ -169,8 +209,13 @@
     "local": "",
     "note": "The front and side views locate the camera, microphone, volume controls and top button. Small control dimensions are estimated.",
     "locator": "Buttons and Connectors",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/ipad-11/specs/"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/ipad-11/specs/",
+    "snapshot": {
+      "file": "ipad-buttons.png",
+      "bytes": 8273,
+      "sha256": "bca367d946ba3a1a45648110085502953dae18f1aeb50dfee512d9641afb3641"
+    }
   },
   {
     "id": "office-16",
@@ -181,8 +226,13 @@
     "local": "",
     "note": "Rear image shows the switch at one corner and the centered USB-C opening. The switch is a static detail.",
     "locator": "Rear view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxck3b/a/magic-keyboard-with-touch-id-for-mac-models-with-apple-silicon-usb-c-british-english"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxck3b/a/magic-keyboard-with-touch-id-for-mac-models-with-apple-silicon-usb-c-british-english",
+    "snapshot": {
+      "file": "touch-back.jpg",
+      "bytes": 155436,
+      "sha256": "5567b1431eb54f7fd9447c6364e9a12ff0e95b76070f5d9e10c51a078a1c559e"
+    }
   },
   {
     "id": "office-17",
@@ -193,8 +243,13 @@
     "local": "",
     "note": "Side elevation of the crowned top, curved aluminum shell and low black runners. The modeled curvature is estimated from this profile.",
     "locator": "Side view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface",
+    "snapshot": {
+      "file": "mouse-side.jpg",
+      "bytes": 170947,
+      "sha256": "602a8ab34e6ae7cdde71b3110140c7491fe9f10de3b7830483e92a0cd6385171"
+    }
   },
   {
     "id": "office-18",
@@ -205,8 +260,13 @@
     "local": "",
     "note": "Shows the retaining flanges and side mark. The rendered holder is horizontal and uses the standard dimensions in office-07. The disposable carton is illustrative.",
     "locator": "Main product image",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.cleanroomshop.com/stainless-steel-glove-dispenser-single.html"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.cleanroomshop.com/stainless-steel-glove-dispenser-single.html",
+    "snapshot": {
+      "file": "dispenser.jpg",
+      "bytes": 7940,
+      "sha256": "e112aa283c1f86ceff1906a5452edb5e3097a184129305da018f52730f8d5450"
+    }
   },
   {
     "id": "office-19",
@@ -217,8 +277,13 @@
     "local": "",
     "note": "Original image stream from the product sheet. Shows the continuous curved lens, nosepiece, open temple cutouts and two-color exterior. Lens thickness is listed as 2.2 mm. Hinge positions and flex are estimates.",
     "locator": "Industrial RUSH+ sheet, page 1 central photograph, page 2 exterior specification",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.bolle-safety.com/us/safety/protective-eyewear/safety-glasses/rush--RUSH%2B_INDUSTRIAL.html"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.bolle-safety.com/us/safety/protective-eyewear/safety-glasses/rush--RUSH%2B_INDUSTRIAL.html",
+    "snapshot": {
+      "file": "rush-photo.jpg",
+      "bytes": 30226,
+      "sha256": "fb30c97a7f01c3c2d308f8a455b21dea3d962e93692b304ae5ca11d2d3cd8cb1"
+    }
   },
   {
     "id": "office-20",
@@ -229,8 +294,13 @@
     "local": "",
     "note": "Model 9123, rear three-quarter view. The open grip, shell curvature, exposed column, spokes and dual-wheel castors inform the desk chair.",
     "locator": "LABSIT with castors, product image",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit",
+    "snapshot": {
+      "file": "labsit-9123.png",
+      "bytes": 1946921,
+      "sha256": "c798a824d32d6461151116a7bb67b71729acb0d8824de8c846b3d74a6874bb31"
+    }
   },
   {
     "id": "office-21",
@@ -241,8 +311,13 @@
     "local": "",
     "note": "The front-left chair shows the low version with castors. The taller chair at right supplies a reverse view of the shared upper shell.",
     "locator": "Blue version, paired illustration",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit",
+    "snapshot": {
+      "file": "labsit-front.jpg",
+      "bytes": 265820,
+      "sha256": "c8ebc33dc4562dd4a636065b7518b9f9965b7f0b3e537f6d09edc99350bf72ea"
+    }
   },
   {
     "id": "office-22",
@@ -253,8 +328,13 @@
     "local": "",
     "note": "Close-up of the seat pad over the blue rim and the cutback near its leading edge. The explanatory lines are excluded from the model.",
     "locator": "Upholstery and seat shell detail",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.bimos.com/us-en/products/laboratory-chairs/labsit",
+    "snapshot": {
+      "file": "labsit-shell.jpg",
+      "bytes": 104223,
+      "sha256": "34dfa9c950819f72aa077853c25f52f0b54225ceee9628b9b66e728f6a3838a9"
+    }
   },
   {
     "id": "office-23",
@@ -265,8 +345,13 @@
     "local": "",
     "note": "The product dimensions are 315 × 225 × 13 mm. The low metal spring clip and dark corner grips inform the holder, with simulation-specific paper and print.",
     "locator": "Main gallery and dimensions",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.maul.de/en/clipboard-maulflexx-easy-grip-clip-2361037"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.maul.de/en/clipboard-maulflexx-easy-grip-clip-2361037",
+    "snapshot": {
+      "file": "maul.jpg",
+      "bytes": 140783,
+      "sha256": "0b2c89d2fe1fe765a3cded37e58ce778d276fc96e69e8fa60f60b9b2a1e18387"
+    }
   },
   {
     "id": "office-24",
@@ -288,8 +373,13 @@
     "local": "",
     "note": "The overhead view gives the rounded footprint and position of the gray rear shell mark. The model uses an original curved surface.",
     "locator": "Top view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface",
+    "snapshot": {
+      "file": "mouse-top.jpg",
+      "bytes": 145348,
+      "sha256": "748278f3667ea478c479a749de59b6aa40559918f413139f935ebdb433a07ac5"
+    }
   },
   {
     "id": "office-26",
@@ -300,8 +390,13 @@
     "local": "",
     "note": "The dark skids, underside sensor, switch and recessed USB-C opening are visible in this view. Small markings are omitted.",
     "locator": "Bottom view",
-    "rights": "Link only. Rights remain with the publisher or credited creator.",
-    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface"
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "pageUrl": "https://www.apple.com/uk/shop/product/mxk53z/a/magic-mouse-usb%E2%80%91c-white-multi-touch-surface",
+    "snapshot": {
+      "file": "mouse-below.jpg",
+      "bytes": 369248,
+      "sha256": "9debd4d63aef0e1b022ffaa8ba5adfb7e09ff5787981ce6934dbe353bd960e4b"
+    }
   },
   {
     "id": "office-27",
@@ -313,6 +408,11 @@
     "local": "",
     "note": "Dealer photograph of the Jotter identified in office-24. The external taper, upper barrel, engraved band, button and arrow clip inform the modeled pen. Its length is estimated.",
     "locator": "Primary gallery photograph",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "Source copyright retained. Local reference for private study only.",
+    "snapshot": {
+      "file": "jotter.jpg",
+      "bytes": 55950,
+      "sha256": "5a6ae9b77e1c5a77ddbcbbcc500e22bc350f7781d12e3f35f5836654e32f3fa4"
+    }
   }
 ]

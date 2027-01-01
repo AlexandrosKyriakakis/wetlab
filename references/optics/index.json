@@ -6,12 +6,12 @@
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-116.pdf#page=72",
     "pageUrl": "https://doi.org/10.6028/NIST.SP.260-116",
     "type": "data",
-    "local": "measurements.json",
+    "local": "NIST-SP260-116-Tables10abc.pdf",
     "note": "The original tables report 285 measurements of percent transmittance at five visible wavelengths. Each row is a year from 1974 to 1992. The three filters have nominal labels of 10%, 20% and 30%.",
     "locator": "NIST SP 260-116, Tables 10a–c, pp. 48–50 (PDF 72–74)",
-    "rights": "Numerical readings transcribed from the public NIST tables. The article is linked separately.",
-    "bytes": 3577,
-    "sha256": "d4fb9a8a47bcbdef1af72fdf85d2a205d21eb8bcc51fcadcc2e866b522e2d769"
+    "rights": "US government publication. NIST credited. Three original pages excerpted for study.",
+    "bytes": 160880,
+    "sha256": "e8d7d87967963d4207f56294a0d31ad4bef55f39e6f8765e70053537301d9645"
   },
   {
     "id": "optics-02",
@@ -20,10 +20,12 @@
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-116.pdf#page=63",
     "pageUrl": "https://doi.org/10.6028/NIST.SP.260-116",
     "type": "drawing",
-    "local": "",
+    "local": "NIST-SP260-116-Figures17-19.pdf",
     "note": "The black anodized aluminum holder measures 12.70 mm square by 57.15 mm tall in Figure 19. The glass sits in a long window with removable protective shutters.",
     "locator": "NIST SP 260-116, §4.4, Figs. 17–19, pp. 38–39 (PDF 62–63)",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "US government publication. NIST credited. Two original pages excerpted for study.",
+    "bytes": 116299,
+    "sha256": "1dc1495a54f87465b3d35208bb5ecd5b47a4b4594fad06546b82340a8fd4aa02"
   },
   {
     "id": "optics-03",
@@ -32,10 +34,12 @@
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-116.pdf#page=65",
     "pageUrl": "https://doi.org/10.6028/NIST.SP.260-116",
     "type": "photo",
-    "local": "",
+    "local": "NIST-SP260-116-Figure22.png",
     "note": "Three holders carry glass. A fourth, empty holder provides a reference. This photograph shows the general design of the set. Its label does not identify set 100.",
     "locator": "NIST SP 260-116, Fig. 22, p. 41 (PDF 65)",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "US government publication. NIST credited. Photograph excerpt.",
+    "bytes": 289636,
+    "sha256": "5960ea0877ff80c8674adf85ba37d30baa9dd1890661662e0d6696554ca0e116"
   },
   {
     "id": "optics-04",
@@ -46,7 +50,12 @@
     "local": "",
     "note": "The manufacturer labels the hinged lid, cuvette holder and blue pedestal. A portrait touchscreen sits on the left. The simulation uses this housing as a visual reference only.",
     "locator": "GENESYS G5 Series User Guide, ch. 1, p. 5 (PDF 7), opening illustration",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single manual figure for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-open.png",
+      "bytes": 259317,
+      "sha256": "54004f2a03d7f0af40106d3a6be8b6b36a0ec1d3139c110a4487eb08416d4a52"
+    }
   },
   {
     "id": "optics-05",
@@ -57,7 +66,12 @@
     "local": "",
     "note": "The manufacturer's manual gives 376 × 347 × 218 mm in width, depth and height order across all three versions. It lists 8.3 kg for the UV-Vis Pro.",
     "locator": "GENESYS G5 Series User Guide, ch. 1, p. 23 (PDF 25), Dimensions and Weight",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Dimensions table for private reference. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-dimensions.png",
+      "bytes": 40822,
+      "sha256": "17bed6d821313e8a8b72420b250ed8a26431e3347319b602c78c557926e105ca"
+    }
   },
   {
     "id": "optics-06",
@@ -69,7 +83,12 @@
     "local": "",
     "note": "A black lid follows the curved front corner. The separate display slopes toward the user, above a white fascia and dark base. The G5 did not produce the historical NIST readings.",
     "locator": "Product 840-411300, primary image",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Manufacturer product photograph for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-closed.jpg",
+      "bytes": 18940,
+      "sha256": "dd44ed62014b868ca39ad8cfd6dce6ac7af34f46f61edbe43254e293f371a529"
+    }
   },
   {
     "id": "optics-07",
@@ -89,10 +108,12 @@
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-116.pdf#page=26",
     "pageUrl": "https://doi.org/10.6028/NIST.SP.260-116",
     "type": "drawing",
-    "local": "",
+    "local": "NIST-SP260-116-Figure1.png",
     "note": "NIST's research instrument used a single beam. This diagram traces light through wavelength selection, the sample or blank and the detector. Page 3 explains the transmittance ratio and density.",
     "locator": "NIST SP 260-116, Fig. 1, p. 2 (PDF 26), §1.1",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "US government publication. NIST credited. Diagram excerpt.",
+    "bytes": 261919,
+    "sha256": "0a39d68b29ec8e8da5f10b14fbf5db5e6a8b5de1c3b53011c21ad86edfbdb2b7"
   },
   {
     "id": "optics-09",
@@ -101,10 +122,12 @@
     "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication260-116.pdf#page=29",
     "pageUrl": "https://doi.org/10.6028/NIST.SP.260-116",
     "type": "photo",
-    "local": "",
+    "local": "NIST-SP260-116-Figure3.png",
     "note": "The photograph shows a circular carrier on a historical NIST instrument. It illustrates how a reader can present successive glass holders to light.",
     "locator": "NIST SP 260-116, Fig. 3, p. 5 (PDF 29)",
-    "rights": "Link only. Rights remain with the publisher or credited creator."
+    "rights": "US government publication. NIST credited. Photograph excerpt.",
+    "bytes": 758579,
+    "sha256": "800a9cd95e7a9bee6559b862f0ad808ac02d47d25ad9a4e61dc48b207e52b0be"
   },
   {
     "id": "optics-10",
@@ -113,10 +136,12 @@
     "url": "https://www.nist.gov/sites/default/files/images/2021/12/10/transmittance-calibration-set-up.jpg",
     "pageUrl": "https://www.nist.gov/news-events/news/2022/01/measuring-light-reflection-and-transmission",
     "type": "drawing",
-    "local": "",
+    "local": "NIST-2022-transmittance.jpg",
     "note": "A modern diagram separates the light source, wavelength selection and detectors. The additional monitor tracks changes in source brightness. This is a separate instrument from the historical NIST reader.",
     "locator": "Measuring Up, January 2022, transmittance section, final diagram",
-    "rights": "NIST public information. Credit NIST and retain attribution."
+    "rights": "NIST public information. Credit NIST and retain attribution.",
+    "bytes": 56641,
+    "sha256": "546b5d418bbf5d019350ea089c9fe104a460a9838ad4f86fcd2b70af36c47a8c"
   },
   {
     "id": "optics-11",
@@ -138,7 +163,12 @@
     "local": "",
     "note": "The family photograph shows a full-width dark base, an inset rear panel and a broad hinge. Small fittings vary between versions.",
     "locator": "GENESYS G5 Series User Guide, ch. 1, p. 10 (PDF 12), rear elevation",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single manual figure for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-rear.jpg",
+      "bytes": 117269,
+      "sha256": "399e550478b36eff9cbc73a22ac7e965938b9365482c5a8afc7d89955c1b8b85"
+    }
   },
   {
     "id": "optics-13",
@@ -149,7 +179,12 @@
     "local": "",
     "note": "This manufacturer illustration shows the edge seams, stepped base and recessed corner. Its small rear features differ from those in the family photograph.",
     "locator": "GENESYS G5 Series User Guide, p. 27 (PDF 29), housing illustration",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single manual figure for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-shell.jpg",
+      "bytes": 70918,
+      "sha256": "d3d1457b737955bd79f0d29f0264fbd6506df60eee1c8447580cf1c796958f90"
+    }
   },
   {
     "id": "optics-14",
@@ -160,7 +195,12 @@
     "local": "",
     "note": "The illustration shows the angled display surround, side recess and dark lower rim. The artwork carries a different device name. The model's front markings follow the UV-Vis Pro product photo in optics-06.",
     "locator": "GENESYS G5 Series User Guide, ch. 1, p. 6 (PDF 8), touchscreen illustration",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single manual figure for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-angle.jpg",
+      "bytes": 146336,
+      "sha256": "147dc3c2ede849c54f5b23503b8d4353bb992cca4e682216258110ad92c0f63b"
+    }
   },
   {
     "id": "optics-15",
@@ -183,7 +223,12 @@
     "local": "",
     "note": "The touch panel has a narrow top bezel and a brushed lower strip with a centred ASUS mark, a small joystick on the left and a power button on the right.",
     "locator": "ZenScreen Touch MB16AHT product gallery, front view",
-    "rights": "© ASUSTeK Computer Inc. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© ASUSTeK Computer Inc. Manufacturer image for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "ASUS-MB16AHT-front.png",
+      "bytes": 3024439,
+      "sha256": "20e478f8d40be97a2cd8a0f8cbbe4a0f90a5c575f91f8dee7210c2aad56a993e"
+    }
   },
   {
     "id": "optics-17",
@@ -195,7 +240,12 @@
     "local": "",
     "note": "The folding support spans the width of the display. The photograph shows a circular recess at the centre, a slim bottom grip and a small upper corner mark.",
     "locator": "ZenScreen Touch MB16AHT product gallery, rear view",
-    "rights": "© ASUSTeK Computer Inc. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© ASUSTeK Computer Inc. Manufacturer image for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "ASUS-MB16AHT-rear.png",
+      "bytes": 4146200,
+      "sha256": "0642391d6d0d483e0e1f161d27858c89b8b26676fd2f807be2f15752cccedeea"
+    }
   },
   {
     "id": "optics-18",
@@ -207,7 +257,12 @@
     "local": "",
     "note": "The profile shows the speaker perforations and the thin folding support. The housing has two small USB-C openings below the mini HDMI opening.",
     "locator": "ZenScreen Touch MB16AHT product gallery, side view",
-    "rights": "© ASUSTeK Computer Inc. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© ASUSTeK Computer Inc. Manufacturer image for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "ASUS-MB16AHT-side.png",
+      "bytes": 843766,
+      "sha256": "56a28d48e44c43e4565eafc2be8af8cadc8861aba1d7365a5ac16d65eb580bea"
+    }
   },
   {
     "id": "optics-19",
@@ -218,7 +273,12 @@
     "local": "",
     "note": "The product guide shows eight positions around a central blue grip. The product number 840-303400 links this small photograph to the larger accessory view.",
     "locator": "UV-Vis Spectrophotometer Product Guide, PDF 3, GENESYS G5 accessory panel, first image",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single product image for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "G5-carousel.jpg",
+      "bytes": 9099,
+      "sha256": "b8004024496ed5c66b0524109114caee4f9d94a1829f320fd1b79441bdfac62a"
+    }
   },
   {
     "id": "optics-20",
@@ -229,6 +289,11 @@
     "local": "",
     "note": "The earlier catalogue shows the same 840-303400 carousel with a numbered inner ring, triangular index and notched openings. The central cap also supports the simulation’s illustrative carrier.",
     "locator": "GENESYS accessories, PDF 5, first product image, 840-303400",
-    "rights": "© Thermo Fisher Scientific. Link only. Rights remain with the publisher or credited creator."
+    "rights": "© Thermo Fisher Scientific. Single product image for private visual study. No redistribution rights assumed.",
+    "snapshot": {
+      "file": "GENESYS-840-303400.jpg",
+      "bytes": 32535,
+      "sha256": "6a381ce29ce8495fc566fccac41ec7ab86bb0b669ab181ade8bb916101c4595f"
+    }
   }
 ]

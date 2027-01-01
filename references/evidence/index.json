@@ -89,7 +89,7 @@
     "note": "Identifier 16220172 ties the research name VX-770 to ivacaftor. Kalydeco appears in the synonym list as the brand name of a product containing it.",
     "locator": "CID 16220172, Synonyms, first four entries in the linked PUG REST response",
     "rights": "Excerpt of public factual identifiers from PubChem. No compound preparation or use instructions.",
-    "sha256": "af33382b231126dec61b0abc3601705227d3561b2e9935df847934db2060ba8a",
-    "bytes": 267
+    "bytes": 267,
+    "sha256": "af33382b231126dec61b0abc3601705227d3561b2e9935df847934db2060ba8a"
   }
 ]
